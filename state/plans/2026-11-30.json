@@ -1,71 +1,53 @@
 {
  "bias": {
-  "generated_at": "2026-11-28T14:56:36.764538+05:30",
+  "generated_at": "2026-11-30T00:07:25.052607+05:30",
   "target_session": "2026-11-30",
   "reference_date": "2026-11-27",
   "bias": {
    "label": "BULLISH",
-   "score": 65,
-   "z": 0.78,
-   "model_z": 0.327,
-   "predicted_nifty_move_pct": 0.263,
-   "typical_daily_move_pct": 0.803,
-   "source": "daily close model",
+   "score": 57,
+   "z": 0.65,
+   "model_z": 0.047,
+   "predicted_nifty_move_pct": 0.04,
+   "typical_daily_move_pct": 0.75,
+   "source": "pre-open global snapshot",
    "india_vix": 16.55,
    "components": [
     {
-     "feature": "spx",
-     "label": "S&P 500 overnight %",
-     "value": 1.597,
-     "contribution_pct": 0.485
+     "feature": "es",
+     "label": "S&P 500 futures",
+     "value": 0.95,
+     "contribution_pct": 0.299
     },
     {
-     "feature": "ndx",
-     "label": "Nasdaq minus S&P (tech tilt) %",
-     "value": 0.708,
-     "contribution_pct": -0.244
+     "feature": "nq",
+     "label": "Nasdaq futures",
+     "value": 1.53,
+     "contribution_pct": -0.263
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": -1.9,
+     "contribution_pct": 0.142
     },
     {
      "feature": "dxy",
-     "label": "Dollar index %",
-     "value": 0.328,
-     "contribution_pct": -0.077
+     "label": "Dollar index",
+     "value": 0.2,
+     "contribution_pct": -0.076
     },
     {
-     "feature": "vix",
-     "label": "India VIX level",
-     "value": 16.55,
-     "contribution_pct": 0.054
+     "feature": "gold",
+     "label": "Gold",
+     "value": 1.5,
+     "contribution_pct": -0.066
     },
     {
-     "feature": "nifty_ext",
-     "label": "Nifty vs EMA20 %",
-     "value": 2.701,
-     "contribution_pct": 0.039
-    },
-    {
-     "feature": "tnx",
-     "label": "US 10Y yield chg (pts)",
-     "value": 0.088,
-     "contribution_pct": -0.036
-    },
-    {
-     "feature": "nifty_prev",
-     "label": "Nifty previous day %",
-     "value": -1.071,
-     "contribution_pct": 0.029
-    },
-    {
-     "feature": "vix_chg",
-     "label": "India VIX change",
-     "value": -0.29,
-     "contribution_pct": -0.029
-    },
-    {
-     "feature": "crude",
-     "label": "Crude oil %",
-     "value": -0.717,
-     "contribution_pct": 0.0
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.86,
+     "contribution_pct": -0.065
     }
    ]
   },
@@ -378,24 +360,26 @@
    }
   },
   "model": {
-   "oos_days": 250,
-   "directional_calls": 123,
-   "directional_accuracy": 64.2,
-   "sign_accuracy_all_days": 60.4,
+   "oos_days": 300,
+   "directional_calls": 164,
+   "directional_accuracy": 70.7,
+   "sign_accuracy_all_days": 63.0,
+   "gap_corr": 0.53,
+   "gap_sign_pct": 69.7,
    "trained_rows": 750,
    "version": 53,
    "bias_threshold": 0.2
   }
  },
  "plan": {
-  "generated_at": "2026-11-28T14:56:56.413718+05:30",
+  "generated_at": "2026-11-30T00:07:50.058394+05:30",
   "session": "2026-11-30",
   "stage": "preview",
   "expected_open": {
-   "gap_pct": 0.15,
-   "error_pct": 0.39,
-   "day_pct": 0.32,
-   "snapshot": "Sat 28 Nov 14:56 IST",
+   "gap_pct": 0.12,
+   "error_pct": 0.34,
+   "day_pct": 0.04,
+   "snapshot": "Mon 30 Nov 00:07 IST",
    "stage": "preview",
    "tip": "Flat open expected. Normal entry windows apply.",
    "markets": [
@@ -460,51 +444,51 @@
      "feature": "es",
      "label": "S&P 500 futures",
      "value": 0.95,
-     "contribution_pct": 1.075
+     "contribution_pct": 0.299
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
      "value": 1.53,
-     "contribution_pct": -0.557
-    },
-    {
-     "feature": "ym",
-     "label": "Dow futures",
-     "value": 0.86,
-     "contribution_pct": -0.479
+     "contribution_pct": -0.263
     },
     {
      "feature": "cl",
      "label": "Crude oil",
      "value": -1.9,
-     "contribution_pct": 0.128
-    },
-    {
-     "feature": "vix",
-     "label": "India VIX level",
-     "value": 16.55,
-     "contribution_pct": 0.071
+     "contribution_pct": 0.142
     },
     {
      "feature": "dxy",
      "label": "Dollar index",
      "value": 0.2,
-     "contribution_pct": -0.067
+     "contribution_pct": -0.076
+    },
+    {
+     "feature": "gold",
+     "label": "Gold",
+     "value": 1.5,
+     "contribution_pct": -0.066
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.86,
+     "contribution_pct": -0.065
     }
    ],
    "wf": {
     "oos_days": 300,
-    "gap_corr": 0.27,
-    "gap_sign_pct": 54.0,
-    "directional_calls": 77,
-    "directional_accuracy": 62.3
+    "gap_corr": 0.53,
+    "gap_sign_pct": 69.7,
+    "directional_calls": 174,
+    "directional_accuracy": 70.7
    }
   },
   "headline": "Market bias UP \u2014 favour buying dips",
   "bias": "BULLISH",
-  "score": 65,
-  "bias_track_record_pct": 64.2,
+  "score": 57,
+  "bias_track_record_pct": 70.7,
   "options": [
    {
     "index": "NIFTY",

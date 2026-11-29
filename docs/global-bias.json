@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:56:36.764538+05:30",
+ "generated_at": "2026-11-30T00:07:25.052607+05:30",
  "target_session": "2026-11-30",
  "reference_date": "2026-11-27",
  "us_session_used": "2026-11-27",
@@ -95,78 +95,130 @@
  ],
  "bias": {
   "label": "BULLISH",
-  "score": 65,
-  "z": 0.78,
-  "model_z": 0.327,
-  "predicted_nifty_move_pct": 0.263,
-  "typical_daily_move_pct": 0.803,
-  "source": "daily close model",
+  "score": 57,
+  "z": 0.65,
+  "model_z": 0.047,
+  "predicted_nifty_move_pct": 0.04,
+  "typical_daily_move_pct": 0.75,
+  "source": "pre-open global snapshot",
   "india_vix": 16.55,
   "components": [
    {
-    "feature": "spx",
-    "label": "S&P 500 overnight %",
-    "value": 1.597,
-    "contribution_pct": 0.485
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.95,
+    "contribution_pct": 0.299
    },
    {
-    "feature": "ndx",
-    "label": "Nasdaq minus S&P (tech tilt) %",
-    "value": 0.708,
-    "contribution_pct": -0.244
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": 1.53,
+    "contribution_pct": -0.263
+   },
+   {
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": -1.9,
+    "contribution_pct": 0.142
    },
    {
     "feature": "dxy",
-    "label": "Dollar index %",
-    "value": 0.328,
-    "contribution_pct": -0.077
+    "label": "Dollar index",
+    "value": 0.2,
+    "contribution_pct": -0.076
    },
    {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 16.55,
-    "contribution_pct": 0.054
+    "feature": "gold",
+    "label": "Gold",
+    "value": 1.5,
+    "contribution_pct": -0.066
    },
    {
-    "feature": "nifty_ext",
-    "label": "Nifty vs EMA20 %",
-    "value": 2.701,
-    "contribution_pct": 0.039
-   },
-   {
-    "feature": "tnx",
-    "label": "US 10Y yield chg (pts)",
-    "value": 0.088,
-    "contribution_pct": -0.036
-   },
-   {
-    "feature": "nifty_prev",
-    "label": "Nifty previous day %",
-    "value": -1.071,
-    "contribution_pct": 0.029
-   },
-   {
-    "feature": "vix_chg",
-    "label": "India VIX change",
-    "value": -0.29,
-    "contribution_pct": -0.029
-   },
-   {
-    "feature": "crude",
-    "label": "Crude oil %",
-    "value": -0.717,
-    "contribution_pct": 0.0
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.86,
+    "contribution_pct": -0.065
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.189,
-   "count": 39,
+   "score": 0.252,
+   "count": 40,
    "label": "POSITIVE"
   },
   "weight": 0.359,
   "headlines": [
+   {
+    "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
+    "published": "Sun, 29 Nov 2026 15:04:44 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
+    "published": "Sun, 29 Nov 2026 13:30:39 +0530",
+    "sentiment": 0.382
+   },
+   {
+    "title": "Options show scepticism in world\u2019s best stock market this month",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms",
+    "published": "Sun, 29 Nov 2026 13:24:38 +0530",
+    "sentiment": 0.527
+   },
+   {
+    "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-refiners-to-hotels-7-offbeat-stocks-jefferies-says-buy-for-up-to-28-returns/slideshow/136261869.cms",
+    "published": "Sun, 29 Nov 2026 12:36:37 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms",
+    "published": "Sun, 29 Nov 2026 12:11:27 +0530",
+    "sentiment": 0.25
+   },
+   {
+    "title": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136261459.cms",
+    "published": "Sun, 29 Nov 2026 12:10:08 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "India\u2019s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms",
+    "published": "Sun, 29 Nov 2026 11:52:18 +0530",
+    "sentiment": 0.103
+   },
+   {
+    "title": "Wall St nears $400M bond suit payout",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-nears-400m-bond-suit-payout/articleshow/136259664.cms",
+    "published": "Sun, 29 Nov 2026 10:01:44 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "Binance secures in-principle nod to set up Asia hub in Bhutan",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/binance-secures-in-principle-nod-to-set-up-asia-hub-in-bhutan/articleshow/136259627.cms",
+    "published": "Sun, 29 Nov 2026 09:59:58 +0530",
+    "sentiment": 0.318
+   },
+   {
+    "title": "Dalal Street Week Ahead: Nifty faces crucial 26,000\u201326,300 hurdle; eyes further consolidation",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms",
+    "published": "Sat, 28 Nov 2026 16:22:36 +0530",
+    "sentiment": 0.402
+   },
    {
     "title": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes",
     "source": "ET Markets",
@@ -180,84 +232,16 @@
     "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-that-gain-for-5-days-in-a-row/slideshow/136241215.cms",
     "published": "Sat, 28 Nov 2026 12:36:28 +0530",
     "sentiment": 0.527
-   },
-   {
-    "title": "LIC portfolio stocks! 10 stocks where LIC had the highest stake in Q2. How many do you own?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/lic-portfolio-stocks-10-stocks-where-lic-had-the-highest-stake-in-q2-how-many-do-you-own/slideshow/136241053.cms",
-    "published": "Sat, 28 Nov 2026 12:23:47 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Bond market to stay cautious ahead of RBI policy: Equirus",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/bonds/bond-market-to-stay-cautious-ahead-of-rbi-policy-equirus/articleshow/136240295.cms",
-    "published": "Sat, 28 Nov 2026 11:43:58 +0530",
-    "sentiment": -0.103
-   },
-   {
-    "title": "From war premium to demand concerns: What is driving the sharp fall in crude oil prices?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/commodities/news/from-war-premium-to-demand-concerns-what-is-driving-the-sharp-fall-in-crude-oil-prices/articleshow/136238953.cms",
-    "published": "Sat, 28 Nov 2026 10:35:56 +0530",
-    "sentiment": -0.844
-   },
-   {
-    "title": "Microcap winners: Greaves Cotton, Thomas Cook among 10 stocks with gains of up to 50%",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/microcap-winners-greaves-cotton-thomas-cook-among-10-stocks-with-gains-of-up-to-50/slideshow/136238905.cms",
-    "published": "Sat, 28 Nov 2026 10:21:49 +0530",
-    "sentiment": 0.649
-   },
-   {
-    "title": "Gold pares gains as Fed hike risks linger, eyes first weekly rise in three weeks",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-pares-gains-as-fed-hike-risks-linger-eyes-first-weekly-rise-in-three-weeks/articleshow/136237788.cms",
-    "published": "Sat, 28 Nov 2026 09:22:36 +0530",
-    "sentiment": -0.077
-   },
-   {
-    "title": "Dollar set for weekly gain as risk appetite returns",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-set-for-weekly-gain-as-risk-appetite-returns/articleshow/136237831.cms",
-    "published": "Sat, 28 Nov 2026 09:21:52 +0530",
-    "sentiment": 0.318
-   },
-   {
-    "title": "European shares log strong weekly gains; markets await Spanish election",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election/articleshow/136237685.cms",
-    "published": "Sat, 28 Nov 2026 09:18:20 +0530",
-    "sentiment": 0.718
-   },
-   {
-    "title": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms",
-    "published": "Sat, 28 Nov 2026 09:17:47 +0530",
-    "sentiment": -0.226
-   },
-   {
-    "title": "OPEC+ set to keep oil production targets steady: Report",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/commodities/opec-set-to-keep-oil-production-targets-steady-report/articleshow/136232084.cms",
-    "published": "Sat, 28 Nov 2026 00:16:42 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Copper sweeps higher as China offers stock market support",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/commodities/copper-sweeps-higher-as-china-offers-stock-market-support/articleshow/136232015.cms",
-    "published": "Sat, 28 Nov 2026 00:13:45 +0530",
-    "sentiment": 0.402
    }
   ]
  },
  "model": {
-  "oos_days": 250,
-  "directional_calls": 123,
-  "directional_accuracy": 64.2,
-  "sign_accuracy_all_days": 60.4,
+  "oos_days": 300,
+  "directional_calls": 164,
+  "directional_accuracy": 70.7,
+  "sign_accuracy_all_days": 63.0,
+  "gap_corr": 0.53,
+  "gap_sign_pct": 69.7,
   "trained_rows": 750,
   "version": 53,
   "bias_threshold": 0.2
@@ -572,13 +556,13 @@
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Sat 28 Nov 14:56 IST",
+  "snapshot_ist": "Mon 30 Nov 00:07 IST",
   "stage": "preview",
-  "expected_gap_pct": 0.15,
-  "gap_typical_error_pct": 0.39,
-  "expected_day_pct": 0.32,
-  "z": 0.415,
-  "typical_daily_move_pct": 0.777,
+  "expected_gap_pct": 0.12,
+  "gap_typical_error_pct": 0.34,
+  "expected_day_pct": 0.04,
+  "z": 0.047,
+  "typical_daily_move_pct": 0.75,
   "markets": [
    {
     "key": "es",
@@ -641,50 +625,50 @@
     "feature": "es",
     "label": "S&P 500 futures",
     "value": 0.95,
-    "contribution_pct": 1.075
+    "contribution_pct": 0.299
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
     "value": 1.53,
-    "contribution_pct": -0.557
-   },
-   {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.86,
-    "contribution_pct": -0.479
+    "contribution_pct": -0.263
    },
    {
     "feature": "cl",
     "label": "Crude oil",
     "value": -1.9,
-    "contribution_pct": 0.128
-   },
-   {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 16.55,
-    "contribution_pct": 0.071
+    "contribution_pct": 0.142
    },
    {
     "feature": "dxy",
     "label": "Dollar index",
     "value": 0.2,
-    "contribution_pct": -0.067
+    "contribution_pct": -0.076
+   },
+   {
+    "feature": "gold",
+    "label": "Gold",
+    "value": 1.5,
+    "contribution_pct": -0.066
+   },
+   {
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.86,
+    "contribution_pct": -0.065
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.27,
-   "gap_sign_pct": 54.0,
-   "directional_calls": 77,
-   "directional_accuracy": 62.3
+   "gap_corr": 0.53,
+   "gap_sign_pct": 69.7,
+   "directional_calls": 174,
+   "directional_accuracy": 70.7
   },
   "vix": 16.55
  },
  "global_table": {
-  "updated": "2026-11-28T14:56:49.599954+05:30",
+  "updated": "2026-11-30T00:07:41.003988+05:30",
   "rows": [
    {
     "group": "US, last close",
@@ -724,25 +708,25 @@
    },
    {
     "group": "Dollar index",
-    "move": "104.01 (+0.00%)",
+    "move": "104.03 (+0.02%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Rupee",
-    "move": "92.99 per $ (+0.60%)",
+    "move": "92.98 per $ (+0.59%)",
     "effect": "red",
     "note": "Rupee weakening"
    },
    {
     "group": "India VIX (fear)",
-    "move": "16.55 (-1.8%)",
+    "move": "16.55 (-1.7%)",
     "effect": "flat",
     "note": "Normal"
    },
    {
     "group": "Model: Nifty open",
-    "move": "+0.15% (\u00b10.39%)",
+    "move": "+0.12% (\u00b10.34%)",
     "effect": "flat",
     "note": "Combined forecast from all markets (preview)",
     "model": true
