@@ -1,53 +1,53 @@
 {
  "bias": {
-  "generated_at": "2026-12-01T23:35:03.099022+05:30",
+  "generated_at": "2026-12-02T00:07:26.077819+05:30",
   "target_session": "2026-12-02",
   "reference_date": "2026-12-01",
   "bias": {
    "label": "RANGEBOUND",
-   "score": -4,
-   "z": -0.042,
-   "model_z": -0.316,
-   "predicted_nifty_move_pct": -0.24,
-   "typical_daily_move_pct": 0.754,
+   "score": 6,
+   "z": 0.063,
+   "model_z": -0.176,
+   "predicted_nifty_move_pct": -0.13,
+   "typical_daily_move_pct": 0.757,
    "source": "pre-open global snapshot",
-   "india_vix": 15.77,
+   "india_vix": 15.88,
    "components": [
-    {
-     "feature": "cl",
-     "label": "Crude oil",
-     "value": 3.08,
-     "contribution_pct": -0.235
-    },
-    {
-     "feature": "dxy",
-     "label": "Dollar index",
-     "value": 0.53,
-     "contribution_pct": -0.191
-    },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
-     "value": 0.74,
-     "contribution_pct": -0.133
+     "value": 1.48,
+     "contribution_pct": -0.235
     },
     {
      "feature": "es",
      "label": "S&P 500 futures",
-     "value": 0.39,
-     "contribution_pct": 0.13
+     "value": 0.76,
+     "contribution_pct": 0.227
     },
     {
-     "feature": "ftse",
-     "label": "FTSE 100 (UK)",
-     "value": 0.63,
-     "contribution_pct": 0.082
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": 2.85,
+     "contribution_pct": -0.216
     },
     {
-     "feature": "gold",
-     "label": "Gold",
-     "value": -1.45,
-     "contribution_pct": 0.047
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.22,
+     "contribution_pct": -0.139
+    },
+    {
+     "feature": "dxy",
+     "label": "Dollar index",
+     "value": 0.36,
+     "contribution_pct": -0.135
+    },
+    {
+     "feature": "n225",
+     "label": "Nikkei 225",
+     "value": 0.52,
+     "contribution_pct": 0.11
     }
    ]
   },
@@ -59,8 +59,8 @@
     "lot_size": 65,
     "expiry": "2026-12-08",
     "days_to_expiry": 6.75,
-    "iv_used_pct": 15.77,
-    "expected_move": 555,
+    "iv_used_pct": 15.88,
+    "expected_move": 559,
     "levels": {
      "prev_close": 25893.25,
      "ema20": 25130.05,
@@ -83,37 +83,37 @@
         "action": "SELL",
         "strike": 26400,
         "type": "CE",
-        "est_premium": 61.9
+        "est_premium": 63.0
        },
        {
         "action": "BUY",
         "strike": 26700,
         "type": "CE",
-        "est_premium": 21.9
+        "est_premium": 22.5
        },
        {
         "action": "SELL",
         "strike": 25400,
         "type": "PE",
-        "est_premium": 50.1
+        "est_premium": 51.0
        },
        {
         "action": "BUY",
         "strike": 25100,
         "type": "PE",
-        "est_premium": 15.8
+        "est_premium": 16.3
        }
       ],
-      "net_premium": 74.3,
-      "max_loss": 14670,
-      "max_reward": 4830,
+      "net_premium": 75.2,
+      "max_loss": 14612,
+      "max_reward": 4888,
       "reward_risk": 0.33,
       "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,400 and 26,400",
-      "target": "Buy back at \u20b933.4 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
-      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,830 per lot)",
+      "target": "Buy back at \u20b933.8 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,888 per lot)",
       "breakeven": [
-       25326,
-       26474
+       25325,
+       26475
       ],
       "notes": "Hedged premium selling. Check SPAN margin with your broker.",
       "test": {
@@ -123,30 +123,30 @@
          "action": "SELL",
          "strike": 26400,
          "type": "CE",
-         "est_premium": 61.9
+         "est_premium": 63.0
         },
         {
          "action": "BUY",
          "strike": 26550,
          "type": "CE",
-         "est_premium": 37.7
+         "est_premium": 38.5
         },
         {
          "action": "SELL",
          "strike": 25400,
          "type": "PE",
-         "est_premium": 50.1
+         "est_premium": 51.0
         },
         {
          "action": "BUY",
          "strike": 25250,
          "type": "PE",
-         "est_premium": 29.0
+         "est_premium": 29.7
         }
        ],
-       "net_premium": 45.3,
-       "max_loss": 6806,
-       "max_reward": 2944
+       "net_premium": 45.8,
+       "max_loss": 6773,
+       "max_reward": 2977
       },
       "verdict": {
        "decision": "SKIP",
@@ -193,37 +193,37 @@
         "action": "SELL",
         "strike": 25900,
         "type": "CE",
-        "est_premium": 233.9
+        "est_premium": 235.4
        },
        {
         "action": "SELL",
         "strike": 25900,
         "type": "PE",
-        "est_premium": 209.5
+        "est_premium": 211.0
        },
        {
         "action": "BUY",
         "strike": 26500,
         "type": "CE",
-        "est_premium": 44.7
+        "est_premium": 45.6
        },
        {
         "action": "BUY",
         "strike": 25300,
         "type": "PE",
-        "est_premium": 35.0
+        "est_premium": 35.8
        }
       ],
-      "net_premium": 363.7,
-      "max_loss": 15360,
-      "max_reward": 23640,
-      "reward_risk": 1.54,
+      "net_premium": 365.0,
+      "max_loss": 15275,
+      "max_reward": 23725,
+      "reward_risk": 1.55,
       "entry": "Enter only if NIFTY opens within \u00b150 of 25,900",
-      "target": "Buy back at \u20b9254.6 (keep ~30% of credit)",
+      "target": "Buy back at \u20b9255.5 (keep ~30% of credit)",
       "stop_loss": "NIFTY moves beyond 25,600 / 26,200",
       "breakeven": [
-       25536,
-       26264
+       25535,
+       26265
       ],
       "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
       "verdict": {
@@ -280,8 +280,8 @@
     "lot_size": 30,
     "expiry": "2026-12-29",
     "days_to_expiry": 27.75,
-    "iv_used_pct": 20.57,
-    "expected_move": 3640,
+    "iv_used_pct": 20.71,
+    "expected_move": 3664,
     "levels": {
      "prev_close": 64168.05,
      "ema20": 61435.26,
@@ -293,7 +293,7 @@
       "R1": 64548.98,
       "S1": 63901.13,
       "R2": 64929.92,
-      "S2": 63634.21
+      "S2": 63634.22
      }
     },
     "strategies": [
@@ -302,39 +302,39 @@
       "legs": [
        {
         "action": "SELL",
-        "strike": 67400,
+        "strike": 67500,
         "type": "CE",
-        "est_premium": 463.8
+        "est_premium": 450.6
        },
        {
         "action": "BUY",
-        "strike": 69200,
+        "strike": 69300,
         "type": "CE",
-        "est_premium": 193.1
+        "est_premium": 187.8
        },
        {
         "action": "SELL",
         "strike": 60900,
         "type": "PE",
-        "est_premium": 289.7
+        "est_premium": 295.5
        },
        {
         "action": "BUY",
         "strike": 59100,
         "type": "PE",
-        "est_premium": 93.6
+        "est_premium": 96.6
        }
       ],
-      "net_premium": 466.8,
-      "max_loss": 39996,
-      "max_reward": 14004,
-      "reward_risk": 0.35,
-      "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 60,900 and 67,400",
-      "target": "Buy back at \u20b9210.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b914,004 per lot)",
+      "net_premium": 461.7,
+      "max_loss": 40149,
+      "max_reward": 13851,
+      "reward_risk": 0.34,
+      "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 60,900 and 67,500",
+      "target": "Buy back at \u20b9207.8 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b913,851 per lot)",
       "breakeven": [
-       60433,
-       67867
+       60438,
+       67962
       ],
       "notes": "Hedged premium selling. Check SPAN margin with your broker.",
       "verdict": {
@@ -382,37 +382,37 @@
         "action": "SELL",
         "strike": 64200,
         "type": "CE",
-        "est_premium": 1595.3
+        "est_premium": 1605.1
        },
        {
         "action": "SELL",
         "strike": 64200,
         "type": "PE",
-        "est_premium": 1310.7
+        "est_premium": 1320.6
        },
        {
         "action": "BUY",
         "strike": 67800,
         "type": "CE",
-        "est_premium": 386.1
+        "est_premium": 393.0
        },
        {
         "action": "BUY",
         "strike": 60600,
         "type": "PE",
-        "est_premium": 244.1
+        "est_premium": 249.3
        }
       ],
-      "net_premium": 2275.8,
-      "max_loss": 39726,
-      "max_reward": 68274,
-      "reward_risk": 1.72,
+      "net_premium": 2283.4,
+      "max_loss": 39498,
+      "max_reward": 68502,
+      "reward_risk": 1.73,
       "entry": "Enter only if BANKNIFTY opens within \u00b1100 of 64,200",
-      "target": "Buy back at \u20b91593.1 (keep ~30% of credit)",
+      "target": "Buy back at \u20b91598.4 (keep ~30% of credit)",
       "stop_loss": "BANKNIFTY moves beyond 62,400 / 66,000",
       "breakeven": [
-       61924,
-       66476
+       61917,
+       66483
       ],
       "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
       "verdict": {
@@ -465,134 +465,134 @@
   },
   "model": {
    "oos_days": 300,
-   "directional_calls": 161,
-   "directional_accuracy": 71.4,
-   "sign_accuracy_all_days": 64.0,
-   "gap_corr": 0.53,
-   "gap_sign_pct": 70.7,
+   "directional_calls": 164,
+   "directional_accuracy": 71.3,
+   "sign_accuracy_all_days": 63.7,
+   "gap_corr": 0.52,
+   "gap_sign_pct": 69.3,
    "trained_rows": 750,
    "version": 55,
    "bias_threshold": 0.2
   }
  },
  "plan": {
-  "generated_at": "2026-12-01T23:35:30.540371+05:30",
+  "generated_at": "2026-12-02T00:07:53.144409+05:30",
   "session": "2026-12-02",
   "stage": "preview",
   "expected_open": {
-   "gap_pct": -0.05,
-   "error_pct": 0.34,
-   "day_pct": -0.24,
-   "snapshot": "Tue 01 Dec 23:35 IST",
+   "gap_pct": -0.16,
+   "error_pct": 0.33,
+   "day_pct": -0.13,
+   "snapshot": "Wed 02 Dec 00:07 IST",
    "stage": "preview",
    "tip": "Flat open expected. Normal entry windows apply.",
    "markets": [
     {
      "key": "es",
      "name": "S&P 500 futures",
-     "move_pct": 0.39
+     "move_pct": 0.76
     },
     {
      "key": "nq",
      "name": "Nasdaq futures",
-     "move_pct": 0.74
+     "move_pct": 1.48
     },
     {
      "key": "ym",
      "name": "Dow futures",
-     "move_pct": 0.15
+     "move_pct": 0.04
     },
     {
      "key": "dax",
      "name": "DAX (Germany)",
-     "move_pct": 0.04
+     "move_pct": 0.38
     },
     {
      "key": "ftse",
      "name": "FTSE 100 (UK)",
-     "move_pct": 0.63
+     "move_pct": 0.69
     },
     {
      "key": "stoxx",
      "name": "Euro Stoxx 50",
-     "move_pct": 0.2
+     "move_pct": 0.43
     },
     {
      "key": "n225",
      "name": "Nikkei 225",
-     "move_pct": 0.0
+     "move_pct": 0.52
     },
     {
      "key": "cl",
      "name": "Crude oil",
-     "move_pct": 3.08
+     "move_pct": 2.85
     },
     {
      "key": "gold",
      "name": "Gold",
-     "move_pct": -1.45
+     "move_pct": -1.69
     },
     {
      "key": "dxy",
      "name": "Dollar index",
-     "move_pct": 0.53
+     "move_pct": 0.36
     },
     {
      "key": "inr",
      "name": "USD/INR",
-     "move_pct": -0.02
+     "move_pct": 0.22
     }
    ],
    "drivers": [
     {
-     "feature": "cl",
-     "label": "Crude oil",
-     "value": 3.08,
-     "contribution_pct": -0.235
-    },
-    {
-     "feature": "dxy",
-     "label": "Dollar index",
-     "value": 0.53,
-     "contribution_pct": -0.191
-    },
-    {
      "feature": "nq",
      "label": "Nasdaq futures",
-     "value": 0.74,
-     "contribution_pct": -0.133
+     "value": 1.48,
+     "contribution_pct": -0.235
     },
     {
      "feature": "es",
      "label": "S&P 500 futures",
-     "value": 0.39,
-     "contribution_pct": 0.13
+     "value": 0.76,
+     "contribution_pct": 0.227
     },
     {
-     "feature": "ftse",
-     "label": "FTSE 100 (UK)",
-     "value": 0.63,
-     "contribution_pct": 0.082
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": 2.85,
+     "contribution_pct": -0.216
     },
     {
-     "feature": "gold",
-     "label": "Gold",
-     "value": -1.45,
-     "contribution_pct": 0.047
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.22,
+     "contribution_pct": -0.139
+    },
+    {
+     "feature": "dxy",
+     "label": "Dollar index",
+     "value": 0.36,
+     "contribution_pct": -0.135
+    },
+    {
+     "feature": "n225",
+     "label": "Nikkei 225",
+     "value": 0.52,
+     "contribution_pct": 0.11
     }
    ],
    "wf": {
     "oos_days": 300,
-    "gap_corr": 0.53,
-    "gap_sign_pct": 70.7,
-    "directional_calls": 169,
-    "directional_accuracy": 71.6
+    "gap_corr": 0.52,
+    "gap_sign_pct": 69.3,
+    "directional_calls": 174,
+    "directional_accuracy": 71.8
    }
   },
   "headline": "Market bias SIDEWAYS \u2014 favour hedged premium selling",
   "bias": "RANGEBOUND",
-  "score": -4,
-  "bias_track_record_pct": 71.4,
+  "score": 6,
+  "bias_track_record_pct": 71.3,
   "options": [
    {
     "index": "NIFTY",
@@ -601,10 +601,10 @@
     "expiry": "2026-12-08",
     "lot_size": 65,
     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,400 and 26,400",
-    "target": "Buy back at \u20b933.4 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
-    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,830 per lot)",
-    "max_loss": 14670,
-    "max_reward": 4830,
+    "target": "Buy back at \u20b933.8 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,888 per lot)",
+    "max_loss": 14612,
+    "max_reward": 4888,
     "reward_risk": 0.33,
     "decision": "SKIP",
     "decision_reason": "No tested structure qualifies for today. 6 days before: this setup lost money historically (65.0% wins, avg \u20b9-1,156 per lot over 40 trades).",
@@ -649,30 +649,30 @@
        "action": "SELL",
        "strike": 26400,
        "type": "CE",
-       "est_premium": 61.9
+       "est_premium": 63.0
       },
       {
        "action": "BUY",
        "strike": 26550,
        "type": "CE",
-       "est_premium": 37.7
+       "est_premium": 38.5
       },
       {
        "action": "SELL",
        "strike": 25400,
        "type": "PE",
-       "est_premium": 50.1
+       "est_premium": 51.0
       },
       {
        "action": "BUY",
        "strike": 25250,
        "type": "PE",
-       "est_premium": 29.0
+       "est_premium": 29.7
       }
      ],
-     "net_premium": 45.3,
-     "max_loss": 6806,
-     "max_reward": 2944
+     "net_premium": 45.8,
+     "max_loss": 6773,
+     "max_reward": 2977
     },
     "money_needed": 94622,
     "money_basis": "margin for the sold options (estimate)"
@@ -680,15 +680,15 @@
    {
     "index": "BANKNIFTY",
     "strategy": "Iron Condor",
-    "legs": "SELL 67400 CE + BUY 69200 CE + SELL 60900 PE + BUY 59100 PE",
+    "legs": "SELL 67500 CE + BUY 69300 CE + SELL 60900 PE + BUY 59100 PE",
     "expiry": "2026-12-29",
     "lot_size": 30,
-    "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 60,900 and 67,400",
-    "target": "Buy back at \u20b9210.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b914,004 per lot)",
-    "max_loss": 39996,
-    "max_reward": 14004,
-    "reward_risk": 0.35,
+    "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 60,900 and 67,500",
+    "target": "Buy back at \u20b9207.8 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b913,851 per lot)",
+    "max_loss": 40149,
+    "max_reward": 13851,
+    "reward_risk": 0.34,
     "decision": "SKIP",
     "decision_reason": "No tested structure qualifies for today. 2+ weeks before: this setup lost money historically (68.9% wins, avg \u20b9-336 per lot over 45 trades).",
     "enter_at": "10:15 IST, after the first hour",
@@ -733,7 +733,7 @@
   "stocks": [],
   "stock_options": [],
   "capital": 15000,
-  "momentum_money": 14406,
+  "momentum_money": 14507,
   "put_gate_open": false,
   "market_gate_open": true,
   "events": [],
