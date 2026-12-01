@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:07:26.647037+05:30",
+ "generated_at": "2026-12-01T07:13:26.789723+05:30",
  "target_session": "2026-12-01",
  "reference_date": "2026-11-30",
  "us_session_used": "2026-11-30",
@@ -7,58 +7,58 @@
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "last": 7349.2,
-   "change": 0.709,
+   "last": 7344.73,
+   "change": 0.647,
    "change_unit": "%",
    "as_of": "2026-11-30"
   },
   {
    "name": "Nasdaq",
    "symbol": "^IXIC",
-   "last": 24447.86,
-   "change": 1.319,
+   "last": 24479.21,
+   "change": 1.449,
    "change_unit": "%",
    "as_of": "2026-11-30"
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "last": 50889.82,
-   "change": 0.226,
+   "last": 50823.73,
+   "change": 0.096,
    "change_unit": "%",
    "as_of": "2026-11-30"
   },
   {
    "name": "US 10Y Yield",
    "symbol": "^TNX",
-   "last": 4.95,
-   "change": 0.013,
+   "last": 4.92,
+   "change": -0.013,
    "change_unit": "pts",
-   "as_of": "2026-11-30"
-  },
-  {
-   "name": "Crude Oil",
-   "symbol": "CL=F",
-   "last": 83.26,
-   "change": 0.217,
-   "change_unit": "%",
    "as_of": "2026-11-30"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 104.45,
-   "change": 0.421,
+   "last": 104.4,
+   "change": 0.379,
    "change_unit": "%",
    "as_of": "2026-11-30"
   },
   {
    "name": "Nikkei 225",
    "symbol": "^N225",
-   "last": 58711.11,
-   "change": 2.108,
+   "last": 59984.28,
+   "change": -0.144,
    "change_unit": "%",
-   "as_of": "2026-11-27"
+   "as_of": "2026-12-01"
+  },
+  {
+   "name": "Hang Seng",
+   "symbol": "^HSI",
+   "last": 22902.43,
+   "change": 0.915,
+   "change_unit": "%",
+   "as_of": "2026-11-30"
   },
   {
    "name": "India VIX",
@@ -87,60 +87,67 @@
  ],
  "bias": {
   "label": "BULLISH",
-  "score": 92,
-  "z": 1.622,
-  "model_z": 0.892,
-  "predicted_nifty_move_pct": 0.67,
-  "typical_daily_move_pct": 0.75,
+  "score": 68,
+  "z": 0.837,
+  "model_z": 0.107,
+  "predicted_nifty_move_pct": 0.08,
+  "typical_daily_move_pct": 0.728,
   "source": "pre-open global snapshot",
   "india_vix": 16.23,
   "components": [
    {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 1.71,
-    "contribution_pct": 0.543
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": -1.75,
+    "contribution_pct": 0.115
    },
    {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 3.05,
-    "contribution_pct": -0.523
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 16.55,
+    "contribution_pct": 0.06
    },
    {
-    "feature": "n225",
-    "label": "Nikkei 225",
-    "value": 2.25,
-    "contribution_pct": 0.466
-   },
-   {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": -0.74,
-    "contribution_pct": 0.428
+    "feature": "nprev",
+    "label": "Nifty previous day",
+    "value": 2.12,
+    "contribution_pct": -0.044
    },
    {
     "feature": "dxy",
     "label": "Dollar index",
-    "value": 0.61,
-    "contribution_pct": -0.245
+    "value": 0.1,
+    "contribution_pct": -0.039
    },
    {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -1.37,
-    "contribution_pct": 0.104
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": -0.48,
+    "contribution_pct": -0.033
+   },
+   {
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": -0.01,
+    "contribution_pct": 0.012
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.387,
+   "score": 0.36,
    "count": 40,
    "label": "POSITIVE"
   },
   "weight": 0.365,
   "headlines": [
+   {
+    "title": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-update-asian-stocks-rise-on-ai-trade-bonds-hold-losses/articleshow/136310759.cms",
+    "published": "Tue, 01 Dec 2026 06:30:13 +0530",
+    "sentiment": -0.318
+   },
    {
     "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
     "source": "ET Markets",
@@ -170,11 +177,11 @@
     "sentiment": 0.0
    },
    {
-    "title": "Nasdaq jumps over 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
+    "title": "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
     "source": "ET Markets",
     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
     "published": "Mon, 30 Nov 2026 18:45:57 +0530",
-    "sentiment": 0.44
+    "sentiment": 0.625
    },
    {
     "title": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
@@ -217,23 +224,16 @@
     "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
     "published": "Mon, 30 Nov 2026 14:03:59 +0530",
     "sentiment": 0.896
-   },
-   {
-    "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
-    "published": "Mon, 30 Nov 2026 13:51:18 +0530",
-    "sentiment": 0.0
    }
   ]
  },
  "model": {
   "oos_days": 300,
-  "directional_calls": 164,
-  "directional_accuracy": 70.7,
-  "sign_accuracy_all_days": 63.0,
-  "gap_corr": 0.53,
-  "gap_sign_pct": 69.7,
+  "directional_calls": 194,
+  "directional_accuracy": 70.6,
+  "sign_accuracy_all_days": 64.7,
+  "gap_corr": 0.69,
+  "gap_sign_pct": 69.3,
   "trained_rows": 750,
   "version": 54,
   "bias_threshold": 0.2
@@ -387,7 +387,7 @@
      "P": 64351.02,
      "R1": 65223.28,
      "S1": 63914.88,
-     "R2": 65659.42,
+     "R2": 65659.41,
      "S2": 63042.62
     }
    },
@@ -524,131 +524,131 @@
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Tue 01 Dec 00:07 IST",
-  "stage": "preview",
-  "expected_gap_pct": 1.37,
-  "gap_typical_error_pct": 0.34,
-  "expected_day_pct": 0.67,
-  "z": 0.892,
-  "typical_daily_move_pct": 0.75,
+  "snapshot_ist": "Tue 01 Dec 07:13 IST",
+  "stage": "final",
+  "expected_gap_pct": 0.04,
+  "gap_typical_error_pct": 0.31,
+  "expected_day_pct": 0.08,
+  "z": 0.107,
+  "typical_daily_move_pct": 0.728,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 1.71
+    "move_pct": 0.07
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 3.05
+    "move_pct": -0.01
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 1.18
+    "move_pct": -0.16
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": -0.32
+    "move_pct": -0.48
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": -0.03
+    "move_pct": -0.28
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": -0.0
+    "move_pct": -0.3
    },
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": 2.25
+    "move_pct": -0.09
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": -1.37
+    "move_pct": -1.75
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 1.3
+    "move_pct": -1.76
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.61
+    "move_pct": 0.1
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": -0.74
+    "move_pct": 0.0
    }
   ],
   "drivers": [
    {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 1.71,
-    "contribution_pct": 0.543
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": -1.75,
+    "contribution_pct": 0.115
    },
    {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 3.05,
-    "contribution_pct": -0.523
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 16.55,
+    "contribution_pct": 0.06
    },
    {
-    "feature": "n225",
-    "label": "Nikkei 225",
-    "value": 2.25,
-    "contribution_pct": 0.466
-   },
-   {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": -0.74,
-    "contribution_pct": 0.428
+    "feature": "nprev",
+    "label": "Nifty previous day",
+    "value": 2.12,
+    "contribution_pct": -0.044
    },
    {
     "feature": "dxy",
     "label": "Dollar index",
-    "value": 0.61,
-    "contribution_pct": -0.245
+    "value": 0.1,
+    "contribution_pct": -0.039
    },
    {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -1.37,
-    "contribution_pct": 0.104
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": -0.48,
+    "contribution_pct": -0.033
+   },
+   {
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": -0.01,
+    "contribution_pct": 0.012
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.53,
-   "gap_sign_pct": 69.7,
-   "directional_calls": 174,
-   "directional_accuracy": 70.7
+   "gap_corr": 0.69,
+   "gap_sign_pct": 69.3,
+   "directional_calls": 200,
+   "directional_accuracy": 70.5
   },
   "vix": 16.55
  },
  "global_table": {
-  "updated": "2026-12-01T00:07:42.389439+05:30",
+  "updated": "2026-12-01T07:13:41.391883+05:30",
   "rows": [
    {
     "group": "US, last close",
-    "move": "S&P 500 +0.7%, Nasdaq +1.3%, Dow +0.2%",
+    "move": "S&P 500 +0.7%, Nasdaq +1.4%, Dow +0.1%",
     "effect": "green",
     "note": "Positive lead for India"
    },
    {
     "group": "US futures now",
-    "move": "S&P +1.71%, Nasdaq +3.05%, Dow +1.18% (since Nifty's close)",
-    "effect": "green",
-    "note": "Futures point to a firmer open"
+    "move": "S&P +0.07%, Nasdaq -0.01%, Dow -0.16% (since Nifty's close)",
+    "effect": "flat",
+    "note": "Flat"
    },
    {
     "group": "Europe, last close",
@@ -658,33 +658,33 @@
    },
    {
     "group": "Asia today",
-    "move": "Nikkei +2.3%, Hang Seng +0.9%, Kospi +6.2%",
-    "effect": "green",
-    "note": "Strong"
+    "move": "Nikkei -0.2%, Hang Seng -1.1%, Kospi +1.7%",
+    "effect": "flat",
+    "note": "Mixed / flat"
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$83, Brent ~$89 (+0.4%)",
+    "move": "WTI ~$82, Brent ~$88 (-0.1%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "US 10-year yield",
-    "move": "4.95% (+1 bp)",
+    "move": "4.92% (-2 bp)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Dollar index",
-    "move": "104.45 (+0.42%)",
-    "effect": "red",
-    "note": "Strong dollar weighs on India"
+    "move": "104.41 (+0.02%)",
+    "effect": "flat",
+    "note": "Steady"
    },
    {
     "group": "Rupee",
-    "move": "92.29 per $ (-0.74%)",
-    "effect": "green",
-    "note": "Rupee strengthening"
+    "move": "92.29 per $ (+0.00%)",
+    "effect": "flat",
+    "note": "Steady"
    },
    {
     "group": "India VIX (fear)",
@@ -694,14 +694,14 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "+1.37% (\u00b10.34%)",
-    "effect": "green",
-    "note": "Combined forecast from all markets (preview)",
+    "move": "+0.04% (\u00b10.31%)",
+    "effect": "flat",
+    "note": "Combined forecast from all markets (final)",
     "model": true
    }
   ],
-  "tilt": "positive",
-  "score": 3
+  "tilt": "mixed",
+  "score": 1
  },
  "notes": [
   "GIFT Nifty has no free data feed; the pre-open model reads what drives it (US/Dow futures, Europe, Asia, crude, rupee).",
