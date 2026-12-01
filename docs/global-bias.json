@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T07:13:26.789723+05:30",
- "target_session": "2026-12-01",
- "reference_date": "2026-11-30",
- "us_session_used": "2026-11-30",
+ "generated_at": "2026-12-01T16:18:00.945170+05:30",
+ "target_session": "2026-12-02",
+ "reference_date": "2026-12-01",
+ "us_session_used": "2026-12-01",
  "tickers": [
   {
    "name": "S&P 500",
@@ -37,298 +37,322 @@
    "as_of": "2026-11-30"
   },
   {
+   "name": "Crude Oil",
+   "symbol": "CL=F",
+   "last": 83.78,
+   "change": 1.675,
+   "change_unit": "%",
+   "as_of": "2026-12-01"
+  },
+  {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 104.4,
-   "change": 0.379,
+   "last": 104.13,
+   "change": -0.249,
    "change_unit": "%",
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "name": "Nikkei 225",
    "symbol": "^N225",
-   "last": 59984.28,
-   "change": -0.144,
+   "last": 60355.85,
+   "change": 0.475,
    "change_unit": "%",
    "as_of": "2026-12-01"
   },
   {
    "name": "Hang Seng",
    "symbol": "^HSI",
-   "last": 22902.43,
-   "change": 0.915,
+   "last": 22800.89,
+   "change": -0.443,
    "change_unit": "%",
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "name": "India VIX",
    "symbol": "^INDIAVIX",
-   "last": 16.23,
-   "change": -1.934,
+   "last": 15.77,
+   "change": -2.398,
    "change_unit": "%",
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "name": "Nifty 50",
    "symbol": "^NSEI",
-   "last": 26150.55,
-   "change": 2.122,
+   "last": 25893.25,
+   "change": -0.984,
    "change_unit": "%",
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   },
   {
    "name": "Bank Nifty",
    "symbol": "^NSEBANK",
-   "last": 64787.15,
-   "change": 2.77,
+   "last": 64168.05,
+   "change": -0.956,
    "change_unit": "%",
-   "as_of": "2026-11-30"
+   "as_of": "2026-12-01"
   }
  ],
  "bias": {
   "label": "BULLISH",
-  "score": 68,
-  "z": 0.837,
-  "model_z": 0.107,
-  "predicted_nifty_move_pct": 0.08,
-  "typical_daily_move_pct": 0.728,
+  "score": 56,
+  "z": 0.635,
+  "model_z": 0.158,
+  "predicted_nifty_move_pct": 0.12,
+  "typical_daily_move_pct": 0.778,
   "source": "pre-open global snapshot",
-  "india_vix": 16.23,
+  "india_vix": 15.77,
   "components": [
    {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -1.75,
-    "contribution_pct": 0.115
+    "feature": "nprev",
+    "label": "Nifty previous day",
+    "value": -0.98,
+    "contribution_pct": 0.05
    },
    {
     "feature": "vix",
     "label": "India VIX level",
-    "value": 16.55,
-    "contribution_pct": 0.06
+    "value": 15.77,
+    "contribution_pct": 0.048
    },
    {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": 2.12,
-    "contribution_pct": -0.044
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.0,
+    "contribution_pct": 0.013
    },
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.1,
-    "contribution_pct": -0.039
-   },
-   {
-    "feature": "dax",
-    "label": "DAX (Germany)",
-    "value": -0.48,
-    "contribution_pct": -0.033
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.0,
+    "contribution_pct": -0.008
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.01,
-    "contribution_pct": 0.012
+    "value": 0.0,
+    "contribution_pct": -0.005
+   },
+   {
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": 0.0,
+    "contribution_pct": 0.004
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.36,
+   "score": 0.204,
    "count": 40,
    "label": "POSITIVE"
   },
-  "weight": 0.365,
+  "weight": 0.351,
   "headlines": [
    {
-    "title": "Global Market Today: Asian stocks rise on AI trade, bonds hold losses",
+    "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-update-asian-stocks-rise-on-ai-trade-bonds-hold-losses/articleshow/136310759.cms",
-    "published": "Tue, 01 Dec 2026 06:30:13 +0530",
-    "sentiment": -0.318
+    "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
+    "published": "Tue, 01 Dec 2026 15:57:48 +0530",
+    "sentiment": -0.25
    },
    {
-    "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+    "title": "Top of the money pile! In and out of $1 trillion club, Elon Musk still dwarfs everyone",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
-    "published": "Mon, 30 Nov 2026 22:18:14 +0530",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-of-the-money-pile-in-and-out-of-1-trillion-club-elon-musk-still-dwarfs-everyone/slideshow/136325131.cms",
+    "published": "Tue, 01 Dec 2026 15:37:18 +0530",
+    "sentiment": 0.271
+   },
+   {
+    "title": "Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-dividends-7-stocks-that-offer-shareholders-exclusive-discounts-and-other-perks/slideshow/136321775.cms",
+    "published": "Tue, 01 Dec 2026 14:08:24 +0530",
+    "sentiment": 0.128
+   },
+   {
+    "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms",
+    "published": "Tue, 01 Dec 2026 13:39:22 +0530",
+    "sentiment": 0.898
+   },
+   {
+    "title": "\u200bSpaceX and Tesla could merge before the end of 2026. 5 key things to know",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/spacex-and-tesla-could-merge-before-2026-ends-5-things-you-need-to-know/slideshow/136317867.cms",
+    "published": "Tue, 01 Dec 2026 12:31:03 +0530",
     "sentiment": 0.0
    },
    {
-    "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
+    "title": "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
-    "published": "Mon, 30 Nov 2026 21:11:05 +0530",
+    "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-and-altcoins-how-did-their-performance-compare-in-2026/articleshow/136317320.cms",
+    "published": "Tue, 01 Dec 2026 12:28:08 +0530",
     "sentiment": 0.0
    },
    {
-    "title": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
+    "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
-    "published": "Mon, 30 Nov 2026 20:46:51 +0530",
-    "sentiment": 0.477
+    "link": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
+    "published": "Tue, 01 Dec 2026 11:28:03 +0530",
+    "sentiment": -0.153
    },
    {
-    "title": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
+    "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
-    "published": "Mon, 30 Nov 2026 20:39:17 +0530",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
+    "published": "Tue, 01 Dec 2026 11:24:35 +0530",
+    "sentiment": 0.599
+   },
+   {
+    "title": "Bloom Energy shares soar 18% after SpaceX AI data centre deal",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/bloom-energy-shares-soar-18-after-spacex-ai-data-centre-deal/slideshow/136315616.cms",
+    "published": "Tue, 01 Dec 2026 11:16:52 +0530",
+    "sentiment": 0.511
+   },
+   {
+    "title": "Coal India Share Price Live Updates: Coal India Ltd Dividend Updates",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/coal-india-ltd-share-price-today-live-01-dec-2026/liveblog/136313915.cms",
+    "published": "Tue, 01 Dec 2026 10:05:08 +0530",
+    "sentiment": 0.459
+   },
+   {
+    "title": "Reliance, Adani Power among 10 stocks with sharpest fall in promoter holdings in Q2. Own any?",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/reliance-adani-power-among-10-stocks-with-sharpest-fall-in-promoter-holdings-in-q2-own-any/slideshow/136313419.cms",
+    "published": "Tue, 01 Dec 2026 09:34:16 +0530",
     "sentiment": 0.0
    },
    {
-    "title": "US market ends higher as AI stocks extend rebound; S&amp;P 500 posts second gain: Stock Market Highlights",
+    "title": "TD Power Systems among 4 stocks showing RSI trending up",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
-    "published": "Mon, 30 Nov 2026 18:45:57 +0530",
-    "sentiment": 0.625
-   },
-   {
-    "title": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-holdings-and-investments-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-24-in-a-month/slideshow/136296341.cms",
-    "published": "Mon, 30 Nov 2026 17:55:53 +0530",
-    "sentiment": 0.382
-   },
-   {
-    "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
-    "published": "Mon, 30 Nov 2026 16:07:37 +0530",
-    "sentiment": 0.612
-   },
-   {
-    "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-    "published": "Mon, 30 Nov 2026 15:11:26 +0530",
-    "sentiment": 0.296
-   },
-   {
-    "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
-    "published": "Mon, 30 Nov 2026 14:16:04 +0530",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/td-power-systems-among-4-stocks-showing-rsi-trending-up/slideshow/136313254.cms",
+    "published": "Tue, 01 Dec 2026 09:29:03 +0530",
     "sentiment": 0.0
-   },
-   {
-    "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
-    "published": "Mon, 30 Nov 2026 14:04:50 +0530",
-    "sentiment": 0.557
-   },
-   {
-    "title": "European shares gain on tech boost, Spain election optimism",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
-    "published": "Mon, 30 Nov 2026 14:03:59 +0530",
-    "sentiment": 0.896
    }
   ]
  },
  "model": {
   "oos_days": 300,
-  "directional_calls": 194,
-  "directional_accuracy": 70.6,
-  "sign_accuracy_all_days": 64.7,
-  "gap_corr": 0.69,
-  "gap_sign_pct": 69.3,
+  "directional_calls": 66,
+  "directional_accuracy": 65.2,
+  "sign_accuracy_all_days": 54.7,
+  "gap_corr": 0.28,
+  "gap_sign_pct": 55.3,
   "trained_rows": 750,
-  "version": 54,
+  "version": 55,
   "bias_threshold": 0.2
  },
  "options": {
   "NIFTY": {
    "index": "NIFTY",
-   "spot": 26150.55,
-   "atm": 26150,
+   "spot": 25893.25,
+   "atm": 25900,
    "lot_size": 65,
-   "expiry": "2026-12-01",
-   "days_to_expiry": 0.75,
-   "iv_used_pct": 16.23,
-   "expected_move": 192,
+   "expiry": "2026-12-08",
+   "days_to_expiry": 6.75,
+   "iv_used_pct": 15.77,
+   "expected_move": 555,
    "levels": {
-    "prev_close": 26150.55,
-    "ema20": 25049.71,
-    "support": 25869.95,
-    "resistance": 26290.85,
-    "atr": 369.34,
+    "prev_close": 25893.25,
+    "ema20": 25130.05,
+    "support": 25812.68,
+    "resistance": 26025.48,
+    "atr": 363.4,
     "pivots": {
-     "P": 26010.25,
-     "R1": 26290.85,
-     "S1": 25869.95,
-     "R2": 26431.15,
-     "S2": 25589.35
+     "P": 25944.92,
+     "R1": 26025.48,
+     "S1": 25812.68,
+     "R2": 26157.72,
+     "S2": 25732.12
     }
    },
    "strategies": [
-    {
-     "name": "Bull Call Spread",
-     "legs": [
-      {
-       "action": "BUY",
-       "strike": 26150,
-       "type": "CE",
-       "est_premium": 78.8
-      },
-      {
-       "action": "SELL",
-       "strike": 26250,
-       "type": "CE",
-       "est_premium": 38.3
-      }
-     ],
-     "net_premium": -40.5,
-     "max_loss": 2632,
-     "max_reward": 3868,
-     "reward_risk": 1.47,
-     "entry": "Enter on dips that hold above 25,870 (EMA20 / S1 support zone)",
-     "target": "Exit spread near \u20b976.2 or NIFTY at 26,250",
-     "stop_loss": "Spread falls to \u20b920.2, or NIFTY closes below 25,589",
-     "breakeven": [
-      26190
-     ],
-     "notes": "Defined risk. Preferred structure.",
-     "verdict": {
-      "decision": "SKIP",
-      "dte": 0,
-      "stats": null,
-      "reason": "Expiry day: a trade opened today can't be tested on NSE's closing prices, and the earlier model test lost money on expiry-day entries."
-     }
-    },
     {
      "name": "Bull Put Spread",
      "legs": [
       {
        "action": "SELL",
-       "strike": 26000,
+       "strike": 25400,
        "type": "PE",
-       "est_premium": 22.9
+       "est_premium": 50.1
       },
       {
        "action": "BUY",
-       "strike": 25900,
+       "strike": 25100,
        "type": "PE",
-       "est_premium": 8.2
+       "est_premium": 15.8
       }
      ],
-     "net_premium": 14.7,
-     "max_loss": 5544,
-     "max_reward": 956,
-     "reward_risk": 0.17,
-     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 26,000",
-     "target": "Buy back at \u20b96.6 (keep ~55% of credit), else hold to expiry Tue 01 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b9956 per lot)",
+     "net_premium": 34.3,
+     "max_loss": 17270,
+     "max_reward": 2230,
+     "reward_risk": 0.13,
+     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,400",
+     "target": "Buy back at \u20b915.4 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,230 per lot)",
      "breakeven": [
-      25985
+      25366
      ],
      "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
       "decision": "SKIP",
-      "dte": 0,
-      "stats": null,
-      "reason": "Expiry day: a trade opened today can't be tested on NSE's closing prices, and the earlier model test lost money on expiry-day entries."
+      "dte": 6,
+      "stats": {
+       "trades": 145,
+       "win_pct": 57.9,
+       "avg_pnl": -288,
+       "worst": -9210,
+       "best": 3650,
+       "total": -41860,
+       "sample": "days the model called BULLISH"
+      },
+      "reason": "On days the model called BULLISH, this spread lost overall (57.9% wins, avg \u20b9-288 per lot over 145 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "Bull Call Spread",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 25900,
+       "type": "CE",
+       "est_premium": 233.9
+      },
+      {
+       "action": "SELL",
+       "strike": 26200,
+       "type": "CE",
+       "est_premium": 111.6
+      }
+     ],
+     "net_premium": -122.3,
+     "max_loss": 7950,
+     "max_reward": 11550,
+     "reward_risk": 1.45,
+     "entry": "Enter on dips that hold above 25,813 (EMA20 / S1 support zone)",
+     "target": "Exit spread near \u20b9228.9 or NIFTY at 26,200",
+     "stop_loss": "Spread falls to \u20b961.2, or NIFTY closes below 25,732",
+     "breakeven": [
+      26022
+     ],
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 6,
+      "stats": {
+       "trades": 150,
+       "win_pct": 36.0,
+       "avg_pnl": -765,
+       "worst": -8128,
+       "best": 10202,
+       "total": -114880,
+       "sample": "days the model called BULLISH"
+      },
+      "reason": "On days the model called BULLISH, this spread lost overall (36.0% wins, avg \u20b9-765 per lot over 150 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
@@ -336,25 +360,25 @@
      "legs": [
       {
        "action": "BUY",
-       "strike": 26150,
+       "strike": 25900,
        "type": "CE",
-       "est_premium": 78.8
+       "est_premium": 233.9
       }
      ],
-     "net_premium": -78.8,
-     "max_loss": 5122,
-     "max_reward": 4650,
-     "reward_risk": 0.91,
-     "entry": "Enter on dips that hold above 25,870 (EMA20 / S1 support zone)",
-     "target": "Premium \u2248 \u20b9150.3 (NIFTY near 26,291)",
-     "stop_loss": "Premium \u20b955.2 (-30%), or NIFTY closes below 25,589",
+     "net_premium": -233.9,
+     "max_loss": 15204,
+     "max_reward": 4485,
+     "reward_risk": 0.29,
+     "entry": "Enter on dips that hold above 25,813 (EMA20 / S1 support zone)",
+     "target": "Premium \u2248 \u20b9302.9 (NIFTY near 26,025)",
+     "stop_loss": "Premium \u20b9163.7 (-30%), or NIFTY closes below 25,732",
      "breakeven": [
-      26229
+      26134
      ],
      "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
-      "dte": 0,
+      "dte": 6,
       "reason": "ATM Call Buy is not tested by the options lab.",
       "stats": null
      }
@@ -363,32 +387,40 @@
    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
    "setup": {
     "decision": "SKIP",
-    "dte": 0,
-    "stats": null,
-    "reason": "No tested structure qualifies for today. Expiry day: a trade opened today can't be tested on NSE's closing prices, and the earlier model test lost money on expiry-day entries."
+    "dte": 6,
+    "stats": {
+     "trades": 145,
+     "win_pct": 57.9,
+     "avg_pnl": -288,
+     "worst": -9210,
+     "best": 3650,
+     "total": -41860,
+     "sample": "days the model called BULLISH"
+    },
+    "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (57.9% wins, avg \u20b9-288 per lot over 145 trades). A good-looking slice is not trusted on its own."
    }
   },
   "BANKNIFTY": {
    "index": "BANKNIFTY",
-   "spot": 64787.15,
-   "atm": 64800,
+   "spot": 64168.05,
+   "atm": 64200,
    "lot_size": 30,
    "expiry": "2026-12-29",
-   "days_to_expiry": 28.75,
-   "iv_used_pct": 21.87,
-   "expected_move": 3977,
+   "days_to_expiry": 27.75,
+   "iv_used_pct": 20.57,
+   "expected_move": 3640,
    "levels": {
-    "prev_close": 64787.15,
-    "ema20": 61147.6,
-    "support": 63914.88,
-    "resistance": 65223.28,
-    "atr": 1135.27,
+    "prev_close": 64168.05,
+    "ema20": 61435.26,
+    "support": 63901.13,
+    "resistance": 64548.98,
+    "atr": 1109.32,
     "pivots": {
-     "P": 64351.02,
-     "R1": 65223.28,
-     "S1": 63914.88,
-     "R2": 65659.41,
-     "S2": 63042.62
+     "P": 64282.07,
+     "R1": 64548.98,
+     "S1": 63901.13,
+     "R2": 64929.92,
+     "S2": 63634.21
     }
    },
    "strategies": [
@@ -397,41 +429,41 @@
      "legs": [
       {
        "action": "SELL",
-       "strike": 61200,
+       "strike": 60900,
        "type": "PE",
-       "est_premium": 314.2
+       "est_premium": 289.7
       },
       {
        "action": "BUY",
-       "strike": 59200,
+       "strike": 59100,
        "type": "PE",
-       "est_premium": 98.4
+       "est_premium": 93.6
       }
      ],
-     "net_premium": 215.8,
-     "max_loss": 53526,
-     "max_reward": 6474,
+     "net_premium": 196.1,
+     "max_loss": 48117,
+     "max_reward": 5883,
      "reward_risk": 0.12,
-     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,200",
-     "target": "Buy back at \u20b997.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b96,474 per lot)",
+     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 60,900",
+     "target": "Buy back at \u20b988.2 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,883 per lot)",
      "breakeven": [
-      60984
+      60704
      ],
      "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
       "decision": "SKIP",
-      "dte": 28,
+      "dte": 27,
       "stats": {
-       "trades": 162,
-       "win_pct": 71.6,
-       "avg_pnl": 66,
+       "trades": 163,
+       "win_pct": 69.9,
+       "avg_pnl": -47,
        "worst": -14563,
        "best": 4611,
-       "total": 10837,
+       "total": -7757,
        "sample": "days the model called BULLISH"
       },
-      "reason": "On days the model called BULLISH, this spread lost overall (71.6% wins, avg \u20b966 per lot over 162 trades). A good-looking slice is not trusted on its own."
+      "reason": "On days the model called BULLISH, this spread lost overall (69.9% wins, avg \u20b9-47 per lot over 163 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
@@ -439,41 +471,41 @@
      "legs": [
       {
        "action": "BUY",
-       "strike": 64800,
+       "strike": 64200,
        "type": "CE",
-       "est_premium": 1746.4
+       "est_premium": 1595.3
       },
       {
        "action": "SELL",
-       "strike": 66800,
+       "strike": 66000,
        "type": "CE",
-       "est_premium": 907.2
+       "est_premium": 836.7
       }
      ],
-     "net_premium": -839.2,
-     "max_loss": 25176,
-     "max_reward": 34824,
-     "reward_risk": 1.38,
-     "entry": "Enter on dips that hold above 63,915 (EMA20 / S1 support zone)",
-     "target": "Exit spread near \u20b91535.7 or BANKNIFTY at 66,800",
-     "stop_loss": "Spread falls to \u20b9419.6, or BANKNIFTY closes below 63,043",
+     "net_premium": -758.6,
+     "max_loss": 22758,
+     "max_reward": 31242,
+     "reward_risk": 1.37,
+     "entry": "Enter on dips that hold above 63,901 (EMA20 / S1 support zone)",
+     "target": "Exit spread near \u20b91383.4 or BANKNIFTY at 66,000",
+     "stop_loss": "Spread falls to \u20b9379.3, or BANKNIFTY closes below 63,634",
      "breakeven": [
-      65639
+      64959
      ],
      "notes": "Defined risk. Preferred structure.",
      "verdict": {
       "decision": "SKIP",
-      "dte": 28,
+      "dte": 27,
       "stats": {
-       "trades": 171,
-       "win_pct": 41.5,
-       "avg_pnl": -650,
+       "trades": 172,
+       "win_pct": 41.9,
+       "avg_pnl": -668,
        "worst": -11570,
        "best": 11404,
-       "total": -111160,
+       "total": -114946,
        "sample": "days the model called BULLISH"
       },
-      "reason": "On days the model called BULLISH, this spread lost overall (41.5% wins, avg \u20b9-650 per lot over 171 trades). A good-looking slice is not trusted on its own."
+      "reason": "On days the model called BULLISH, this spread lost overall (41.9% wins, avg \u20b9-668 per lot over 172 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
@@ -481,25 +513,25 @@
      "legs": [
       {
        "action": "BUY",
-       "strike": 64800,
+       "strike": 64200,
        "type": "CE",
-       "est_premium": 1746.4
+       "est_premium": 1595.3
       }
      ],
-     "net_premium": -1746.4,
-     "max_loss": 52392,
-     "max_reward": 7120,
-     "reward_risk": 0.14,
-     "entry": "Enter on dips that hold above 63,915 (EMA20 / S1 support zone)",
-     "target": "Premium \u2248 \u20b91983.7 (BANKNIFTY near 65,223)",
-     "stop_loss": "Premium \u20b91222.5 (-30%), or BANKNIFTY closes below 63,043",
+     "net_premium": -1595.3,
+     "max_loss": 47859,
+     "max_reward": 6200,
+     "reward_risk": 0.13,
+     "entry": "Enter on dips that hold above 63,901 (EMA20 / S1 support zone)",
+     "target": "Premium \u2248 \u20b91802.0 (BANKNIFTY near 64,549)",
+     "stop_loss": "Premium \u20b91116.7 (-30%), or BANKNIFTY closes below 63,634",
      "breakeven": [
-      66546
+      65795
      ],
      "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
-      "dte": 28,
+      "dte": 27,
       "reason": "ATM Call Buy is not tested by the options lab.",
       "stats": null
      }
@@ -508,79 +540,79 @@
    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
    "setup": {
     "decision": "SKIP",
-    "dte": 28,
+    "dte": 27,
     "stats": {
-     "trades": 162,
-     "win_pct": 71.6,
-     "avg_pnl": 66,
+     "trades": 163,
+     "win_pct": 69.9,
+     "avg_pnl": -47,
      "worst": -14563,
      "best": 4611,
-     "total": 10837,
+     "total": -7757,
      "sample": "days the model called BULLISH"
     },
-    "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (71.6% wins, avg \u20b966 per lot over 162 trades). A good-looking slice is not trusted on its own."
+    "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (69.9% wins, avg \u20b9-47 per lot over 163 trades). A good-looking slice is not trusted on its own."
    }
   }
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Tue 01 Dec 07:13 IST",
-  "stage": "final",
-  "expected_gap_pct": 0.04,
-  "gap_typical_error_pct": 0.31,
-  "expected_day_pct": 0.08,
-  "z": 0.107,
-  "typical_daily_move_pct": 0.728,
+  "snapshot_ist": "Tue 01 Dec 16:18 IST",
+  "stage": "preview",
+  "expected_gap_pct": 0.06,
+  "gap_typical_error_pct": 0.39,
+  "expected_day_pct": 0.12,
+  "z": 0.158,
+  "typical_daily_move_pct": 0.778,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.07
+    "move_pct": 0.0
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": -0.01
+    "move_pct": 0.0
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": -0.16
+    "move_pct": 0.0
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": -0.48
+    "move_pct": 0.0
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": -0.28
+    "move_pct": 0.0
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": -0.3
+    "move_pct": 0.0
    },
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": -0.09
+    "move_pct": 0.0
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": -1.75
+    "move_pct": 0.0
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": -1.76
+    "move_pct": 0.0
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.1
+    "move_pct": 0.0
    },
    {
     "key": "inr",
@@ -590,53 +622,53 @@
   ],
   "drivers": [
    {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -1.75,
-    "contribution_pct": 0.115
+    "feature": "nprev",
+    "label": "Nifty previous day",
+    "value": -0.98,
+    "contribution_pct": 0.05
    },
    {
     "feature": "vix",
     "label": "India VIX level",
-    "value": 16.55,
-    "contribution_pct": 0.06
+    "value": 15.77,
+    "contribution_pct": 0.048
    },
    {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": 2.12,
-    "contribution_pct": -0.044
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.0,
+    "contribution_pct": 0.013
    },
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.1,
-    "contribution_pct": -0.039
-   },
-   {
-    "feature": "dax",
-    "label": "DAX (Germany)",
-    "value": -0.48,
-    "contribution_pct": -0.033
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.0,
+    "contribution_pct": -0.008
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.01,
-    "contribution_pct": 0.012
+    "value": 0.0,
+    "contribution_pct": -0.005
+   },
+   {
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": 0.0,
+    "contribution_pct": 0.004
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.69,
-   "gap_sign_pct": 69.3,
-   "directional_calls": 200,
-   "directional_accuracy": 70.5
+   "gap_corr": 0.28,
+   "gap_sign_pct": 55.3,
+   "directional_calls": 81,
+   "directional_accuracy": 63.0
   },
-  "vix": 16.55
+  "vix": 15.77
  },
  "global_table": {
-  "updated": "2026-12-01T07:13:41.391883+05:30",
+  "updated": "2026-12-01T16:18:11.537946+05:30",
   "rows": [
    {
     "group": "US, last close",
@@ -646,27 +678,27 @@
    },
    {
     "group": "US futures now",
-    "move": "S&P +0.07%, Nasdaq -0.01%, Dow -0.16% (since Nifty's close)",
+    "move": "S&P +0.00%, Nasdaq +0.00%, Dow +0.00% (since Nifty's close)",
     "effect": "flat",
     "note": "Flat"
    },
    {
     "group": "Europe, last close",
-    "move": "DAX -0.3%, FTSE -0.0%, Euro Stoxx +0.1%",
-    "effect": "flat",
-    "note": "Mixed / flat"
+    "move": "DAX +0.7%, FTSE +0.4%, Euro Stoxx +0.5%",
+    "effect": "green",
+    "note": "Supportive"
    },
    {
     "group": "Asia today",
-    "move": "Nikkei -0.2%, Hang Seng -1.1%, Kospi +1.7%",
-    "effect": "flat",
-    "note": "Mixed / flat"
+    "move": "Nikkei +0.5%, Hang Seng -0.4%, Kospi +1.2%",
+    "effect": "green",
+    "note": "Strong"
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$82, Brent ~$88 (-0.1%)",
-    "effect": "flat",
-    "note": "Steady"
+    "move": "WTI ~$84, Brent ~$90 (+1.8%)",
+    "effect": "red",
+    "note": "Rising oil hurts India"
    },
    {
     "group": "US 10-year yield",
@@ -676,32 +708,32 @@
    },
    {
     "group": "Dollar index",
-    "move": "104.41 (+0.02%)",
+    "move": "104.13 (-0.25%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Rupee",
-    "move": "92.29 per $ (+0.00%)",
+    "move": "92.51 per $ (+0.24%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "India VIX (fear)",
-    "move": "16.16 (-2.4%)",
+    "move": "15.77 (-2.4%)",
     "effect": "flat",
     "note": "Normal"
    },
    {
     "group": "Model: Nifty open",
-    "move": "+0.04% (\u00b10.31%)",
+    "move": "+0.06% (\u00b10.39%)",
     "effect": "flat",
-    "note": "Combined forecast from all markets (final)",
+    "note": "Combined forecast from all markets (preview)",
     "model": true
    }
   ],
-  "tilt": "mixed",
-  "score": 1
+  "tilt": "positive",
+  "score": 2
  },
  "notes": [
   "GIFT Nifty has no free data feed; the pre-open model reads what drives it (US/Dow futures, Europe, Asia, crude, rupee).",
