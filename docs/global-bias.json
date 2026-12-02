@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T16:18:09.789793+05:30",
+ "generated_at": "2026-12-02T20:47:25.731599+05:30",
  "target_session": "2026-12-03",
  "reference_date": "2026-12-02",
  "us_session_used": "2026-12-02",
@@ -7,58 +7,58 @@
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "last": 7404.2,
-   "change": 0.81,
+   "last": 7403.44,
+   "change": -0.01,
    "change_unit": "%",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "name": "Nasdaq",
    "symbol": "^IXIC",
-   "last": 24800.05,
-   "change": 1.311,
+   "last": 24656.56,
+   "change": -0.579,
    "change_unit": "%",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "last": 50935.33,
-   "change": 0.22,
+   "last": 51317.09,
+   "change": 0.75,
    "change_unit": "%",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "name": "US 10Y Yield",
    "symbol": "^TNX",
-   "last": 5.05,
-   "change": 0.131,
+   "last": 5.08,
+   "change": 0.024,
    "change_unit": "pts",
-   "as_of": "2026-12-01"
+   "as_of": "2026-12-02"
   },
   {
    "name": "Crude Oil",
    "symbol": "CL=F",
-   "last": 87.48,
-   "change": 1.238,
+   "last": 87.96,
+   "change": 1.794,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 104.73,
-   "change": 0.011,
+   "last": 104.71,
+   "change": -0.011,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
   {
    "name": "Nikkei 225",
    "symbol": "^N225",
-   "last": 60632.73,
-   "change": 0.459,
+   "last": 60355.85,
+   "change": 0.475,
    "change_unit": "%",
-   "as_of": "2026-12-02"
+   "as_of": "2026-12-01"
   },
   {
    "name": "Hang Seng",
@@ -94,83 +94,135 @@
   }
  ],
  "bias": {
-  "label": "RANGEBOUND",
-  "score": 17,
-  "z": 0.169,
-  "model_z": 0.185,
-  "predicted_nifty_move_pct": 0.149,
-  "typical_daily_move_pct": 0.807,
-  "source": "daily close model",
+  "label": "BULLISH",
+  "score": 43,
+  "z": 0.457,
+  "model_z": 0.263,
+  "predicted_nifty_move_pct": 0.2,
+  "typical_daily_move_pct": 0.773,
+  "source": "pre-open global snapshot",
   "india_vix": 16.09,
   "components": [
    {
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.31,
+    "contribution_pct": 0.108
+   },
+   {
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": 0.47,
+    "contribution_pct": -0.09
+   },
+   {
+    "feature": "ftse",
+    "label": "FTSE 100 (UK)",
+    "value": 0.78,
+    "contribution_pct": 0.079
+   },
+   {
     "feature": "vix",
     "label": "India VIX level",
-    "value": 16.095,
-    "contribution_pct": 0.044
+    "value": 16.09,
+    "contribution_pct": 0.05
    },
    {
-    "feature": "nifty_prev",
-    "label": "Nifty previous day %",
-    "value": -0.862,
-    "contribution_pct": 0.031
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.52,
+    "contribution_pct": -0.045
    },
    {
-    "feature": "vix_chg",
-    "label": "India VIX change",
-    "value": 0.325,
-    "contribution_pct": 0.03
-   },
-   {
-    "feature": "nifty_ext",
-    "label": "Nifty vs EMA20 %",
-    "value": 1.94,
-    "contribution_pct": 0.027
-   },
-   {
-    "feature": "spx",
-    "label": "S&P 500 overnight %",
-    "value": 0.0,
-    "contribution_pct": -0.024
-   },
-   {
-    "feature": "ndx",
-    "label": "Nasdaq minus S&P (tech tilt) %",
-    "value": 0.0,
-    "contribution_pct": 0.005
-   },
-   {
-    "feature": "dxy",
-    "label": "Dollar index %",
-    "value": 0.011,
-    "contribution_pct": -0.003
-   },
-   {
-    "feature": "crude",
-    "label": "Crude oil %",
-    "value": 1.238,
-    "contribution_pct": -0.002
-   },
-   {
-    "feature": "tnx",
-    "label": "US 10Y yield chg (pts)",
-    "value": 0.0,
-    "contribution_pct": 0.0
+    "feature": "nprev",
+    "label": "Nifty previous day",
+    "value": -0.86,
+    "contribution_pct": 0.038
    }
   ]
  },
  "news": {
   "summary": {
-   "score": -0.007,
-   "count": 39,
+   "score": 0.086,
+   "count": 40,
    "label": "NEUTRAL"
   },
   "weight": 0.339,
   "headlines": [
    {
+    "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+    "published": "Wed, 02 Dec 2026 19:13:49 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
+    "published": "Wed, 02 Dec 2026 19:11:56 +0530",
+    "sentiment": 0.226
+   },
+   {
+    "title": "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms",
+    "published": "Wed, 02 Dec 2026 19:09:01 +0530",
+    "sentiment": 0.727
+   },
+   {
+    "title": "S&amp;P 500, Nasdaq edge lower as AI rally stalls; Fed in focus:  Stock Market Live Updates",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
+    "published": "Wed, 02 Dec 2026 19:01:48 +0530",
+    "sentiment": 0.103
+   },
+   {
+    "title": "These 4 investments became Warren Buffett\u2019s best bets",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/these-4-investments-became-warren-buffetts-best-bets/slideshow/136374707.cms",
+    "published": "Wed, 02 Dec 2026 17:46:55 +0530",
+    "sentiment": 0.637
+   },
+   {
+    "title": "Warren Buffett's biggest wins, boldest calls and costliest mistakes",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-biggest-wins-boldest-calls-and-costliest-mistakes/videoshow/136374205.cms",
+    "published": "Wed, 02 Dec 2026 17:40:03 +0530",
+    "sentiment": 0.361
+   },
+   {
+    "title": "Warren Buffett\u2019s biggest investing mistakes and a winning contrarian bet",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-biggest-investing-mistakes-and-a-winning-contrarian-bet/slideshow/136374243.cms",
+    "published": "Wed, 02 Dec 2026 17:37:21 +0530",
+    "sentiment": 0.226
+   },
+   {
+    "title": "Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/kaynes-technology-among-5-stocks-hitting-52-week-low-shares-slipped-up-to-16-in-a-month/slideshow/136372587.cms",
+    "published": "Wed, 02 Dec 2026 17:05:06 +0530",
+    "sentiment": 0.026
+   },
+   {
+    "title": "9 stocks that turned legendary investor and \u2018Oracle of Omaha\u2019 Warren Buffett into a billionaire",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/9-stocks-that-turned-legendary-investor-and-oracle-of-omaha-warren-buffett-into-a-billionaire/slideshow/136372209.cms",
+    "published": "Wed, 02 Dec 2026 16:46:21 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
+    "published": "Wed, 02 Dec 2026 16:19:35 +0530",
+    "sentiment": -0.477
+   },
+   {
     "title": "Warren Buffett\u2019s top 10 quotes about life, investing and everything under the sun",
     "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
     "published": "Wed, 02 Dec 2026 15:15:50 +0530",
     "sentiment": 0.202
    },
@@ -180,84 +232,16 @@
     "link": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
     "published": "Wed, 02 Dec 2026 14:27:33 +0530",
     "sentiment": 0.0
-   },
-   {
-    "title": "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook &amp; others pay tribute",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms",
-    "published": "Wed, 02 Dec 2026 12:06:14 +0530",
-    "sentiment": -0.586
-   },
-   {
-    "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
-    "published": "Wed, 02 Dec 2026 12:02:18 +0530",
-    "sentiment": -0.361
-   },
-   {
-    "title": "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/aditya-birla-sun-life-amc-and-apollo-tyres-among-15-smallcap-stocks-down-over-20-from-their-52-week-high/slideshow/136360937.cms",
-    "published": "Wed, 02 Dec 2026 11:05:55 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Nasdaq Listing: Can Zip unlock value through US business demerger?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
-    "published": "Wed, 02 Dec 2026 10:59:04 +0530",
-    "sentiment": 0.34
-   },
-   {
-    "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
-    "published": "Wed, 02 Dec 2026 10:38:35 +0530",
-    "sentiment": 0.637
-   },
-   {
-    "title": "Marvell stock falls after earnings: 6 key things investors need to know",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/marvell-stock-falls-after-earnings-6-key-things-investors-need-to-know/slideshow/136359339.cms",
-    "published": "Wed, 02 Dec 2026 10:15:01 +0530",
-    "sentiment": -0.296
-   },
-   {
-    "title": "India bonds fall as Treasury selloff adds to caution before RBI decision",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-treasury-selloff-adds-to-caution-before-rbi-decision/articleshow/136358616.cms",
-    "published": "Wed, 02 Dec 2026 10:04:34 +0530",
-    "sentiment": -0.296
-   },
-   {
-    "title": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-    "published": "Wed, 02 Dec 2026 09:54:28 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Swiggy among 4 Nifty500 stocks flashing RSI Trending Up signals",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-among-4-nifty500-stocks-flashing-rsi-trending-up-signals/slideshow/136357632.cms",
-    "published": "Wed, 02 Dec 2026 09:20:55 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "4 Nifty200 stocks show White Marubozu pattern",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-nifty200-stocks-show-white-marubozu-pattern/slideshow/136357457.cms",
-    "published": "Wed, 02 Dec 2026 09:15:04 +0530",
-    "sentiment": 0.0
    }
   ]
  },
  "model": {
-  "oos_days": 250,
-  "directional_calls": 118,
-  "directional_accuracy": 65.3,
-  "sign_accuracy_all_days": 59.6,
+  "oos_days": 300,
+  "directional_calls": 141,
+  "directional_accuracy": 68.1,
+  "sign_accuracy_all_days": 62.7,
+  "gap_corr": 0.44,
+  "gap_sign_pct": 66.3,
   "trained_rows": 750,
   "version": 56,
   "bias_threshold": 0.2
@@ -288,20 +272,8 @@
    },
    "strategies": [
     {
-     "name": "Iron Condor",
+     "name": "Bull Put Spread",
      "legs": [
-      {
-       "action": "SELL",
-       "strike": 26150,
-       "type": "CE",
-       "est_premium": 55.9
-      },
-      {
-       "action": "BUY",
-       "strike": 26400,
-       "type": "CE",
-       "est_premium": 22.1
-      },
       {
        "action": "SELL",
        "strike": 25200,
@@ -315,132 +287,99 @@
        "est_premium": 16.4
       }
      ],
-     "net_premium": 63.1,
-     "max_loss": 12148,
-     "max_reward": 4102,
-     "reward_risk": 0.34,
-     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,200 and 26,150",
-     "target": "Buy back at \u20b928.4 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,102 per lot)",
+     "net_premium": 29.3,
+     "max_loss": 14346,
+     "max_reward": 1905,
+     "reward_risk": 0.13,
+     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,200",
+     "target": "Buy back at \u20b913.2 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,905 per lot)",
      "breakeven": [
-      25137,
-      26213
+      25171
      ],
-     "notes": "Hedged premium selling. Check SPAN margin with your broker.",
-     "test": {
-      "wing": 150,
-      "legs": [
-       {
-        "action": "SELL",
-        "strike": 26150,
-        "type": "CE",
-        "est_premium": 55.9
-       },
-       {
-        "action": "BUY",
-        "strike": 26300,
-        "type": "CE",
-        "est_premium": 32.6
-       },
-       {
-        "action": "SELL",
-        "strike": 25200,
-        "type": "PE",
-        "est_premium": 45.7
-       },
-       {
-        "action": "BUY",
-        "strike": 25050,
-        "type": "PE",
-        "est_premium": 25.3
-       }
-      ],
-      "net_premium": 43.7,
-      "max_loss": 6910,
-      "max_reward": 2840
-     },
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
       "decision": "SKIP",
       "dte": 5,
       "stats": {
-       "trades": 57,
-       "win_pct": 73.7,
-       "avg_pnl": -20,
-       "worst": -14122,
-       "best": 4852,
-       "total": -1185,
-       "sample": "days the model called SIDEWAYS, current expiry schedule, all days",
-       "allowed": false,
-       "halves": [
-        73,
-        -112
-       ],
-       "unsteady": false,
-       "marginal": false,
-       "quiet_first_hour": {
-        "trades": 34,
-        "win_pct": 70.6,
-        "avg_pnl": 35,
-        "worst": -5106,
-        "best": 4608,
-        "total": 1213
-       },
-       "trending_first_hour": {
-        "trades": 23,
-        "win_pct": 78.3,
-        "avg_pnl": -104,
-        "worst": -14122,
-        "best": 4852,
-        "total": -2398
-       }
+       "trades": 146,
+       "win_pct": 57.5,
+       "avg_pnl": -327,
+       "worst": -9210,
+       "best": 3650,
+       "total": -47751,
+       "sample": "days the model called BULLISH"
       },
-      "reason": "5 days before: this setup lost money historically (73.7% wins, avg \u20b9-20 per lot over 57 trades)."
+      "reason": "On days the model called BULLISH, this spread lost overall (57.5% wins, avg \u20b9-327 per lot over 146 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
-     "name": "Iron Fly (hedged short straddle)",
+     "name": "Bull Call Spread",
      "legs": [
       {
-       "action": "SELL",
+       "action": "BUY",
        "strike": 25650,
        "type": "CE",
        "est_premium": 230.6
       },
       {
        "action": "SELL",
-       "strike": 25650,
-       "type": "PE",
-       "est_premium": 184.4
-      },
-      {
-       "action": "BUY",
-       "strike": 26150,
+       "strike": 25900,
        "type": "CE",
-       "est_premium": 55.9
-      },
-      {
-       "action": "BUY",
-       "strike": 25150,
-       "type": "PE",
-       "est_premium": 37.8
+       "est_premium": 121.6
       }
      ],
-     "net_premium": 321.3,
-     "max_loss": 11616,
-     "max_reward": 20884,
-     "reward_risk": 1.8,
-     "entry": "Enter only if NIFTY opens within \u00b150 of 25,650",
-     "target": "Buy back at \u20b9224.9 (keep ~30% of credit)",
-     "stop_loss": "NIFTY moves beyond 25,400 / 25,900",
+     "net_premium": -109.0,
+     "max_loss": 7085,
+     "max_reward": 9165,
+     "reward_risk": 1.29,
+     "entry": "Enter on dips that hold above 25,533 (EMA20 / S1 support zone)",
+     "target": "Exit spread near \u20b9193.6 or NIFTY at 25,900",
+     "stop_loss": "Spread falls to \u20b954.5, or NIFTY closes below 25,397",
      "breakeven": [
-      25329,
-      25971
+      25759
      ],
-     "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 5,
+      "stats": {
+       "trades": 151,
+       "win_pct": 35.1,
+       "avg_pnl": -786,
+       "worst": -8128,
+       "best": 10202,
+       "total": -118743,
+       "sample": "days the model called BULLISH"
+      },
+      "reason": "On days the model called BULLISH, this spread lost overall (35.1% wins, avg \u20b9-786 per lot over 151 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "ATM Call Buy",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 25650,
+       "type": "CE",
+       "est_premium": 230.6
+      }
+     ],
+     "net_premium": -230.6,
+     "max_loss": 14989,
+     "max_reward": 4921,
+     "reward_risk": 0.33,
+     "entry": "Enter on dips that hold above 25,533 (EMA20 / S1 support zone)",
+     "target": "Premium \u2248 \u20b9306.3 (NIFTY near 25,810)",
+     "stop_loss": "Premium \u20b9161.4 (-30%), or NIFTY closes below 25,397",
+     "breakeven": [
+      25881
+     ],
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
       "dte": 5,
-      "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+      "reason": "ATM Call Buy is not tested by the options lab.",
       "stats": null
      }
     }
@@ -450,38 +389,15 @@
     "decision": "SKIP",
     "dte": 5,
     "stats": {
-     "trades": 57,
-     "win_pct": 73.7,
-     "avg_pnl": -20,
-     "worst": -14122,
-     "best": 4852,
-     "total": -1185,
-     "sample": "days the model called SIDEWAYS, current expiry schedule, all days",
-     "allowed": false,
-     "halves": [
-      73,
-      -112
-     ],
-     "unsteady": false,
-     "marginal": false,
-     "quiet_first_hour": {
-      "trades": 34,
-      "win_pct": 70.6,
-      "avg_pnl": 35,
-      "worst": -5106,
-      "best": 4608,
-      "total": 1213
-     },
-     "trending_first_hour": {
-      "trades": 23,
-      "win_pct": 78.3,
-      "avg_pnl": -104,
-      "worst": -14122,
-      "best": 4852,
-      "total": -2398
-     }
+     "trades": 146,
+     "win_pct": 57.5,
+     "avg_pnl": -327,
+     "worst": -9210,
+     "best": 3650,
+     "total": -47751,
+     "sample": "days the model called BULLISH"
     },
-    "reason": "No tested structure qualifies for today. 5 days before: this setup lost money historically (73.7% wins, avg \u20b9-20 per lot over 57 trades)."
+    "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (57.5% wins, avg \u20b9-327 per lot over 146 trades). A good-looking slice is not trusted on its own."
    }
   },
   "BANKNIFTY": {
@@ -509,20 +425,8 @@
    },
    "strategies": [
     {
-     "name": "Iron Condor",
+     "name": "Bull Put Spread",
      "legs": [
-      {
-       "action": "SELL",
-       "strike": 67100,
-       "type": "CE",
-       "est_premium": 449.8
-      },
-      {
-       "action": "BUY",
-       "strike": 68900,
-       "type": "CE",
-       "est_premium": 187.2
-      },
       {
        "action": "SELL",
        "strike": 60500,
@@ -536,100 +440,99 @@
        "est_premium": 95.4
       }
      ],
-     "net_premium": 460.5,
-     "max_loss": 40185,
-     "max_reward": 13815,
-     "reward_risk": 0.34,
-     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 60,500 and 67,100",
-     "target": "Buy back at \u20b9207.2 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b913,815 per lot)",
+     "net_premium": 197.9,
+     "max_loss": 48063,
+     "max_reward": 5937,
+     "reward_risk": 0.12,
+     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 60,500",
+     "target": "Buy back at \u20b989.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,937 per lot)",
      "breakeven": [
-      60040,
-      67560
+      60302
      ],
-     "notes": "Hedged premium selling. Check SPAN margin with your broker.",
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
       "decision": "SKIP",
       "dte": 26,
       "stats": {
-       "trades": 46,
+       "trades": 161,
        "win_pct": 69.6,
-       "avg_pnl": -235,
-       "worst": -15557,
-       "best": 5286,
-       "total": -10847,
-       "sample": "days the model called SIDEWAYS, current expiry schedule",
-       "allowed": false,
-       "halves": [
-        -153,
-        -317
-       ],
-       "unsteady": false,
-       "marginal": false,
-       "quiet_first_hour": {
-        "trades": 24,
-        "win_pct": 70.8,
-        "avg_pnl": 79,
-        "worst": -15557,
-        "best": 5286,
-        "total": 1901
-       },
-       "trending_first_hour": {
-        "trades": 22,
-        "win_pct": 68.2,
-        "avg_pnl": -579,
-        "worst": -12695,
-        "best": 5126,
-        "total": -12748
-       }
+       "avg_pnl": -78,
+       "worst": -14563,
+       "best": 4611,
+       "total": -12572,
+       "sample": "days the model called BULLISH"
       },
-      "reason": "2+ weeks before: this setup lost money historically (69.6% wins, avg \u20b9-235 per lot over 46 trades)."
+      "reason": "On days the model called BULLISH, this spread lost overall (69.6% wins, avg \u20b9-78 per lot over 161 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
-     "name": "Iron Fly (hedged short straddle)",
+     "name": "Bull Call Spread",
      "legs": [
       {
-       "action": "SELL",
+       "action": "BUY",
        "strike": 63800,
        "type": "CE",
        "est_premium": 1605.0
       },
       {
        "action": "SELL",
-       "strike": 63800,
-       "type": "PE",
-       "est_premium": 1316.3
-      },
-      {
-       "action": "BUY",
-       "strike": 67400,
+       "strike": 65600,
        "type": "CE",
-       "est_premium": 392.2
-      },
-      {
-       "action": "BUY",
-       "strike": 60200,
-       "type": "PE",
-       "est_premium": 247.3
+       "est_premium": 845.2
       }
      ],
-     "net_premium": 2281.8,
-     "max_loss": 39546,
-     "max_reward": 68454,
-     "reward_risk": 1.73,
-     "entry": "Enter only if BANKNIFTY opens within \u00b1100 of 63,800",
-     "target": "Buy back at \u20b91597.3 (keep ~30% of credit)",
-     "stop_loss": "BANKNIFTY moves beyond 62,000 / 65,600",
+     "net_premium": -759.8,
+     "max_loss": 22794,
+     "max_reward": 31206,
+     "reward_risk": 1.37,
+     "entry": "Enter on dips that hold above 63,343 (EMA20 / S1 support zone)",
+     "target": "Exit spread near \u20b91383.9 or BANKNIFTY at 65,600",
+     "stop_loss": "Spread falls to \u20b9379.9, or BANKNIFTY closes below 62,901",
      "breakeven": [
-      61518,
-      66082
+      64560
      ],
-     "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 26,
+      "stats": {
+       "trades": 170,
+       "win_pct": 41.8,
+       "avg_pnl": -665,
+       "worst": -11570,
+       "best": 11404,
+       "total": -113136,
+       "sample": "days the model called BULLISH"
+      },
+      "reason": "On days the model called BULLISH, this spread lost overall (41.8% wins, avg \u20b9-665 per lot over 170 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "ATM Call Buy",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 63800,
+       "type": "CE",
+       "est_premium": 1605.0
+      }
+     ],
+     "net_premium": -1605.0,
+     "max_loss": 48150,
+     "max_reward": 5510,
+     "reward_risk": 0.11,
+     "entry": "Enter on dips that hold above 63,343 (EMA20 / S1 support zone)",
+     "target": "Premium \u2248 \u20b91788.7 (BANKNIFTY near 64,124)",
+     "stop_loss": "Premium \u20b91123.5 (-30%), or BANKNIFTY closes below 62,901",
+     "breakeven": [
+      65405
+     ],
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
       "dte": 26,
-      "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+      "reason": "ATM Call Buy is not tested by the options lab.",
       "stats": null
      }
     }
@@ -639,80 +542,57 @@
     "decision": "SKIP",
     "dte": 26,
     "stats": {
-     "trades": 46,
+     "trades": 161,
      "win_pct": 69.6,
-     "avg_pnl": -235,
-     "worst": -15557,
-     "best": 5286,
-     "total": -10847,
-     "sample": "days the model called SIDEWAYS, current expiry schedule",
-     "allowed": false,
-     "halves": [
-      -153,
-      -317
-     ],
-     "unsteady": false,
-     "marginal": false,
-     "quiet_first_hour": {
-      "trades": 24,
-      "win_pct": 70.8,
-      "avg_pnl": 79,
-      "worst": -15557,
-      "best": 5286,
-      "total": 1901
-     },
-     "trending_first_hour": {
-      "trades": 22,
-      "win_pct": 68.2,
-      "avg_pnl": -579,
-      "worst": -12695,
-      "best": 5126,
-      "total": -12748
-     }
+     "avg_pnl": -78,
+     "worst": -14563,
+     "best": 4611,
+     "total": -12572,
+     "sample": "days the model called BULLISH"
     },
-    "reason": "No tested structure qualifies for today. 2+ weeks before: this setup lost money historically (69.6% wins, avg \u20b9-235 per lot over 46 trades)."
+    "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (69.6% wins, avg \u20b9-78 per lot over 161 trades). A good-looking slice is not trusted on its own."
    }
   }
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Wed 02 Dec 16:18 IST",
+  "snapshot_ist": "Wed 02 Dec 20:47 IST",
   "stage": "preview",
-  "expected_gap_pct": 0.05,
-  "gap_typical_error_pct": 0.39,
-  "expected_day_pct": 0.12,
-  "z": 0.159,
-  "typical_daily_move_pct": 0.779,
+  "expected_gap_pct": 0.23,
+  "gap_typical_error_pct": 0.35,
+  "expected_day_pct": 0.2,
+  "z": 0.263,
+  "typical_daily_move_pct": 0.773,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.0
+    "move_pct": 0.31
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.0
+    "move_pct": 0.47
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.0
+    "move_pct": 0.52
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": 0.0
+    "move_pct": 0.59
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": 0.0
+    "move_pct": 0.78
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": 0.0
+    "move_pct": 0.56
    },
    {
     "key": "n225",
@@ -722,89 +602,89 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 0.0
+    "move_pct": 0.54
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 0.0
+    "move_pct": 0.72
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.0
+    "move_pct": -0.09
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": 0.0
+    "move_pct": -0.01
    }
   ],
   "drivers": [
    {
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.31,
+    "contribution_pct": 0.108
+   },
+   {
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": 0.47,
+    "contribution_pct": -0.09
+   },
+   {
+    "feature": "ftse",
+    "label": "FTSE 100 (UK)",
+    "value": 0.78,
+    "contribution_pct": 0.079
+   },
+   {
     "feature": "vix",
     "label": "India VIX level",
     "value": 16.09,
-    "contribution_pct": 0.056
+    "contribution_pct": 0.05
+   },
+   {
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.52,
+    "contribution_pct": -0.045
    },
    {
     "feature": "nprev",
     "label": "Nifty previous day",
     "value": -0.86,
-    "contribution_pct": 0.047
-   },
-   {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.0,
-    "contribution_pct": 0.013
-   },
-   {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 0.0,
-    "contribution_pct": -0.008
-   },
-   {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": 0.0,
-    "contribution_pct": 0.004
-   },
-   {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": 0.0,
-    "contribution_pct": -0.004
+    "contribution_pct": 0.038
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.27,
-   "gap_sign_pct": 54.3,
-   "directional_calls": 79,
-   "directional_accuracy": 63.3
+   "gap_corr": 0.44,
+   "gap_sign_pct": 66.3,
+   "directional_calls": 152,
+   "directional_accuracy": 68.4
   },
   "vix": 16.09
  },
  "global_table": {
-  "updated": "2026-12-02T16:18:26.323765+05:30",
+  "updated": "2026-12-02T20:47:43.482497+05:30",
   "rows": [
    {
     "group": "US, last close",
-    "move": "S&P 500 +0.8%, Nasdaq +1.3%, Dow +0.2%",
-    "effect": "green",
-    "note": "Positive lead for India"
+    "move": "S&P 500 -0.0%, Nasdaq -0.6%, Dow +0.8%",
+    "effect": "red",
+    "note": "Negative lead for India"
    },
    {
     "group": "US futures now",
-    "move": "S&P +0.00%, Nasdaq +0.00%, Dow +0.00% (since Nifty's close)",
-    "effect": "flat",
-    "note": "Flat"
+    "move": "S&P +0.31%, Nasdaq +0.47%, Dow +0.52% (since Nifty's close)",
+    "effect": "green",
+    "note": "Futures point to a firmer open"
    },
    {
     "group": "Europe, last close",
-    "move": "DAX +0.3%, FTSE +0.5%, Euro Stoxx +0.6%",
+    "move": "DAX +1.0%, FTSE +1.4%, Euro Stoxx +1.3%",
     "effect": "green",
     "note": "Supportive"
    },
@@ -816,25 +696,25 @@
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$87, Brent ~$96 (+1.3%)",
+    "move": "WTI ~$88, Brent ~$93 (+1.6%)",
     "effect": "red",
-    "note": "Rising oil hurts India \u00b7 Price is high for India"
+    "note": "Rising oil hurts India"
    },
    {
     "group": "US 10-year yield",
-    "move": "5.05% (+13 bp)",
+    "move": "5.08% (+3 bp)",
     "effect": "red",
     "note": "High yields pull money from emerging markets"
    },
    {
     "group": "Dollar index",
-    "move": "104.73 (+0.01%)",
+    "move": "104.70 (-0.02%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Rupee",
-    "move": "92.98 per $ (+0.53%)",
+    "move": "92.97 per $ (+0.52%)",
     "effect": "red",
     "note": "Rupee weakening"
    },
@@ -846,14 +726,14 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "+0.05% (\u00b10.39%)",
-    "effect": "flat",
+    "move": "+0.23% (\u00b10.35%)",
+    "effect": "green",
     "note": "Combined forecast from all markets (preview)",
     "model": true
    }
   ],
-  "tilt": "mixed",
-  "score": -1
+  "tilt": "negative",
+  "score": -2
  },
  "notes": [
   "GIFT Nifty has no free data feed; the pre-open model reads what drives it (US/Dow futures, Europe, Asia, crude, rupee).",
