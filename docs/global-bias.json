@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:07:27.370392+05:30",
+ "generated_at": "2026-12-03T04:51:39.277785+05:30",
  "target_session": "2026-12-03",
  "reference_date": "2026-12-02",
  "us_session_used": "2026-12-02",
@@ -7,48 +7,48 @@
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "last": 7411.49,
-   "change": 0.098,
+   "last": 7401.26,
+   "change": -0.04,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
   {
    "name": "Nasdaq",
    "symbol": "^IXIC",
-   "last": 24699.24,
-   "change": -0.407,
+   "last": 24689.01,
+   "change": -0.448,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "last": 51321.05,
-   "change": 0.757,
+   "last": 51257.32,
+   "change": 0.632,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
   {
    "name": "US 10Y Yield",
    "symbol": "^TNX",
-   "last": 5.07,
-   "change": 0.018,
+   "last": 5.08,
+   "change": 0.022,
    "change_unit": "pts",
    "as_of": "2026-12-02"
   },
   {
    "name": "Crude Oil",
    "symbol": "CL=F",
-   "last": 86.7,
-   "change": 0.336,
+   "last": 87.36,
+   "change": 1.099,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 104.81,
-   "change": 0.084,
+   "last": 104.84,
+   "change": 0.117,
    "change_unit": "%",
    "as_of": "2026-12-02"
   },
@@ -83,59 +83,67 @@
    "change": -0.862,
    "change_unit": "%",
    "as_of": "2026-12-02"
+  },
+  {
+   "name": "Bank Nifty",
+   "symbol": "^NSEBANK",
+   "last": 63785.55,
+   "change": -0.596,
+   "change_unit": "%",
+   "as_of": "2026-12-02"
   }
  ],
  "bias": {
   "label": "BEARISH",
-  "score": -35,
-  "z": -0.364,
-  "model_z": -0.486,
-  "predicted_nifty_move_pct": -0.37,
-  "typical_daily_move_pct": 0.754,
+  "score": -52,
+  "z": -0.572,
+  "model_z": -0.726,
+  "predicted_nifty_move_pct": -0.52,
+  "typical_daily_move_pct": 0.718,
   "source": "pre-open global snapshot",
   "india_vix": 16.08,
   "components": [
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 4.03,
-    "contribution_pct": -0.309
+    "value": 4.81,
+    "contribution_pct": -0.355
    },
    {
     "feature": "inr",
     "label": "USD/INR",
     "value": 0.5,
-    "contribution_pct": -0.299
+    "contribution_pct": -0.246
+   },
+   {
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.65,
+    "contribution_pct": -0.219
    },
    {
     "feature": "ftse",
     "label": "FTSE 100 (UK)",
     "value": 1.95,
-    "contribution_pct": 0.256
+    "contribution_pct": 0.111
    },
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.62,
-    "contribution_pct": -0.221
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 0.46,
+    "contribution_pct": 0.105
    },
    {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 0.57,
-    "contribution_pct": 0.186
-   },
-   {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 0.71,
-    "contribution_pct": -0.119
+    "feature": "stoxx",
+    "label": "Euro Stoxx 50",
+    "value": 1.44,
+    "contribution_pct": -0.055
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.054,
+   "score": 0.068,
    "count": 40,
    "label": "NEUTRAL"
   },
@@ -191,11 +199,11 @@
     "sentiment": 0.727
    },
    {
-    "title": "Nasdaq falls as AI recovery pauses; healthcare supports broader market:  Stock Market Live Updates",
+    "title": "US stocks end lower as AI-linked shares retreat:  Stock Market Highlights",
     "source": "ET Markets",
     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
     "published": "Wed, 02 Dec 2026 19:01:48 +0530",
-    "sentiment": 0.077
+    "sentiment": 0.202
    },
    {
     "title": "These 4 investments became Warren Buffett\u2019s best bets",
@@ -229,11 +237,11 @@
  },
  "model": {
   "oos_days": 300,
-  "directional_calls": 162,
-  "directional_accuracy": 71.6,
-  "sign_accuracy_all_days": 64.3,
-  "gap_corr": 0.54,
-  "gap_sign_pct": 70.7,
+  "directional_calls": 178,
+  "directional_accuracy": 71.9,
+  "sign_accuracy_all_days": 65.7,
+  "gap_corr": 0.66,
+  "gap_sign_pct": 71.0,
   "trained_rows": 750,
   "version": 56,
   "bias_threshold": 0.2
@@ -391,32 +399,185 @@
     },
     "reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost on average: 41.3% wins, avg \u20b957 per lot over 121 trades."
    }
+  },
+  "BANKNIFTY": {
+   "index": "BANKNIFTY",
+   "spot": 63785.55,
+   "atm": 63800,
+   "lot_size": 30,
+   "expiry": "2026-12-29",
+   "days_to_expiry": 26.75,
+   "iv_used_pct": 21.17,
+   "expected_move": 3655,
+   "levels": {
+    "prev_close": 63785.55,
+    "ema20": 61659.1,
+    "support": 63343.25,
+    "resistance": 64123.85,
+    "atr": 1096.43,
+    "pivots": {
+     "P": 63681.55,
+     "R1": 64123.85,
+     "S1": 63343.25,
+     "R2": 64462.15,
+     "S2": 62900.95
+    }
+   },
+   "strategies": [
+    {
+     "name": "Bear Put Spread",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 63800,
+       "type": "PE",
+       "est_premium": 1314.9
+      },
+      {
+       "action": "SELL",
+       "strike": 62000,
+       "type": "PE",
+       "est_premium": 627.6
+      }
+     ],
+     "net_premium": -687.3,
+     "max_loss": 20619,
+     "max_reward": 33381,
+     "reward_risk": 1.62,
+     "entry": "Enter on pullbacks that fail below 64,124 (EMA20 / R1 resistance zone)",
+     "target": "Exit spread near \u20b91354.9 or BANKNIFTY at 62,000",
+     "stop_loss": "Spread falls to \u20b9343.7, or BANKNIFTY closes above 64,462",
+     "breakeven": [
+      63113
+     ],
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 26,
+      "stats": {
+       "trades": 144,
+       "win_pct": 43.1,
+       "avg_pnl": -283,
+       "worst": -15729,
+       "best": 14810,
+       "total": -40875,
+       "sample": "days the model called BEARISH"
+      },
+      "reason": "On days the model called BEARISH, this spread lost overall (43.1% wins, avg \u20b9-283 per lot over 144 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "Bear Call Spread",
+     "legs": [
+      {
+       "action": "SELL",
+       "strike": 67100,
+       "type": "CE",
+       "est_premium": 448.8
+      },
+      {
+       "action": "BUY",
+       "strike": 68900,
+       "type": "CE",
+       "est_premium": 186.6
+      }
+     ],
+     "net_premium": 262.2,
+     "max_loss": 46134,
+     "max_reward": 7866,
+     "reward_risk": 0.17,
+     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is below 67,100",
+     "target": "Buy back at \u20b9118.0 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b97,866 per lot)",
+     "breakeven": [
+      67362
+     ],
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 26,
+      "stats": {
+       "trades": 136,
+       "win_pct": 64.7,
+       "avg_pnl": -966,
+       "worst": -16208,
+       "best": 4021,
+       "total": -131423,
+       "sample": "days the model called BEARISH"
+      },
+      "reason": "On days the model called BEARISH, this spread lost overall (64.7% wins, avg \u20b9-966 per lot over 136 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "ATM Put Buy",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 63800,
+       "type": "PE",
+       "est_premium": 1314.9
+      }
+     ],
+     "net_premium": -1314.9,
+     "max_loss": 39447,
+     "max_reward": 6065,
+     "reward_risk": 0.15,
+     "entry": "Enter on pullbacks that fail below 64,124 (EMA20 / R1 resistance zone)",
+     "target": "Premium \u2248 \u20b91517.1 (BANKNIFTY near 63,343)",
+     "stop_loss": "Premium \u20b9920.4 (-30%), or BANKNIFTY closes above 64,462",
+     "breakeven": [
+      62485
+     ],
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
+     "verdict": {
+      "decision": "CAUTION",
+      "dte": 26,
+      "reason": "ATM Put Buy is not tested by the options lab.",
+      "stats": null
+     }
+    }
+   ],
+   "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
+   "setup": {
+    "decision": "SKIP",
+    "dte": 26,
+    "stats": {
+     "trades": 144,
+     "win_pct": 43.1,
+     "avg_pnl": -283,
+     "worst": -15729,
+     "best": 14810,
+     "total": -40875,
+     "sample": "days the model called BEARISH"
+    },
+    "reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost overall (43.1% wins, avg \u20b9-283 per lot over 144 trades). A good-looking slice is not trusted on its own."
+   }
   }
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Thu 03 Dec 00:07 IST",
+  "snapshot_ist": "Thu 03 Dec 04:51 IST",
   "stage": "preview",
-  "expected_gap_pct": -0.62,
-  "gap_typical_error_pct": 0.33,
-  "expected_day_pct": -0.37,
-  "z": -0.486,
-  "typical_daily_move_pct": 0.754,
+  "expected_gap_pct": -0.79,
+  "gap_typical_error_pct": 0.3,
+  "expected_day_pct": -0.52,
+  "z": -0.726,
+  "typical_daily_move_pct": 0.718,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.57
+    "move_pct": 0.08
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.71
+    "move_pct": -0.04
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.86
+    "move_pct": 0.39
    },
    {
     "key": "dax",
@@ -441,17 +602,17 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 4.03
+    "move_pct": 4.81
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": -0.05
+    "move_pct": 0.11
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.62
+    "move_pct": 0.65
    },
    {
     "key": "inr",
@@ -463,63 +624,63 @@
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 4.03,
-    "contribution_pct": -0.309
+    "value": 4.81,
+    "contribution_pct": -0.355
    },
    {
     "feature": "inr",
     "label": "USD/INR",
     "value": 0.5,
-    "contribution_pct": -0.299
+    "contribution_pct": -0.246
+   },
+   {
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.65,
+    "contribution_pct": -0.219
    },
    {
     "feature": "ftse",
     "label": "FTSE 100 (UK)",
     "value": 1.95,
-    "contribution_pct": 0.256
+    "contribution_pct": 0.111
    },
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.62,
-    "contribution_pct": -0.221
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 0.46,
+    "contribution_pct": 0.105
    },
    {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 0.57,
-    "contribution_pct": 0.186
-   },
-   {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 0.71,
-    "contribution_pct": -0.119
+    "feature": "stoxx",
+    "label": "Euro Stoxx 50",
+    "value": 1.44,
+    "contribution_pct": -0.055
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.54,
-   "gap_sign_pct": 70.7,
-   "directional_calls": 169,
-   "directional_accuracy": 71.6
+   "gap_corr": 0.66,
+   "gap_sign_pct": 71.0,
+   "directional_calls": 182,
+   "directional_accuracy": 71.4
   },
   "vix": 15.77
  },
  "global_table": {
-  "updated": "2026-12-03T00:07:42.757057+05:30",
+  "updated": "2026-12-03T04:51:52.488315+05:30",
   "rows": [
    {
     "group": "US, last close",
-    "move": "S&P 500 +0.1%, Nasdaq -0.4%, Dow +0.8%",
+    "move": "S&P 500 -0.0%, Nasdaq -0.5%, Dow +0.6%",
     "effect": "flat",
     "note": "Little signal"
    },
    {
     "group": "US futures now",
-    "move": "S&P +0.57%, Nasdaq +0.71%, Dow +0.86% (since Nifty's close)",
-    "effect": "green",
-    "note": "Futures point to a firmer open"
+    "move": "S&P +0.08%, Nasdaq -0.04%, Dow +0.39% (since Nifty's close)",
+    "effect": "flat",
+    "note": "Flat"
    },
    {
     "group": "Europe, last close",
@@ -535,19 +696,19 @@
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$87, Brent ~$92 (+0.3%)",
+    "move": "WTI ~$87, Brent ~$93 (+0.4%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "US 10-year yield",
-    "move": "5.07% (+2 bp)",
+    "move": "5.08% (+3 bp)",
     "effect": "red",
     "note": "High yields pull money from emerging markets"
    },
    {
     "group": "Dollar index",
-    "move": "104.81 (+0.08%)",
+    "move": "104.84 (+0.12%)",
     "effect": "flat",
     "note": "Steady"
    },
@@ -565,14 +726,14 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "-0.62% (\u00b10.33%)",
+    "move": "-0.79% (\u00b10.30%)",
     "effect": "red",
     "note": "Combined forecast from all markets (preview)",
     "model": true
    }
   ],
   "tilt": "mixed",
-  "score": 0
+  "score": -1
  },
  "notes": [
   "GIFT Nifty has no free data feed; the pre-open model reads what drives it (US/Dow futures, Europe, Asia, crude, rupee).",

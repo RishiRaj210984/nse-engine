@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-03T00:07:51.669822+05:30",
+ "generated_at": "2026-12-03T04:51:59.333629+05:30",
  "session": "2026-12-03",
  "stage": "preview",
  "expected_open": {
-  "gap_pct": -0.62,
-  "error_pct": 0.33,
-  "day_pct": -0.37,
-  "snapshot": "Thu 03 Dec 00:07 IST",
+  "gap_pct": -0.79,
+  "error_pct": 0.3,
+  "day_pct": -0.52,
+  "snapshot": "Thu 03 Dec 04:51 IST",
   "stage": "preview",
   "tip": "Big gap down expected. Place no market orders at 09:15. Stocks that open above their T1 are skipped. Let the first hour settle before any option entry.",
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.57
+    "move_pct": 0.08
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.71
+    "move_pct": -0.04
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.86
+    "move_pct": 0.39
    },
    {
     "key": "dax",
@@ -48,17 +48,17 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 4.03
+    "move_pct": 4.81
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": -0.05
+    "move_pct": 0.11
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.62
+    "move_pct": 0.65
    },
    {
     "key": "inr",
@@ -70,52 +70,52 @@
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 4.03,
-    "contribution_pct": -0.309
+    "value": 4.81,
+    "contribution_pct": -0.355
    },
    {
     "feature": "inr",
     "label": "USD/INR",
     "value": 0.5,
-    "contribution_pct": -0.299
+    "contribution_pct": -0.246
+   },
+   {
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.65,
+    "contribution_pct": -0.219
    },
    {
     "feature": "ftse",
     "label": "FTSE 100 (UK)",
     "value": 1.95,
-    "contribution_pct": 0.256
+    "contribution_pct": 0.111
    },
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.62,
-    "contribution_pct": -0.221
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 0.46,
+    "contribution_pct": 0.105
    },
    {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 0.57,
-    "contribution_pct": 0.186
-   },
-   {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 0.71,
-    "contribution_pct": -0.119
+    "feature": "stoxx",
+    "label": "Euro Stoxx 50",
+    "value": 1.44,
+    "contribution_pct": -0.055
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.54,
-   "gap_sign_pct": 70.7,
-   "directional_calls": 169,
-   "directional_accuracy": 71.6
+   "gap_corr": 0.66,
+   "gap_sign_pct": 71.0,
+   "directional_calls": 182,
+   "directional_accuracy": 71.4
   }
  },
  "headline": "Market bias DOWN \u2014 favour selling rallies / puts",
  "bias": "BEARISH",
- "score": -35,
- "bias_track_record_pct": 71.6,
+ "score": -52,
+ "bias_track_record_pct": 71.9,
  "options": [
   {
    "index": "NIFTY",
@@ -144,6 +144,35 @@
    },
    "test": null,
    "money_needed": 62212,
+   "money_basis": "margin for the sold options (estimate)"
+  },
+  {
+   "index": "BANKNIFTY",
+   "strategy": "Bear Put Spread",
+   "legs": "BUY 63800 PE + SELL 62000 PE",
+   "expiry": "2026-12-29",
+   "lot_size": 30,
+   "entry": "Enter on pullbacks that fail below 64,124 (EMA20 / R1 resistance zone)",
+   "target": "Exit spread near \u20b91354.9 or BANKNIFTY at 62,000",
+   "stop_loss": "Spread falls to \u20b9343.7, or BANKNIFTY closes above 64,462",
+   "max_loss": 20619,
+   "max_reward": 33381,
+   "reward_risk": 1.62,
+   "decision": "SKIP",
+   "decision_reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost overall (43.1% wins, avg \u20b9-283 per lot over 144 trades). A good-looking slice is not trusted on its own.",
+   "enter_at": "09:45\u201311:00 IST",
+   "exit_by": "15:00 IST same day if no target",
+   "setup_stats": {
+    "trades": 144,
+    "win_pct": 43.1,
+    "avg_pnl": -283,
+    "worst": -15729,
+    "best": 14810,
+    "total": -40875,
+    "sample": "days the model called BEARISH"
+   },
+   "test": null,
+   "money_needed": 134490,
    "money_basis": "margin for the sold options (estimate)"
   }
  ],
