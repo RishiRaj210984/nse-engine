@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-03T07:13:41.844553+05:30",
+ "generated_at": "2026-12-03T16:18:21.150930+05:30",
  "market_open": false,
  "volume_projected": false,
  "bias": {
-  "label": "BEARISH",
-  "score": -61
+  "label": "BULLISH",
+  "score": 40
  },
  "rules": {
   "vol_mult": 1.5,
@@ -19,33 +19,219 @@
  },
  "market_gate_open": true,
  "model": {
-  "version": 56,
-  "updated": "2026-12-02T16:17:55.306491+05:30",
+  "version": 57,
+  "updated": "2026-12-03T16:17:50.575382+05:30",
   "ranker_on": false,
-  "samples": 2710,
-  "live_samples": 589,
+  "samples": 2722,
+  "live_samples": 601,
   "base_win_rate": 0.5023,
   "expectancy_r": 0.142,
-  "holdout_auc": 0.43,
-  "note": "news_weight 0.351\u21920.339; ranker OFF: no out-of-sample edge, using rule stats only"
+  "holdout_auc": 0.436,
+  "note": "bias_threshold 0.2\u21920.3; news_weight 0.339\u21920.332; ranker OFF: no out-of-sample edge, using rule stats only"
  },
- "candidates": [],
+ "candidates": [
+  {
+   "symbol": "CIPLA",
+   "name": "Cipla",
+   "bar_date": "2026-12-03",
+   "cmp": 1464.0,
+   "day_chg": 2.15,
+   "vol_ratio": 2.66,
+   "vol_badge": "2.7x Vol Surge",
+   "volume_projected": false,
+   "rsi": 64.7,
+   "ema20": 1420.58,
+   "ema50": 1398.91,
+   "high20": 1471.9,
+   "dist_high_pct": 0.54,
+   "atr": 28.94,
+   "checks": {
+    "volume": true,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 4,
+   "passed": true,
+   "entry": 1464.0,
+   "stop": 1435.06,
+   "t1": 1507.41,
+   "t2": 1550.82,
+   "pivots": {
+    "P": 1454.83,
+    "R1": 1480.17,
+    "S1": 1438.67,
+    "R2": 1496.33,
+    "S2": 1413.33
+   },
+   "risk_per_share": 28.94,
+   "rr_t1": 1.5,
+   "rr_t2": 3.0,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": 0.977499989861421,
+    "rsi": 64.66626444393395,
+    "dist_high_pct": 0.5367228944239851,
+    "ext_ema20": 3.056383988123468,
+    "atr_pct": 1.9766969509045667,
+    "day_chg": 2.149040599878682,
+    "ret5": 0.9655172413793212,
+    "rs20": -2.914210273150264,
+    "bias_score": 40.0,
+    "news_sent": 0.34,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 7.717701891248208
+   },
+   "r1_a": 0.5586493718791185,
+   "r2_a": 1.1172987437582447,
+   "news": [
+    {
+     "title": "Top 14 Pharma Stocks To Buy In India December 2026",
+     "source": "Samco",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+     "published": "Wed, 02 Dec 2026 06:50:58 GMT",
+     "sentiment": 0.202
+    },
+    {
+     "title": "Cipla stock gets U.S. FDA approval for generic Flovent HFA",
+     "source": "ad-hoc-news.de",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORDh0RnJkMXdsdjNMRmo4Q05HVWs0NFdrT2J4bS1YRTRsS1IyTGcxaktpN2p1ZmdwVjdWdVRNVnN5RUV1QnprdnF4b0ZJRFJ1QXdYYkJyYmFFOXpvS2ZERDREM1FBSTM5Z0hidzRhbjJhbjJYQk5XM1EzaFdsMWUxbmhUNWNDQktIS3Bqd0UydnZIbHl2eDhBdmQ1V3pBQTZ3ZkVndnFHMG1aZ2tRVk1JeExPU0NZMXM?oc=5",
+     "published": "Tue, 01 Dec 2026 01:50:56 GMT",
+     "sentiment": 0.477
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.34,
+    "count": 2,
+    "label": "POSITIVE"
+   },
+   "win_prob": 50.2,
+   "expected_r": 0.14,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY CIPLA near \u20b91,464.00 (skip if it opens above \u20b91,507.41) \u00b7 SL \u20b91,435.06 \u00b7 T1 \u20b91,507.41 \u00b7 T2 \u20b91,550.82 \u00b7 Qty 3 for \u20b910k @1% risk"
+  },
+  {
+   "symbol": "DRREDDY",
+   "name": "Dr Reddy's",
+   "bar_date": "2026-12-03",
+   "cmp": 1405.0,
+   "day_chg": 2.87,
+   "vol_ratio": 1.52,
+   "vol_badge": "1.5x Vol Surge",
+   "volume_projected": false,
+   "rsi": 63.8,
+   "ema20": 1370.2,
+   "ema50": 1318.95,
+   "high20": 1408.3,
+   "dist_high_pct": 0.23,
+   "atr": 27.49,
+   "checks": {
+    "volume": true,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 4,
+   "passed": true,
+   "entry": 1405.0,
+   "stop": 1377.51,
+   "t1": 1446.23,
+   "t2": 1487.47,
+   "pivots": {
+    "P": 1393.0,
+    "R1": 1417.0,
+    "S1": 1381.0,
+    "R2": 1429.0,
+    "S2": 1357.0
+   },
+   "risk_per_share": 27.49,
+   "rr_t1": 1.5,
+   "rr_t2": 3.0,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": 0.4198923201889634,
+    "rsi": 63.79854775052969,
+    "dist_high_pct": 0.23432853182608618,
+    "ext_ema20": 2.539550481470698,
+    "atr_pct": 1.9565737937151537,
+    "day_chg": 2.8701090767648596,
+    "ret5": 0.9339080459770166,
+    "rs20": -5.0355452105328435,
+    "bias_score": 40.0,
+    "news_sent": 0.386,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 7.717701891248208
+   },
+   "r1_a": 0.4365245662769691,
+   "r2_a": 0.8730491325539382,
+   "news": [
+    {
+     "title": "Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zSVhMclV3N2dOMVJfcHNVbWN1LUhfYWFxQ3gzMjMxamNNaGhDOEt2bEQ0NGhXU2paSVEwVWpseW1ZZzNRUm5XSkRiSm9TMEhBVkRmNzdGYTVkeC04QVZMY0NUYlhGX2Z3cm1iR2ZzSQ?oc=5",
+     "published": "Wed, 02 Dec 2026 05:32:22 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "DRREDDY Share Price Today - Dr Reddys Laboratories on NSE/BSE",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03S3NFMG8zNnRMb1VRMlUzLVRLQXJvN2NWLTNiaGdfV1dpRDhFVmQ4THlNdGNiZkZPTFEzQWtDbENQNU03bnlrUlRjLVFXWk1VWC15aXRXMlZ0cU05d1dvdk9kMW4?oc=5",
+     "published": "Wed, 02 Dec 2026 06:26:22 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "Dr. Reddy's Laboratories Limited (RDY) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iYVRHQWlqNklqVDdONUh0YzZiRmhWaUVxNDM5NGNOWmN3V25HN2t4ZWtOSTk1V3RINEFPRDVKblNoOWEtLUMyeW5hbTN1M1FS?oc=5",
+     "published": "Tue, 01 Dec 2026 01:12:22 GMT",
+     "sentiment": -0.226
+    },
+    {
+     "title": "Dr Reddy's shares gain as semaglutide commercial supply resumes after quality issues resolved",
+     "source": "CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLWJ1T3Z1X1U1SWVocXc1cURHYzJWQi12TUoySWZ3cHhlWXlXZ1ExREJ3RGQxWG5SS2UxenF6eDk2bHBSRTJ4M1ZJNGU5WVhyUnBrWXJjMVZUeWNEQmduTTlxNEE1aHRHaGZSNlQ4YUREbERNZGE0Q0pXODhaRVVtZWdRX3BmLTZkdjl0Y29hYUdZWXh6M1UyRUNZeHRuQ1hMcDVYOUg1cnVDdk4zMDhPVTd4eWM1a2hmMmdZZTk4dnFzdUNnaDM4aU9fOEpZcUtuczVIZVJSY3FFelZKNkHSAeMBQVVfeXFMTjR0aENXLU1NckRtMXJkdGJ1REdfWEdaVGtReW5rZHlRSW11VlppeTlIemg3UVUxd0dIZU9Tbk9ZZ3hucU9ETmZVR3YwYWZTcHNJNWRMYVZGeDItRXFuSk1oZlJRT19DVHlmTGhwaU0tY1h2TTRyTkhOdGwzMms3cEZrS3NfYWhnU0JGRU92S1NHdGNGd0d0ZG9uYWJETXFGUTkwOTFFSkEtU2l1OWZiNnY3R0N6Qk9UQlBQN1NPR0o5Wi1Jd2NoSDhIQzVQQUVWZ1F0czNsVVllcEdkdjBjdl95TWs?oc=5",
+     "published": "Tue, 01 Dec 2026 03:35:49 GMT",
+     "sentiment": 0.743
+    },
+    {
+     "title": "Dr Reddy's shares gain as semaglutide commercial supply resumes after quality issues resolved - CNBC TV18",
+     "source": "LinkedIn",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNDM3OUwxa3pIWlFCRWtBSTVVS0lCWl9YZjdUS29jUkQtQUlSVFBpcGIwMkQ0bHMyZFJpZE5qWWNsSFBxdm1tWHVPZTR5MFZfZXpqUElHbmNySndnRS00d1Q2X211R2FlT1drbDA2SWl5S19tZlV0bkx1c0gyMVR1STRaWGtpVUV3cmFocUcyem5FRFVsWVVjSklkcTBNelROSnpwOURKM2pBQnpSY1F1eEc5b21ZTjR4WXlESHJ2UQ?oc=5",
+     "published": "Tue, 01 Dec 2026 06:47:00 GMT",
+     "sentiment": 0.743
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.386,
+    "count": 8,
+    "label": "POSITIVE"
+   },
+   "win_prob": 50.2,
+   "expected_r": 0.14,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY DRREDDY near \u20b91,405.00 (skip if it opens above \u20b91,446.23) \u00b7 SL \u20b91,377.51 \u00b7 T1 \u20b91,446.23 \u00b7 T2 \u20b91,487.47 \u00b7 Qty 3 for \u20b910k @1% risk"
+  }
+ ],
  "near_misses": [
   {
-   "symbol": "TRENT",
-   "name": "Trent",
-   "bar_date": "2026-12-02",
-   "cmp": 3450.0,
-   "day_chg": 3.76,
-   "vol_ratio": 2.77,
-   "vol_badge": "2.8x Vol Surge",
+   "symbol": "BEL",
+   "name": "Bharat Electronics",
+   "bar_date": "2026-12-03",
+   "cmp": 424.2,
+   "day_chg": 1.6,
+   "vol_ratio": 1.58,
+   "vol_badge": "1.6x Vol Surge",
    "volume_projected": false,
-   "rsi": 73.7,
-   "ema20": 3205.77,
-   "ema50": 3062.09,
-   "high20": 3465.0,
-   "dist_high_pct": 0.43,
-   "atr": 87.12,
+   "rsi": 70.2,
+   "ema20": 403.68,
+   "ema50": 396.36,
+   "high20": 428.8,
+   "dist_high_pct": 1.07,
+   "atr": 8.85,
    "checks": {
     "volume": true,
     "momentum": false,
@@ -54,76 +240,76 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 3450.0,
-   "stop": 3362.88,
-   "t1": 3580.69,
-   "t2": 3711.37,
+   "entry": 424.2,
+   "stop": 415.35,
+   "t1": 437.47,
+   "t2": 450.74,
    "pivots": {
-    "P": 3400.37,
-    "R1": 3514.63,
-    "S1": 3335.73,
-    "R2": 3579.27,
-    "S2": 3221.47
+    "P": 424.7,
+    "R1": 428.3,
+    "S1": 420.6,
+    "R2": 432.4,
+    "S2": 417.0
    },
-   "risk_per_share": 87.12,
+   "risk_per_share": 8.85,
    "rr_t1": 1.5,
    "rr_t2": 3.0,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 1.0190652097396502,
-    "rsi": 73.69714216642058,
-    "dist_high_pct": 0.4329004329004329,
-    "ext_ema20": 7.618411575261352,
-    "atr_pct": 2.5253158541987397,
-    "day_chg": 3.759398496240607,
-    "ret5": 3.9281810612012302,
-    "rs20": 3.738517312492995,
-    "bias_score": -61.0,
-    "news_sent": 0.408,
+    "log_vol_ratio": 0.4556190219812267,
+    "rsi": 70.21681736650157,
+    "dist_high_pct": 1.072755530990929,
+    "ext_ema20": 5.082718147181686,
+    "atr_pct": 2.0853614013874795,
+    "day_chg": 1.6047933430014982,
+    "ret5": 4.870213153777803,
+    "rs20": 3.8845094729645924,
+    "bias_score": 40.0,
+    "news_sent": 0.298,
     "mkt_above50": 1.0,
-    "mkt_ret20": 9.50991068757816
+    "mkt_ret20": 7.717701891248208
    },
-   "r1_a": 0.7418596563182207,
-   "r2_a": 1.4837193126364363,
+   "r1_a": 0.46347929822876854,
+   "r2_a": 0.9269585964575435,
    "news": [
     {
-     "title": "Trent jumps 4% in weak market, hits new high; stock up 32% in two months",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSWdCQ2xneVJrb2s2MUFCVzRWbG5rM2d1NlN5cVlMeThDQWxlQjBlNmFQd1I4bXFiYUYzd0dHQlN5NEdtbG9qTTZGMXFKTzN1MTRuMFJlZkdXZTNZOUtFQjdaQS1UVkpERVd4cFVjOVhQS3BIQnRoOUJIazIwaVlfSVVCaThna0plRzNiazRFQW1MUkdvcXRDaFN1YkhrOEdWODF1ckFLeGJUN2RyQ0ZmYk04QW81cmZQVzc1N1FzcHJNWVNGWmhiMUlzODJ3QVc30gHWAUFVX3lxTE9rTkFEakJoT2Ytdk45a3dpTWFNN1pzUXpsS1lhT3VuNTdQbG14eEhLVFRJZlZyS2FRd1lFVURBbk9DUWRwMFhzTGlwYlc0empPU0V3TXBLemE4SkdzQW9mcV9xSmVMbDdhWHJiYk1vRHQ3cWUyclJTNFN4YWxjWHJkelNMOXVIc2ZGYWRDUkMyQnhSNkVIQXRob0VYUDEwU0dQVmVoa0pSYjdkVFJxeHkwcGVKTUEySjRNaUFqVlZCN05hcXVTcnFQbndQTnNiYXRJUWllQ0E?oc=5",
-     "published": "Wed, 02 Dec 2026 08:03:09 GMT",
-     "sentiment": 0.077
+     "title": "BEL shares rise 1.6% as defence stocks extend rally",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3l5WF9scGFXX2YtYmJMWlBOcVR6ZjdnNFI2Rjk0T29ub1JPUWhpVHRKTnZRZGlSYUE1UW4ySV81eXlrZ25Jekkxb0haUnVJU3VvS3QybkhaX1h3V0k5dU9NWk5BOXBFVWJHNFF2dEE4V0JoRGlodWs4WmxmVTFHdDE1MkhVbVkzMnNDaHFRWVF5UE5BV3VLU3pKV1B0bFgyaW41SGlUeFRrbW8?oc=5",
+     "published": "Thu, 03 Dec 2026 08:27:38 GMT",
+     "sentiment": 0.71
     },
     {
-     "title": "Trent Share Price Surges Over 4% to Hit a Fresh 52-Week High; What Is Driving the Tata Group Stock?",
+     "title": "Top Gainers & Losers Today, December 3, 2026 at 12:00 PM IST",
+     "source": "HDFC Sky",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DUWx4aWRTX3RkbzdidlRYMWQySVRyWkxQWGNFUjYxTEd3bnYwdi1qR3M5dDgybllNVzRHY0xCMHlfaTJ3WVFzRjNWU3ZXckZTRmoyQngwYlR2QjYxRzhLT1Nna2NiNWZ2Um9CaUk4VEFxVlE?oc=5",
+     "published": "Thu, 03 Dec 2026 06:48:37 GMT",
+     "sentiment": -0.382
+    },
+    {
+     "title": "Apollo Micro Systems Share Price Rallies Nearly 4% Intraday as Defence Stocks Pare Early Gains",
      "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMmlQX1pOekU2cnlKVlgxZVdER09qczI1VmtvQzA0SE9TanVzWFRFS0FfR2tzTFVCTW5CdGFLZzVTcFQ5YlQ1X1FEQUxzR2R6ZTQybDRzaW1BRExncWdGTGpQdVE4bF8wb2NOTW9yOVZFdGpLVXVTMFBCNmlDYTdwTDVtMUVNRy1Wamtxa3ZlU2pEcGY0dWpTQ2xtZEZqSVJycTk4b1Fka3Z3MUFZbGRkckl2Z3VrRFNNZDJ5S25B?oc=5",
-     "published": "Wed, 02 Dec 2026 09:36:50 GMT",
-     "sentiment": 0.743
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ3hSUEhyT3BMdGFqZzhsM2N1YWlYNnAwX2g2UkdGSExOZXdPZ0lMNUVyd1JkMVdmb1ppMWVzN0U5R183ckkwZnBKMlhjbjBIRWpEWGUzd3dzRUpVS3NoeU9JMmhLZ3VESUg5bDl4dzJsLVhPWHFXbzgtMGNhakJiMkJ4MEdXTjF3dmFTUkswT2FGMlZxdzF2LXZsZXZJVThmVjE1UktPRXo3SmJXVG1TNlNua1JnYktKREdsdkJtN2VnRndOYTFJbHln?oc=5",
+     "published": "Thu, 03 Dec 2026 07:53:35 GMT",
+     "sentiment": 0.751
     },
     {
-     "title": "Trent Shares Surge to 52-Week High as Market Slides",
-     "source": "Equitypandit",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmVtcXdIaHQxU2psd2Rta2VRSEsxQm90N2xmemt2cE9DdHdXbmg5LXpwT1RGZzQyV2xRa2lxR0VOVUcyV3B0QlA3Q2I2eWhMaHBqMjRjaGIzQ1FmTVNqZW1uZHpLQ21QUXZSX043YWd4MEJhTEt3cVk1SzktRWdEcE5GVVQzVWl4?oc=5",
-     "published": "Wed, 02 Dec 2026 09:00:04 GMT",
-     "sentiment": 0.612
+     "title": "BEL shares rise 1.6% as defence stocks extend rally",
+     "source": "BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWmRENUJ1NGF6cVZSZ3pwSVFOcWprV3kyS0w3ZXk5Y0xZY0JQWFBxYU1LOGlGS0E1TXpvWGZ5Ti1WWmRHLXZyZUZfRXFyQktlMVJtWGc0Q0VnMmgwcHVpaURWNzNTMFBrRFZNVDdKOE1WSWpjRjNJM1pWdFdCenY1MUlHZ282VmVVN2VPNW9mLVVtSXV0Wi1QSWdOYVo5aVRxajEtYkpLcS1ST0dSbTNnMUxva2ZYSkUwNEc1VDJqVmRmOW81N2JCODQ0aERPQdIBzgFBVV95cUxQWmRENUJ1NGF6cVZSZ3pwSVFOcWprV3kyS0w3ZXk5Y0xZY0JQWFBxYU1LOGlGS0E1TXpvWGZ5Ti1WWmRHLXZyZUZfRXFyQktlMVJtWGc0Q0VnMmgwcHVpaURWNzNTMFBrRFZNVDdKOE1WSWpjRjNJM1pWdFdCenY1MUlHZ282VmVVN2VPNW9mLVVtSXV0Wi1QSWdOYVo5aVRxajEtYkpLcS1ST0dSbTNnMUxva2ZYSkUwNEc1VDJqVmRmOW81N2JCODQ0aERPQQ?oc=5",
+     "published": "Thu, 03 Dec 2026 07:11:57 GMT",
+     "sentiment": 0.71
     },
     {
-     "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
-     "source": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTWc1Ty1HbkZ0N0g3bXpQQVRBUnExUVktX0NLSTlJcmJ3UE5GYVZvZDRYZ3ZBN1RIeWxXVDZyak9sb0RxakM0S0JEM09PU0MwRjB3S3psTGNLU0lvM2lQT1hWYWtpOERBMzFDQ3VlWlRyYnBmNEVId1RMMk1tOHBFbDhHMkxnelNFcDZoN3l1dVU5MERTVWdvR0VjYjlkNUtHUFVMMUM1QTFrclVEelN0dVVQYzNWeTRkM0c3VHJRRm9nS1pkN0tIa3BFR2ZyMzAzamVTS3dNZjlmT1lfNnVoazl1em9qczg0dzJUMU5GR3hfTFk?oc=5",
-     "published": "Wed, 02 Dec 2026 15:48:24 GMT",
-     "sentiment": 0.402
-    },
-    {
-     "title": "Trent Ltd. Share Price: fresh 52-week high and valuation",
-     "source": "Univest",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FTTlYMm1ON1dBdWlQWVhTZHlKV1gwSDdLMzRNZGEzWlNlWExNN2RMQjZQR1FvNlk0M0E5WnA4SkxEMFotZnhzUVA2Qm0zeWtpdnJ1T1RpSDUwUlpuamRkalF5amlNSUdPazZEdzhONlpTbmRkZDRkODhpSnB3Qzg?oc=5",
-     "published": "Wed, 02 Dec 2026 07:53:00 GMT",
-     "sentiment": 0.542
+     "title": "Stock markets rebound in early trade after two days of decline; Sensex climbs 326 points",
+     "source": "The New Indian Express",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaEk4cmluVkVmYmR6dk40dFBXZk5NcWVpMGFGYWZaVFFOS1BONEwtaWpQc0I2NmhwemlTVjR5RVVWYWhMVzJXR0lVNWJhSEp6dllZQ0loTl9ta0daOTNzblN1d3l2ZkFUZE84dUdoSTFXSzJoc1V4elkwY0VIU0psRjlpZ0pBZ185d19fVW52ODhYZ2o0ZFFWZTY4Yl9yUjN6Q0xyMXdhMGJld1ZWckFTV2tZZ1FZZ3pfd21YbXdtUVRucU1ZSDg5c2p0RTU2TFkyVmFqZFpJWlAyRGvSAegBQVVfeXFMTUllanQxQldxaXE1NkNlUXBmZFFxOWJnZHJCZFBleWw3RFFHZFYtZ2hrVDJhR0V3bFNrek42YkhGNHJTeE1RZTczQkZzWkprVVZzUzFTZWxqc2NFMW1Nc1N5RUE5dGdaczZJeXdtVkhTZDFLOUVRQXpIZ1hPTjI1cGdZWFl2akZtYU8zOF9QZ2drWlh6QjhwZEpySGF6NTI5YVluR194eGJtMHo0SGVjZk1MdjVFUnp4U3ZPT3NYRFFZQ0EtSjF5djFkSnB5RGo3OS05SzZOdnlGYzJQNFVVQkdIdTZvV1prcg?oc=5",
+     "published": "Thu, 03 Dec 2026 04:55:55 GMT",
+     "sentiment": 0.0
     }
    ],
    "news_sentiment": {
-    "score": 0.408,
+    "score": 0.298,
     "count": 8,
     "label": "POSITIVE"
    },
@@ -132,23 +318,23 @@
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY TRENT near \u20b93,450.00 (skip if it opens above \u20b93,580.69) \u00b7 SL \u20b93,362.88 \u00b7 T1 \u20b93,580.69 \u00b7 T2 \u20b93,711.37 \u00b7 Qty 1 for \u20b910k @1% risk"
+   "action": "BUY BEL near \u20b9424.20 (skip if it opens above \u20b9437.47) \u00b7 SL \u20b9415.35 \u00b7 T1 \u20b9437.47 \u00b7 T2 \u20b9450.74 \u00b7 Qty 11 for \u20b910k @1% risk"
   },
   {
-   "symbol": "SIEMENS",
-   "name": "Siemens India",
-   "bar_date": "2026-12-02",
-   "cmp": 3749.5,
-   "day_chg": 1.1,
-   "vol_ratio": 1.21,
-   "vol_badge": "1.2x Vol Surge",
+   "symbol": "AUROPHARMA",
+   "name": "Aurobindo Pharma",
+   "bar_date": "2026-12-03",
+   "cmp": 1878.4,
+   "day_chg": 2.64,
+   "vol_ratio": 1.26,
+   "vol_badge": "1.3x Vol Surge",
    "volume_projected": false,
-   "rsi": 61.2,
-   "ema20": 3610.3,
-   "ema50": 3630.48,
-   "high20": 3770.9,
-   "dist_high_pct": 0.57,
-   "atr": 112.93,
+   "rsi": 64.9,
+   "ema20": 1800.22,
+   "ema50": 1738.41,
+   "high20": 1880.0,
+   "dist_high_pct": 0.09,
+   "atr": 43.91,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -157,76 +343,76 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 3749.5,
-   "stop": 3636.57,
-   "t1": 3918.9,
-   "t2": 4088.3,
+   "entry": 1878.4,
+   "stop": 1834.49,
+   "t1": 1944.27,
+   "t2": 2010.14,
    "pivots": {
-    "P": 3721.6,
-    "R1": 3798.8,
-    "S1": 3672.3,
-    "R2": 3848.1,
-    "S2": 3595.1
+    "P": 1861.13,
+    "R1": 1897.27,
+    "S1": 1842.27,
+    "R2": 1916.13,
+    "S2": 1806.13
    },
-   "risk_per_share": 112.93,
+   "risk_per_share": 43.91,
    "rr_t1": 1.5,
    "rr_t2": 3.0,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 0.19179566888922425,
-    "rsi": 61.17157132242089,
-    "dist_high_pct": 0.5675037789387173,
-    "ext_ema20": 3.855608064049254,
-    "atr_pct": 3.0119568326240005,
-    "day_chg": 1.1028393805414094,
-    "ret5": 4.7024628675965685,
-    "rs20": 0.6108008616525717,
-    "bias_score": -61.0,
-    "news_sent": 0.328,
+    "log_vol_ratio": 0.22920223783101595,
+    "rsi": 64.9088295696906,
+    "dist_high_pct": 0.08510508435837766,
+    "ext_ema20": 4.3428523522965,
+    "atr_pct": 2.3377757367198746,
+    "day_chg": 2.644810077271176,
+    "ret5": 3.721702065933874,
+    "rs20": 3.5548874628396288,
+    "bias_score": 40.0,
+    "news_sent": 0.134,
     "mkt_above50": 1.0,
-    "mkt_ret20": 9.50991068757816
+    "mkt_ret20": 7.717701891248208
    },
-   "r1_a": 0.4365407779715865,
-   "r2_a": 0.8730815559431772,
+   "r1_a": 0.4296393561203301,
+   "r2_a": 0.859278712240655,
    "news": [
     {
-     "title": "Q4 beat, strong prospects: Brokerages bullish on Siemens Energy India",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHlTSEo5VkhNMkVSSTFDU0hLZ3RHdTYtNE1vb1RtM2VFQ1Q2VEcwd3NWLVZ5ZVl4Yl90SkFub0gtazZiODJnZ3RyRHpfUkVpbHNheTNMM0pBbGtPcUtaaGphSUtTSVJFVWVNX1o3WjRQcjdMTzk3Z1VwVHhId1VBTWE1dUswaEVMTVlVb003bXFiNGU0VFRRT3dURUEwUmE0UEVGdkJjdjg3aU9HWG5kZjJYZlhYaTU0eW5jc3RzS3lPT3huMjlyV25KX0hzNWc0aXZ0bNIB2gFBVV95cUxQdVZTQUl4MWlsdldjd2hZR2FUWlJlZjJRcHZSXzJuNWZZQW5JQmFBYjE1VVc0OG5RdVdaTVJUM0NyQmJzV0htQVp0QmR4WEVOaDVlMFgxUFNjV2haNURFT2xWQ2pkNjB0eFB4M2hIdzlFVi1nWC1Tak1GSWpBZFZGNTVxMDkxR2huMkpPaU1vcG5feHJjaEs5RUVzY0gtTjV2X2JiSlBYa0ZXd2F0SlVJTjRRYnlEeUtFcnpFNTlDdWZpVG5odlVuUkNhODZHWFRITHg0M3BfdnoyZw?oc=5",
-     "published": "Mon, 30 Nov 2026 14:39:49 GMT",
-     "sentiment": 0.859
+     "title": "Aurobindo Pharma Limited (AUROPHARMA.NS) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QOThCWno3YUNOUlFwTHBmLTNMMTc1SFhGcG41SEV4VDU2UmE3eWxWaVhuNUxTRmUxVEg2Q1pKUDhTNVNKSWFPd3ZLQnktb3ZhMnpHbjlKekdwdGNybFE?oc=5",
+     "published": "Tue, 01 Dec 2026 17:18:59 GMT",
+     "sentiment": -0.226
     },
     {
-     "title": "Siemens Energy shares jump 8%, extend gains for third day; JPMorgan upgrades after results",
+     "title": "Aurobindo Pharma arm receives US FDA report for Andhra Pradesh unit; inspection closed",
      "source": "CNBC TV18",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGExcmdZNVZHT2tOUnpzdF9TYmtUNFBFaDNsbzk0a3JtcEdSV1lGamVPR0J2eXR2MHp3Z0lnNzBlZWdRdDEzMkRNTUtnd3A4YWVXMFo3MWFJMk9Nc1hRTDVqZzF0RHBoemJlRzJPcllxZGU3WUt0N3FyMldHRUpiOXJ3MzlDWFhXc2gtR1g3THhYZklIQ3dIU3dHbG83ZFRCa0R0OXBYb2xoUUx4RFNvaDFfdU5OX1lQRnNVb2hUSUNjcTBF0gHKAUFVX3lxTE90VUhxUU5zbjhRcmxfeEFSWnBMNG5ZcklZWFlGMnJaSWtDMXJlN1gyRlBldlFlbjZJZTBQZDNIbkVMREIzT2d2YmFEZzdSbURMYnhjMjRZaXB4UU5zb0R0UFdpdGQyaS1WNXB2T0V4bkJ1anRPWWxMdk8xa3ktUkFjT2hsRXBFRFRCQWpvUXFxODV2eUVKVFZYLWlVRkJENXZNR2h3RUM5MWNGYUZIOERKS3RCUS1SeVlJbmFMN0FvM2h0alBETklmRkE?oc=5",
-     "published": "Mon, 30 Nov 2026 04:50:01 GMT",
-     "sentiment": 0.848
-    },
-    {
-     "title": "Siemens appoints Faisal Kazi to lead expanded Middle East region",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeXBBOHppSFpFNzRaRWFRdXdRNHJlbHZHUHRRcTZEelZmRk9Yamxpb3psbXk4a1hyajJJY040QWtJcjZtejZQZV8tTUVDYjkzMkkyaXBreUhsdDRXcHBsOU5BN2RwYVdlMWVRQUZoaTd1aWhPd1prNEd1bG13SWozd2JlcU9ldkV4Wk9fRUtKYjFsemxxNUJlbEZoN0g5cEtmeEpqTEp4ZE1hRURoSzBYaHlFR0tUc3Zmc3c?oc=5",
-     "published": "Mon, 30 Nov 2026 09:17:34 GMT",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmVrNWpUY3VBanhLbGo1WjFIQW5va3ZMRVN2WTFXRjFtQmwzaHpTNkFXUHNiUE45YnplZ0Z1QWgwb2JYUlpobEFHWEk4U2p3em4taEtZN1RWYWRNU2syeVMzMG96bkloYjhScFc1eUhNWGI0QTZIVy1lM3c5eHF5NzlIUXg4TWRKSnVtMDBsbklwNXg5SDZTTW5NVHhTSWc5amp6Y2JYXzBfZDlKbnl0aFZkdGVXblYwaDY2WHZsRVZPT1hNYndBcE1uaVPSAcwBQVVfeXFMUGJlazVqVGN1QWp4S2xqNVoxSEFub2t2TEVTdlkxV0YxbUJsM2h6UzZBV1BzYlBOOWJ6ZWdGdUFoMG9iWFJaaGxBR1hJOFNqd3puLWhLWTdUVmFkTVNrMnlTMzBvem5JaGI4UnBXNXlITVhiNEE2SFctZTN3OXhxeTc5SFF4OE1kSkp1bTAwbG5JcDV4OUg2U01uTVR4U0lnOWpqemNiWF8wX2Q5Sm55dGhWZHRlV25WMGg2Nlh2bEVWT09YTWJ3QXBNbmlT?oc=5",
+     "published": "Thu, 03 Dec 2026 07:58:59 GMT",
      "sentiment": 0.0
     },
     {
-     "title": "MSCI Rebalancing: Meesho, Coforge, LIC and Adani Green Set to Attract Up to $2 Billion Inflows",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTi10cjdMLThJckdiOENWTV9lUVhodEpVUnRKbHlyTjhySXJENmV5SFZaUm0yVERCLURIc2NRcmpRdkxIUXNlRGxnRXlvUVYtUElqWXNXVFpyOExNbkZDNmh4OU5FLV94YnFOZWNnQklhaDBVZkNFQnZ5V3FwUklSTzA4RXlVdWYyLVR3WEU3V0NDSGo1?oc=5",
-     "published": "Mon, 30 Nov 2026 06:06:34 GMT",
-     "sentiment": 0.542
+     "title": "Broad-Based Technical Strength Lifts Aurobindo Pharma Ltd. to 52-Week High of Rs 1873.6",
+     "source": "MarketsMojo",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc1FQX1U2T3pPT3NqR19JQTZ5RG5GQ2M5dThMNFNfNDBzemwtT1VXMjNGZUxvb09Ia0M2QUVuT2pnejhfcUtlZWVEcU9FWW13OFVqYTE4ZzVWWlJyVEs2cEhWTUxrWl9rbFNNb0J0X3FNVS1SS05FQ3FrUHVJRFNKOExBYTIxYlF0TzhtSVlJQTc1S3lXT2ItcXMxQ2hIS0RSYWtEY1ZCa3VnNUY2UTA0cg?oc=5",
+     "published": "Thu, 03 Dec 2026 09:17:14 GMT",
+     "sentiment": 0.494
     },
     {
-     "title": "Siemens Flags Early Auto Capex Pickup Driving Automation Demand",
-     "source": "Autocar Professional",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmNvUERJNERhVnJaVnBFV1pBMXd6R1R5clpmRjJJYmNMaEMtREZlMUZRVkJBa1A4UmxMbnV0eDA0OWdPWHlObEJyNmJadFUtYjJsY0tCcjc1UXV3cWxVWEphWEFmRTZBdUIwNzZMOHBGMEpCZXVuWk5ucXhFLXFvMjE2dEpDMzVJcl9uWlpkLWhTY3N1UHlIbFVaSHhKX0k1Rng00gGrAUFVX3lxTFBlWEgxXzlPZ1c4ZVlpbFlvWE1ybzVaeUdxYjB0aThOSGdiWll1eXpiOUFad04xSVBhTzV5bk9fRVFjVUl6Z0VhNXJjNzl5dnREOUJuTkdMQnVNa3YwZGR4ajlobkotaDBUcUxfQXJXWHdfczlBdkJxeG1VM3lPUmVkaWstY1NtLXBfdTMyLWstemV4aEdRd3BhTTFVbVdRWXZpMXlISVR1ai1OUQ?oc=5",
-     "published": "Mon, 30 Nov 2026 13:23:27 GMT",
-     "sentiment": -0.128
+     "title": "Aurobindo Pharma Unit Receives US FDA EIR Confirming Inspection Closure With 2 Observations",
+     "source": "Sahi",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOElwVHRwcjIzM0tkQndHLTdMcDlpTFlOeHIwbTIyLWJWcEplOU91eE4yRWhaeHpSNlItWDkwdS1HQ3VKbE1McTdnV1hqYmxfMF9LUHBxbXllbVd2elU2TjJ6d2owNzFnT1MteWZ1WnpTbDZJLVJLSFFHenNieldUVmlJRk5yUmUySFg3SXIta21STUFzbEF3cnFjMlNLdGxFeGtXc0FwWFdXa1llVDM2a2hCRXVHbzdL?oc=5",
+     "published": "Thu, 03 Dec 2026 07:22:14 GMT",
+     "sentiment": 0.0
+    },
+    {
+     "title": "Top 14 Pharma Stocks To Buy In India December 2026",
+     "source": "Samco",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+     "published": "Wed, 02 Dec 2026 06:50:58 GMT",
+     "sentiment": 0.202
     }
    ],
    "news_sentiment": {
-    "score": 0.328,
+    "score": 0.134,
     "count": 8,
     "label": "POSITIVE"
    },
@@ -235,23 +421,23 @@
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY SIEMENS near \u20b93,749.50 (skip if it opens above \u20b93,918.90) \u00b7 SL \u20b93,636.57 \u00b7 T1 \u20b93,918.90 \u00b7 T2 \u20b94,088.30"
+   "action": "BUY AUROPHARMA near \u20b91,878.40 (skip if it opens above \u20b91,944.27) \u00b7 SL \u20b91,834.49 \u00b7 T1 \u20b91,944.27 \u00b7 T2 \u20b92,010.14 \u00b7 Qty 2 for \u20b910k @1% risk"
   },
   {
    "symbol": "GAIL",
    "name": "GAIL",
-   "bar_date": "2026-12-02",
-   "cmp": 189.44,
-   "day_chg": -0.78,
-   "vol_ratio": 1.12,
+   "bar_date": "2026-12-03",
+   "cmp": 189.96,
+   "day_chg": 0.27,
+   "vol_ratio": 1.09,
    "vol_badge": "1.1x Vol Surge",
    "volume_projected": false,
-   "rsi": 59.8,
-   "ema20": 185.82,
-   "ema50": 180.01,
+   "rsi": 60.5,
+   "ema20": 186.21,
+   "ema50": 180.4,
    "high20": 192.3,
-   "dist_high_pct": 1.49,
-   "atr": 4.19,
+   "dist_high_pct": 1.22,
+   "atr": 4.16,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -260,37 +446,37 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 189.44,
-   "stop": 185.25,
-   "t1": 195.73,
-   "t2": 202.02,
+   "entry": 189.96,
+   "stop": 185.8,
+   "t1": 196.2,
+   "t2": 202.44,
    "pivots": {
-    "P": 189.55,
-    "R1": 191.68,
-    "S1": 187.3,
-    "R2": 193.93,
-    "S2": 185.17
+    "P": 189.35,
+    "R1": 191.51,
+    "S1": 187.79,
+    "R2": 193.07,
+    "S2": 185.63
    },
-   "risk_per_share": 4.19,
+   "risk_per_share": 4.16,
    "rr_t1": 1.5,
    "rr_t2": 3.0,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 0.11596632901092094,
-    "rsi": 59.780961635351865,
-    "dist_high_pct": 1.4872610537546591,
-    "ext_ema20": 1.9507330916342935,
-    "atr_pct": 2.2140323573188843,
-    "day_chg": -0.7751928468151648,
-    "ret5": 1.0346666666666726,
-    "rs20": -2.481662100007531,
-    "bias_score": -61.0,
+    "log_vol_ratio": 0.08498303602011996,
+    "rsi": 60.51712062714334,
+    "dist_high_pct": 1.2168467502628233,
+    "ext_ema20": 2.013869639894672,
+    "atr_pct": 2.1901380648110442,
+    "day_chg": 0.274495495016569,
+    "ret5": 1.0425567626953125,
+    "rs20": -3.200504249505598,
+    "bias_score": 40.0,
     "news_sent": 0.121,
     "mkt_above50": 1.0,
-    "mkt_ret20": 9.50991068757816
+    "mkt_ret20": 7.717701891248208
    },
-   "r1_a": 0.5348575871485942,
-   "r2_a": 1.0697151742971953,
+   "r1_a": 0.37336182576423277,
+   "r2_a": 0.7467236515284655,
    "news": [
     {
      "title": "Delhi HC appoints arbitrator in GAIL's Rs 1,300 cr NFCL dues row",
@@ -307,16 +493,9 @@
      "sentiment": 0.296
     },
     {
-     "title": "Stocks to watch: ITC Hotels, Lupin, SBI, NTPC, RailTel, GAIL, BCCL, BPCL",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNjZQb3BXNDRGZkJrLU85d1AyQ0hLbnhWXzFBOVh1cHdncVFpejdvcDJFY3lYVWNVR0FhU19fWFVvUmt6QzlNMGVLTzRiajMzdkFUblREZjdNbngxN1VlZ2xvMEN3RVdrWTdSb3pIblRzTjJhcEVJZFVPZzBHWThGdFBveFNyZ0NzdWdXejFOT1hIalY2UzJsX3c4ZWxEWm5sejVLYlVMZkNGSnhsNGpGcGwwYnlYOVpfUTU1QUEtaUVNSG5oS1Y5VWJic9IB0AFBVV95cUxNVWVQRlZ3RlFaOGRSdHlXeUxXTEFTVXdDOWxGNS15WUdETmRuVXdYNDRFLVpGM3owZ0k3OXJCckg1aUg5UEg3STEyRW1ZTkJzYlNqdnpzNENLVU1jN1A2ckV4RFBQWVhGQnpxZkI4eFVnU1JJbE1TLVVESG51UGpmc2JJUFBXbkpRS3Jsc09pQzRnSDFBdUpta3BCNEVodlg1N0QtQW9PYmRDWXZpaHZ6WTAtLVhUVUp5VGx6WFFxNEdCRjc2aVFHdkhrVnVNRlFy?oc=5",
-     "published": "Mon, 30 Nov 2026 02:49:43 GMT",
-     "sentiment": 0.0
-    },
-    {
      "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing...",
      "source": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOaTRXRnk4NmN4LXg1Ym96ZWZKcVZGNkZ6WVRuNWNvZ0Q4M2pPUmh5TXFudnU1MUUtZGRfbFRIR29CNGJ6YldEZTNVaGs4a1RQbTBIOGIyY1A2YzZjQTNPUExTRk51eDhuOUc3LXVzX1RjanA5c01CbERCUzdVdVFlb1lOTWpQWnpab3ZBNmVnTnRHUjBNZGxBeDZMaU5ydjJrM2hQbDA3YVlWZzZudWN3OE5UdlRzd1FGTmhDdV9EQnRIUHhfeDA1TWR2U2ZrZ2dOMVllX0tNX1I5SXlQR0Jud1FqWHhzREEtbmVta0lyVlpFY0lNUFI2S0pyWjlNQk9hX1FQV25aT3lFaE8yNjQ5QlZEUDdIWV9LRlNkbHlKbG5Hb0J10gGkAkFVX3lxTE5pNFdGeTg2Y3gteDVib3plZkpxVkY2RnpZVG41Y29nRDgzak9SaHlNcW52dTUxRS1kZF9sVEhHb0I0YnpiV0RlM1VoazhrVFBtMEg4YjJjUDZjNmNBM09QTFNGTnV4OG45RzctdXNfVGNqcDlzTUJsREJTN1V1UWVvWU5NalBaelpvdkE2ZWdOdEdSME1kbEF4NkxpTnJ2MmszaFBsMDdhWVZnNm51Y3c4TlR2VHN3UUZOaEN1X0RCdEhQeF94MDVNZHZTZmtnZ04xWWVfS01fUjlJeVBHQm53UWpYeHNEQS1uZW1rSXJWWkVjSU1QUjZLSnJaOU1CT2FfUVBXblpPeUVoTzI2NDlCVkRQN0hZX0tGU2RseUpsbkdvQnU?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRjBPcHNWSjhKalZTc1NVU2c0bjd5cFFpVFA0RGYyLVEyZmJzTXkyLUNRLXpNazV6TW9SWjBFbmdsR3FXRzJqUUFuSGVzcTFzT1dsb21FNFpSMHNPekRiLTNXUXo5aG9xQl9JdmdaelE4MnNkZzVWOVZjeXEtcmhzdHFNaUt6X3JVUHpBV2czTTNva0xtYnkxMVR4YmhHRno3VEZsczhIbVdYUEIyUVZMT2dEeVhTcmE5ZW5FM1QzTkJMWkU4elVPbXNKeWNmekpkZTAwRkdWcEF5Vmx5RTVzUzlyLWxMaTY1MnZnd3hzNU84aUUzUC1yRC04UDluMFc2LXFHR29jaTBIcGlacWRRNmR2TGpGWHRoMXBnWXNzZ9IBpAJBVV95cUxOaTRXRnk4NmN4LXg1Ym96ZWZKcVZGNkZ6WVRuNWNvZ0Q4M2pPUmh5TXFudnU1MUUtZGRfbFRIR29CNGJ6YldEZTNVaGs4a1RQbTBIOGIyY1A2YzZjQTNPUExTRk51eDhuOUc3LXVzX1RjanA5c01CbERCUzdVdVFlb1lOTWpQWnpab3ZBNmVnTnRHUjBNZGxBeDZMaU5ydjJrM2hQbDA3YVlWZzZudWN3OE5UdlRzd1FGTmhDdV9EQnRIUHhfeDA1TWR2U2ZrZ2dOMVllX0tNX1I5SXlQR0Jud1FqWHhzREEtbmVta0lyVlpFY0lNUFI2S0pyWjlNQk9hX1FQV25aT3lFaE8yNjQ5QlZEUDdIWV9LRlNkbHlKbG5Hb0J1?oc=5",
      "published": "Wed, 02 Dec 2026 02:58:40 GMT",
      "sentiment": 0.0
     },
@@ -326,6 +505,13 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkhJYkNFNFRHNTBHMDdnZGFpSFRIclJuN1FYUF9RZ3Z6aEU3Y1VfQm1Fb21PeGRMRGp6dHZSM2RRUTdnRzdEZTg5dW5WWGY4UXYtbm0zU0RLZzlQdEVxTnZhMXNOb3JrdjItVHh1U1YwTU9iZFFmUFRuTTJKWlBhT0lnN3J1Nk9ybEhTbnR0eENiTV9ENFVQZDlocUJfNW5yMVZtZG9DUmNRNlFkOFNJWkx4OGNxQnRaUmc?oc=5",
      "published": "Mon, 30 Nov 2026 21:52:12 GMT",
      "sentiment": 0.0
+    },
+    {
+     "title": "EXCLUSIVE: \u2018P-Valley\u2019s\u2019 Gail Bean, Brandee Evans Share the Fitness Routines That Kept Them Snatched",
+     "source": "The Root",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTM3ZFJlZWxWczlPel9oTDVUY1N2azFjTEMtS3E0Y0xOYmRVdGhmcUY1LVFYTWpCVkhOYWt3M3Rfc29va3BNXzhJMDgxLWlJdmU5REQ3UGtZZ05BUXA4QUdGalJKbG83MHVZSENQX0NTOGtPeHZsU29fRXllVEduWHBlZ3BFcU5Uc1l1NjhPeGp6dw?oc=5",
+     "published": "Tue, 01 Dec 2026 15:53:02 GMT",
+     "sentiment": 0.674
     }
    ],
    "news_sentiment": {
@@ -338,23 +524,23 @@
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY GAIL near \u20b9189.44 (skip if it opens above \u20b9195.73) \u00b7 SL \u20b9185.25 \u00b7 T1 \u20b9195.73 \u00b7 T2 \u20b9202.02 \u00b7 Qty 23 for \u20b910k @1% risk"
+   "action": "BUY GAIL near \u20b9189.96 (skip if it opens above \u20b9196.20) \u00b7 SL \u20b9185.80 \u00b7 T1 \u20b9196.20 \u00b7 T2 \u20b9202.44 \u00b7 Qty 24 for \u20b910k @1% risk"
   },
   {
-   "symbol": "BHEL",
-   "name": "BHEL",
-   "bar_date": "2026-12-02",
-   "cmp": 446.5,
-   "day_chg": 0.03,
-   "vol_ratio": 1.07,
-   "vol_badge": "1.1x Vol Surge",
+   "symbol": "ETERNAL",
+   "name": "Eternal Zomato",
+   "bar_date": "2026-12-03",
+   "cmp": 375.95,
+   "day_chg": 0.63,
+   "vol_ratio": 0.78,
+   "vol_badge": "0.8x Vol Surge",
    "volume_projected": false,
-   "rsi": 61.0,
-   "ema20": 427.16,
-   "ema50": 422.83,
-   "high20": 449.2,
-   "dist_high_pct": 0.6,
-   "atr": 13.5,
+   "rsi": 61.8,
+   "ema20": 364.05,
+   "ema50": 347.47,
+   "high20": 382.0,
+   "dist_high_pct": 1.58,
+   "atr": 10.26,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -363,51 +549,154 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 446.5,
-   "stop": 433.0,
-   "t1": 466.76,
-   "t2": 487.01,
+   "entry": 375.95,
+   "stop": 365.69,
+   "t1": 391.34,
+   "t2": 406.74,
    "pivots": {
-    "P": 445.33,
-    "R1": 450.37,
-    "S1": 441.47,
-    "R2": 454.23,
-    "S2": 436.43
+    "P": 374.78,
+    "R1": 379.47,
+    "S1": 371.27,
+    "R2": 382.98,
+    "S2": 366.58
    },
-   "risk_per_share": 13.5,
+   "risk_per_share": 10.26,
    "rr_t1": 1.5,
    "rr_t2": 3.0,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 0.0678502036364399,
-    "rsi": 61.02945582493167,
-    "dist_high_pct": 0.6010685663401577,
-    "ext_ema20": 4.5276960292124135,
-    "atr_pct": 3.0243135856178514,
-    "day_chg": 0.03360454675329638,
-    "ret5": 7.980652962515111,
-    "rs20": 3.542370917605453,
-    "bias_score": -61.0,
-    "news_sent": 0.142,
+    "log_vol_ratio": -0.2512530394487278,
+    "rsi": 61.78932221098893,
+    "dist_high_pct": 1.5837664379499345,
+    "ext_ema20": 3.2691831305095898,
+    "atr_pct": 2.729807735832174,
+    "day_chg": 0.6290166127204122,
+    "ret5": 2.2436768360385217,
+    "rs20": -0.13435689931839967,
+    "bias_score": 40.0,
+    "news_sent": 0.199,
     "mkt_above50": 1.0,
-    "mkt_ret20": 9.50991068757816
+    "mkt_ret20": 7.717701891248208
    },
-   "r1_a": 0.28634423966076156,
-   "r2_a": 0.5726884793215273,
+   "r1_a": 0.34266305517346946,
+   "r2_a": 0.6853261103469334,
    "news": [
     {
-     "title": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVHI4dDBnUUIwUUJLbDBfT05uck1QeDhpOEIwc2lrXzk2V1d4WWJfLXRJZUFpZHhPT0xTUTBNMnFPaGhWazdjTzB0QXcwSEs2LXVmUG5VazFodGl6UHZxUTQ2Rjg1U3c2Ym9oa2NaQmFBRGs4RHRobUdUNTB2Q2JrODNKT0JzM1U3SEItbTJOV05tUEo1UTZQaE5IZ3BocEJVZldXaC1kbmRNMWM2a2NMaXllbDBMZXQ5ZUhxV05FUFZ3WGFYN2FIb2IwVl81djNpdkVBVXJ6c3o3VzVCYzlvb1d3RjZlNjRR0gHuAUFVX3lxTE5rUkZtYkY4VXVCMktfMzRpSmtzRlBXbEVWRVpjd0N5OE5HVTZEbGFDZDk3V1pmY1Z3M0VoNTNaSzV5elY1VjdDZWsxRkR1WGJaR3JFS1RUTHh0S3VlSWg1MnVmb2JQbXdkQ2NiUEVmdUpUc0RJbUlzTkliUDA4VFZNMDlIckZ0a0NhelAzLU9pdkcxT0pCTi1tZzRNNFZtVVJ3c2tZSi1HdVVoTlgzS3cxSTFpUGtERHhkWGZ4MW5IVkpxd29YdU01MTN1alR1bmtra2lwaHZDTTRpRHZ1aWd6SVB0OWtPTHJwb3BlTnc?oc=5",
-     "published": "Wed, 02 Dec 2026 02:18:42 GMT",
-     "sentiment": 0.625
+     "title": "Eternal shares in focus as Deepinder Goyal opens AI platform Ether to external enterprises",
+     "source": "CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNG44NXl0bGg4d0RZaVZsQ2xCbGtxTW0yUWhuMnprV01sLVNBUWxaTWVta05oTnhlSlRDUnNTRmtiNGRkRVdaY1BiN1V6UmtqTTZzZkJfNGdtQWxDSkpyLTFqaWx1VGlaV3NqWUhLM3pjbnI4RzQ2aTZPZ0RZZ3Z0aWpJMGRwMFBwUXdWS0RiejNVV2dkTXQ4cm54dl92NjVLSmh3Q1g1d2xEcjdTa2lGbkVQb0p2QTNtdktZNElRZUc0bnNJM3Q40gHMAUFVX3lxTE5hckwtTzdYOGFockJ1UVhYQlJLUUxuMzdQeVJkbDR3YTE2YnBUX0FUWmYzY25pd0s5VXlhRFl1ajdaOElTaHdCYUYzQTJHMHlOaUd6aFZhYkdkdTRvV05tcm11cWgzS1AteUNycjBrY2lPaF90VnF3NUVVNFdFdHljZU1qT2VoZ1JMYy0yZnRiUUVqenJ5U25JODNiQlItemxsWDNIdUFxT1NmVW1VMFVjenZaX0ZTRHI3Sl80RHJaMFVNQkZDTHl0SmwtaA?oc=5",
+     "published": "Thu, 03 Dec 2026 02:21:53 GMT",
+     "sentiment": 0.296
     },
     {
-     "title": "BHEL Share Price Today: price action, valuation and peers",
-     "source": "Univest",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeGptaUxoUnozVU1oN1B3MC1PaC04Z3hra0NLeVYtODZCeXpTck95ZVdQR280WDVrOVVzX0tYVFhRTW9lZ3NZMW0tRmVBYWs3bFFkVVFOV0hHN3hxV2VoMDUzUlBpaXRySDVRTGJQQTJyd3VXVXFEb1VPanJEc0ctRUJMTGZ0RnRpeXI3UkFn?oc=5",
-     "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-     "sentiment": 0.296
+     "title": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by \u2018Rogue\u2019 Zomato Engineers",
+     "source": "Analytics India Magazine",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcjJ4b2FiYllJdTBqVFlrd3ZCdVBtSmRzNnBmUkJjV0hkQ1VNQ1lIUlNyYU5peWFtdTYyZEJoYnBjR2hiM1VTeE12aTVCcHVQdjRON1RtZER6WXMxT2JTS2puRnJGSTkwRF92eENLOGdmODlhWndhM2pPYVhqZG9DT2dNREs3UTdidXRuYUVVRjlTVVJiZzJ6aG5qSThaQ185d1BaV1h6TmIzTnVrdmRkVWdNZFN5RTFLYVNfUA?oc=5",
+     "published": "Thu, 03 Dec 2026 06:28:43 GMT",
+     "sentiment": 0.0
+    },
+    {
+     "title": "Travelstack Tech IPO: \u20b9144 crore fresh issue; FY26 revenue at \u20b9968.12 crore",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDlTakRsRVBldWVnbmoyQndsMzdrZTFXUDhvNk0yMXBrRUd0SkhkWmZsN0pUM0VIclJuYV9WZlpqZGhTa3N0NUh4TklzTFZzem5ZM2twTnNtT0tJaEljLVhwQmNkcFc0SGUwZ3UwVlU0aExzV05IR2hFNWppaXI4S3lYRVNuUzhkUERBNC1PX0R3UUhsX3lKQTg5QWtaWkJsLThJZjlscXhUai1kT21WRVliVXZMQ3JvdzNJcFZIVGNabXJUWFVnV3RsWTZsODZqZUtKNXpELVJqQQ?oc=5",
+     "published": "Tue, 01 Dec 2026 06:52:26 GMT",
+     "sentiment": 0.318
+    },
+    {
+     "title": "Eternal Opens No-Code AI Platform Ether to Enterprises",
+     "source": "KalingaTV",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1RRYUgtNzVQelRUcGlQejd5RXIxVkZyT3JhcEhwVzJOQ2lrWEtteDBPYjd5RUpDV0JyZnlUQ1RJQXh0Z3cyTVVKX3lkUU90OGhUUWRITnk5OEQ3c2tHUzhGVFo5UWdLR3RTc2FzTlJWamFSUjFDSkdPWmFOMGZQZE1JR1hiYVVrZE1JZElGQQ?oc=5",
+     "published": "Thu, 03 Dec 2026 08:48:37 GMT",
+     "sentiment": 0.0
+    },
+    {
+     "title": "Can Ether and AI ventures drive Eternal's next growth phase? Jefferies weighs in",
+     "source": "Zee Business",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTFhrc1AxVTVoMnRzdWJQeXhaNjMxRzFRc1phXzdXNlJzQTZ1M3B4SDBHWFBfS0w5SVpvVExHWUFXRFRiR2VNTmhrS21nakxSbFZKZkZDQkZRamRyV3FHa1VNVmNrRnRrYzJoQllVODRLRThyY3R6Sm93a2ZvYVEzVGQ4OGVBWUUzTUN0Z0ZzLXJrMkxRRVdzM2Z3N3FvZzY3akNQZzJNdlloZkxYLVJaODU3VG5RQ0QxM3lNYnU5NkZCWHhRajZlcG92SV8?oc=5",
+     "published": "Thu, 03 Dec 2026 03:49:00 GMT",
+     "sentiment": 0.382
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.199,
+    "count": 5,
+    "label": "POSITIVE"
+   },
+   "win_prob": 50.2,
+   "expected_r": 0.14,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY ETERNAL near \u20b9375.95 (skip if it opens above \u20b9391.34) \u00b7 SL \u20b9365.69 \u00b7 T1 \u20b9391.34 \u00b7 T2 \u20b9406.74 \u00b7 Qty 9 for \u20b910k @1% risk"
+  },
+  {
+   "symbol": "BHEL",
+   "name": "BHEL",
+   "bar_date": "2026-12-03",
+   "cmp": 445.8,
+   "day_chg": -0.16,
+   "vol_ratio": 0.78,
+   "vol_badge": "0.8x Vol Surge",
+   "volume_projected": false,
+   "rsi": 60.6,
+   "ema20": 428.93,
+   "ema50": 423.73,
+   "high20": 452.4,
+   "dist_high_pct": 1.46,
+   "atr": 13.17,
+   "checks": {
+    "volume": false,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 3,
+   "passed": false,
+   "entry": 445.8,
+   "stop": 432.63,
+   "t1": 465.56,
+   "t2": 485.32,
+   "pivots": {
+    "P": 447.23,
+    "R1": 450.97,
+    "S1": 442.07,
+    "R2": 456.13,
+    "S2": 438.33
+   },
+   "risk_per_share": 13.17,
+   "rr_t1": 1.5,
+   "rr_t2": 3.0,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": -0.24546695077803796,
+    "rsi": 60.581508793415175,
+    "dist_high_pct": 1.4588873104683997,
+    "ext_ema20": 3.9318771065314673,
+    "atr_pct": 2.9553019363986164,
+    "day_chg": -0.15677764995101207,
+    "ret5": 6.408873327032905,
+    "rs20": 3.732295056993973,
+    "bias_score": 40.0,
+    "news_sent": 0.313,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 7.717701891248208
+   },
+   "r1_a": 0.3921647306944314,
+   "r2_a": 0.7843294613888672,
+   "news": [
+    {
+     "title": "Nifty uptrend intact; BHEL, Adani Ports among 3 stock picks by Jatin Gedia",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMmNTOUtRaXI0Q3NLVEJWaFd3WkViSVZXMFJReEhiZm90YWdTeEwwWE9ZLU9ZVHJUYVhVVEswZEhydFlrUHdIbnRRQlRxRElsRzRqX1JEdVdsU1FzV3JfSC1iSEwzeUhMQm9JMDNNMVJRc0NpWXZqZDU2NU5wdl9vampVc3owdnBIWGpOSzV6NHpvUGJJMTNsWHo1Y0dSREt2a2d3c2F4QXRQblJWLXF2dGNzc282ampFWnkxZllsUElFcHJHZEJGZE5SNXlVczJYNEtNNUlB0gHbAUFVX3lxTE9ZSmVXVXNVbU43a1cydUhKVWhTMG9ISzB3MFRwcTZIenN0MXNnRjlLa1NTY0cxMWZVc2ZQeXZxOVpNX0hqc2FLQ3dMTXZiZWotdTJsNVczWldHdHN2M05LTVkxYkFmVG9wU2FLTFIzRnFBcUlobnpOLXQydzl1ZFVtOGNtNkpuY016RTRmaVh4NXB2UGJreTk3Z0xDbzl0LVlrSlFVaS03blhfOXptZmk4YjVmenVDZTFrbjRWb0FOVzlud2hKOFRBQWM5aGJNOWUtNnJvbmlvTUZ6WQ?oc=5",
+     "published": "Thu, 03 Dec 2026 02:23:04 GMT",
+     "sentiment": 0.542
+    },
+    {
+     "title": "Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUnJ6eEd3T3lWSDNESm5kOFc2bE9PUnRYbk5lV05GRnJGYlpsbHpYNGFoTFFxYXA1Y0FBLVUwTTZEcFVGUjVsZGNRZFZTQ0pENUxKY1cxaUNxRkM0WjlLcTBIWXBRbW9WV184U1IzVlpwMjA5cXhqSzB1UWhEOEF6c1M5dTFvZGFFMG42MmZJVEFRc29HOWZHdlRsazVKd28yblotMUxlQ1dFeTlZeGt0S1ZjTW84VDIyc1FlZW9xMzFGdEJvd2cycVZESmI3TFVaVmtYRkktVHhsdVNid2c0VHNGVW9DNEpWWHfSAe8BQVVfeXFMTVlGM3l2VldYdjBIRkFSWVc4TGpUMnMxTHRHckpoQ1BJR2theFlXc2xGWVVIOVluRmFjdzBLXzl6aTlMS0pIbzBjWW5DcURHMEZHakd5Sm9CZlpTQy1sNG1pekRTX0tmak15Rm9HandRTWZoNUJSYkdIS3JDTlQ0MW9LcGpZMEVoQm83QjRRWXNGQUc1V2hGeHgyRGxuQnRXd1FUOFpCMlZ6RVBIUFpmSjZIdnJJWFFlbDBIendDQ1ljOTNERmJhdXdRZFFQZ0tyUHd0cDVORHk4djVUX0pyRGxPclNOWmp6WWY3bnNtdkE?oc=5",
+     "published": "Thu, 03 Dec 2026 02:39:29 GMT",
+     "sentiment": 0.0
     },
     {
      "title": "Compare DYNAMATIC TECH with BHEL",
@@ -417,23 +706,23 @@
      "sentiment": 0.0
     },
     {
-     "title": "Trade Spotlight: How should you trade GAIL, Sona BLW Precision, Deepak Fertilizers, BHEL, LIC Housing...",
-     "source": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRjBPcHNWSjhKalZTc1NVU2c0bjd5cFFpVFA0RGYyLVEyZmJzTXkyLUNRLXpNazV6TW9SWjBFbmdsR3FXRzJqUUFuSGVzcTFzT1dsb21FNFpSMHNPekRiLTNXUXo5aG9xQl9JdmdaelE4MnNkZzVWOVZjeXEtcmhzdHFNaUt6X3JVUHpBV2czTTNva0xtYnkxMVR4YmhHRno3VEZsczhIbVdYUEIyUVZMT2dEeVhTcmE5ZW5FM1QzTkJMWkU4elVPbXNKeWNmekpkZTAwRkdWcEF5Vmx5RTVzUzlyLWxMaTY1MnZnd3hzNU84aUUzUC1yRC04UDluMFc2LXFHR29jaTBIcGlacWRRNmR2TGpGWHRoMXBnWXNzZ9IBpAJBVV95cUxOaTRXRnk4NmN4LXg1Ym96ZWZKcVZGNkZ6WVRuNWNvZ0Q4M2pPUmh5TXFudnU1MUUtZGRfbFRIR29CNGJ6YldEZTNVaGs4a1RQbTBIOGIyY1A2YzZjQTNPUExTRk51eDhuOUc3LXVzX1RjanA5c01CbERCUzdVdVFlb1lOTWpQWnpab3ZBNmVnTnRHUjBNZGxBeDZMaU5ydjJrM2hQbDA3YVlWZzZudWN3OE5UdlRzd1FGTmhDdV9EQnRIUHhfeDA1TWR2U2ZrZ2dOMVllX0tNX1I5SXlQR0Jud1FqWHhzREEtbmVta0lyVlpFY0lNUFI2S0pyWjlNQk9hX1FQV25aT3lFaE8yNjQ5QlZEUDdIWV9LRlNkbHlKbG5Hb0J1?oc=5",
-     "published": "Wed, 02 Dec 2026 02:58:40 GMT",
-     "sentiment": 0.0
-    },
-    {
-     "title": "Man Industries shares jump over 9% as firm wins orders worth \u20b91,200 cr",
+     "title": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
      "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1cyM2ZZQnpFMzdGOURSbTFDRzJ5a3pfblJha1VwZG9nSEtWTG9zUmxpVTNKN09oeGFuckQ1VHo3OVFPR0FqdGtBSTVuV2NqcV9nN3Y4MXlvc2s3MFhGMzFMRFpaOFVVQnFtU3ZFWUVkbXg3TzNjQnBxZnAyalFaSzNQdEUtZGtuU3FGLVN3ekJ6cVJwcURKNFkwNHRGUW0zcmo2QVp2WXFtSTA2dU9ubEQ2WEQ0Q2ExYm92VGllRjRrNWIwZXNvWUcyekzSAdIBQVVfeXFMTnFINlRQRjlkVzRNdzZuUXZQcTNNTktiNEQtbnBHZWNwa1NfZkpWN1pyWWgzWm9sZWs5Y0htSFFPRFprdXF1OWRaVHZ2WnB1WU5HaUFOaEdLLUJiWGVwcEpJUF9McnNyWjBUQnN3YlFqMllOMXYwZGpuWW9OUkNBelVDQlVFeGE3dFd3RmlPR3czR1ZMbDBWeVdYUzllT3h4bnRYOUVWaE1lZW9wWDlPV2hDWDBlR0gwaDZsaUNIcEl4REt3ZXNaRlRqd1hKVjNjUGNB?oc=5",
-     "published": "Wed, 02 Dec 2026 04:52:50 GMT",
-     "sentiment": 0.67
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVHI4dDBnUUIwUUJLbDBfT05uck1QeDhpOEIwc2lrXzk2V1d4WWJfLXRJZUFpZHhPT0xTUTBNMnFPaGhWazdjTzB0QXcwSEs2LXVmUG5VazFodGl6UHZxUTQ2Rjg1U3c2Ym9oa2NaQmFBRGs4RHRobUdUNTB2Q2JrODNKT0JzM1U3SEItbTJOV05tUEo1UTZQaE5IZ3BocEJVZldXaC1kbmRNMWM2a2NMaXllbDBMZXQ5ZUhxV05FUFZ3WGFYN2FIb2IwVl81djNpdkVBVXJ6c3o3VzVCYzlvb1d3RjZlNjRR0gHuAUFVX3lxTE5rUkZtYkY4VXVCMktfMzRpSmtzRlBXbEVWRVpjd0N5OE5HVTZEbGFDZDk3V1pmY1Z3M0VoNTNaSzV5elY1VjdDZWsxRkR1WGJaR3JFS1RUTHh0S3VlSWg1MnVmb2JQbXdkQ2NiUEVmdUpUc0RJbUlzTkliUDA4VFZNMDlIckZ0a0NhelAzLU9pdkcxT0pCTi1tZzRNNFZtVVJ3c2tZSi1HdVVoTlgzS3cxSTFpUGtERHhkWGZ4MW5IVkpxd29YdU01MTN1alR1bmtra2lwaHZDTTRpRHZ1aWd6SVB0OWtPTHJwb3BlTnc?oc=5",
+     "published": "Wed, 02 Dec 2026 02:18:42 GMT",
+     "sentiment": 0.625
+    },
+    {
+     "title": "Happiest Minds shares jump 13% as CCI clears ITC Infotech merger deal",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbmZFdExNTldRaW1KYmk1ZWFnb1lKV1JJRG1QaktoRUdrc2ZPZktuS2pXNi1RTDFmdUtZT3BoelBCTjI0Z09tTVRCZU8zMmVXSHp3bWdrTTNMWTFrMmNtTXZ1a2JEdDNDYnNuZVZCaVd0cWJRaEppOWNBc1pMMWd3bE9qei1pVlNhdWpSdmxTZklYQ1BweVdNMWVILXBnNUlKaW52MmJLTkc5S25KS2NYcUE3b0ZuVUpBMG16dF9FUEJJSEhLMWlvaGxCZjRUdnFp0gHWAUFVX3lxTE1lMnZqamU4dFRPbmloU1RYY0QzeHZNMTZsbUUwN0VONTlrTU9sX3gwdjhOelNURXk4NkltVHVwNmNvWWVXRW9DZUk0VEZBSWhScVhEOWhRX0N0TmRqVVBsaVRZeUFEWV9teDNnVmpmX1Z5Vldvd05VcENZX0p6VWFsREVnNVd3Z0JaWHFtQXk3WGo0RzBiWGJmV0I0a3Fya282REdpdjA5M2NwOGdfR3d3MkRmaXRGeV9tNENFemtZal92NzhEYUxTRWlRMmZid2FpeDBGRVE?oc=5",
+     "published": "Thu, 03 Dec 2026 04:55:25 GMT",
+     "sentiment": 0.772
     }
    ],
    "news_sentiment": {
-    "score": 0.142,
-    "count": 8,
+    "score": 0.313,
+    "count": 7,
     "label": "POSITIVE"
    },
    "win_prob": 50.2,
@@ -441,23 +730,23 @@
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY BHEL near \u20b9446.50 (skip if it opens above \u20b9466.76) \u00b7 SL \u20b9433.00 \u00b7 T1 \u20b9466.76 \u00b7 T2 \u20b9487.01 \u00b7 Qty 7 for \u20b910k @1% risk"
+   "action": "BUY BHEL near \u20b9445.80 (skip if it opens above \u20b9465.56) \u00b7 SL \u20b9432.63 \u00b7 T1 \u20b9465.56 \u00b7 T2 \u20b9485.32 \u00b7 Qty 7 for \u20b910k @1% risk"
   },
   {
-   "symbol": "AUROPHARMA",
-   "name": "Aurobindo Pharma",
-   "bar_date": "2026-12-02",
-   "cmp": 1830.0,
-   "day_chg": -1.19,
-   "vol_ratio": 0.7,
-   "vol_badge": "0.7x Vol Surge",
+   "symbol": "SIEMENS",
+   "name": "Siemens India",
+   "bar_date": "2026-12-03",
+   "cmp": 3765.0,
+   "day_chg": 0.41,
+   "vol_ratio": 0.77,
+   "vol_badge": "0.8x Vol Surge",
    "volume_projected": false,
-   "rsi": 59.2,
-   "ema20": 1791.99,
-   "ema50": 1732.7,
-   "high20": 1859.9,
-   "dist_high_pct": 1.61,
-   "atr": 43.06,
+   "rsi": 62.1,
+   "ema20": 3625.03,
+   "ema50": 3635.75,
+   "high20": 3792.2,
+   "dist_high_pct": 0.72,
+   "atr": 110.02,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -466,77 +755,70 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 1830.0,
-   "stop": 1786.94,
-   "t1": 1894.59,
-   "t2": 1959.18,
+   "entry": 3765.0,
+   "stop": 3654.98,
+   "t1": 3930.04,
+   "t2": 4095.07,
    "pivots": {
-    "P": 1837.83,
-    "R1": 1851.67,
-    "S1": 1816.17,
-    "R2": 1873.33,
-    "S2": 1802.33
+    "P": 3759.07,
+    "R1": 3798.13,
+    "S1": 3725.93,
+    "R2": 3831.27,
+    "S2": 3686.87
    },
-   "risk_per_share": 43.06,
+   "risk_per_share": 110.02,
    "rr_t1": 1.5,
    "rr_t2": 3.0,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": -0.3560456558291807,
-    "rsi": 59.23882924154678,
-    "dist_high_pct": 1.6076146040958368,
-    "ext_ema20": 2.1211283897561994,
-    "atr_pct": 2.353000921045554,
-    "day_chg": -1.1932388033721542,
-    "ret5": -0.7053716766142193,
-    "rs20": -0.4155641365424678,
-    "bias_score": -61.0,
-    "news_sent": 0.211,
+    "log_vol_ratio": -0.26524844597275976,
+    "rsi": 62.086371666224935,
+    "dist_high_pct": 0.7172604694398987,
+    "ext_ema20": 3.8610894084651237,
+    "atr_pct": 2.9222787459701123,
+    "day_chg": 0.41338845179357264,
+    "ret5": 5.267569680692241,
+    "rs20": 3.4360550252106714,
+    "bias_score": 40.0,
+    "news_sent": 0.245,
     "mkt_above50": 1.0,
-    "mkt_ret20": 9.50991068757816
+    "mkt_ret20": 7.717701891248208
    },
-   "r1_a": 0.503174837507458,
-   "r2_a": 1.0063496750149212,
+   "r1_a": 0.3011466823677844,
+   "r2_a": 0.6022933647355688,
    "news": [
     {
-     "title": "The Call Aurobindo Pharma Bulls Got Right",
-     "source": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ1Z2Sm9GNEF3NjZUZUZYNUZCMHJYY3U5eUxDY29iWWtZZkpKT25HUkEtT2NCV3djMjdESEhrSTVxX2diN0pleGR6UUhod3JiUzZsRlVJZ0ZzTERnQTYwaFNxa3BwYVJnZFNUQUdRVGkxRTlaTnJvWE1vcFNYd0FxazhMdnNjWTJ2MWF3RjlqOENDZUJVRS1R?oc=5",
-     "published": "Mon, 30 Nov 2026 19:10:06 GMT",
-     "sentiment": 0.0
+     "title": "Q4 beat, strong prospects: Brokerages bullish on Siemens Energy India",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObHlTSEo5VkhNMkVSSTFDU0hLZ3RHdTYtNE1vb1RtM2VFQ1Q2VEcwd3NWLVZ5ZVl4Yl90SkFub0gtazZiODJnZ3RyRHpfUkVpbHNheTNMM0pBbGtPcUtaaGphSUtTSVJFVWVNX1o3WjRQcjdMTzk3Z1VwVHhId1VBTWE1dUswaEVMTVlVb003bXFiNGU0VFRRT3dURUEwUmE0UEVGdkJjdjg3aU9HWG5kZjJYZlhYaTU0eW5jc3RzS3lPT3huMjlyV25KX0hzNWc0aXZ0bNIB2gFBVV95cUxQdVZTQUl4MWlsdldjd2hZR2FUWlJlZjJRcHZSXzJuNWZZQW5JQmFBYjE1VVc0OG5RdVdaTVJUM0NyQmJzV0htQVp0QmR4WEVOaDVlMFgxUFNjV2haNURFT2xWQ2pkNjB0eFB4M2hIdzlFVi1nWC1Tak1GSWpBZFZGNTVxMDkxR2huMkpPaU1vcG5feHJjaEs5RUVzY0gtTjV2X2JiSlBYa0ZXd2F0SlVJTjRRYnlEeUtFcnpFNTlDdWZpVG5odlVuUkNhODZHWFRITHg0M3BfdnoyZw?oc=5",
+     "published": "Mon, 30 Nov 2026 14:39:49 GMT",
+     "sentiment": 0.859
     },
     {
-     "title": "Top 14 Pharma Stocks To Buy In India December 2026",
-     "source": "Samco",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
-     "published": "Wed, 02 Dec 2026 06:50:58 GMT",
-     "sentiment": 0.202
+     "title": "Siemens Flags Early Auto Capex Pickup Driving Automation Demand",
+     "source": "Autocar Professional",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmNvUERJNERhVnJaVnBFV1pBMXd6R1R5clpmRjJJYmNMaEMtREZlMUZRVkJBa1A4UmxMbnV0eDA0OWdPWHlObEJyNmJadFUtYjJsY0tCcjc1UXV3cWxVWEphWEFmRTZBdUIwNzZMOHBGMEpCZXVuWk5ucXhFLXFvMjE2dEpDMzVJcl9uWlpkLWhTY3N1UHlIbFVaSHhKX0k1Rng00gGrAUFVX3lxTFBlWEgxXzlPZ1c4ZVlpbFlvWE1ybzVaeUdxYjB0aThOSGdiWll1eXpiOUFad04xSVBhTzV5bk9fRVFjVUl6Z0VhNXJjNzl5dnREOUJuTkdMQnVNa3YwZGR4ajlobkotaDBUcUxfQXJXWHdfczlBdkJxeG1VM3lPUmVkaWstY1NtLXBfdTMyLWstemV4aEdRd3BhTTFVbVdRWXZpMXlISVR1ai1OUQ?oc=5",
+     "published": "Mon, 30 Nov 2026 13:23:27 GMT",
+     "sentiment": -0.128
     },
     {
-     "title": "Pharma Stocks Today: Wockhardt Gains 5.72% on Dec 1",
-     "source": "Voice of Healthcare",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkkwTnp1TzJzRmtYX3hmeUh2WDlBTDhCMWV6SWJtSjdSWFF6R0d0cmk3dUZRZ1R3WUs2c3hsUXpjanF2Skg5amtCWTVvMWVNWHlIdEZGMTJ2dFd3YmhVYl80MmVqT2JIc1lRT1RiTGZ2Sm5PR2t1NEV4WkpaUnlkZ2dkcTB2ZjhjTlBuaFJWUGpfa2h5d2h2ckp1LWJhQnc?oc=5",
-     "published": "Tue, 01 Dec 2026 07:00:00 GMT",
-     "sentiment": 0.296
+     "title": "MSCI rejig drives record CAS trading activity as volumes touch \u20b947,791 cr",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM3BtTHk2VVZCbWpxQzZNQi1TRG5FQ0J1Sm9jVnVBekl2blhyRHY4Qzl2YzZtNmNmYlFGNVd6SmhxMktMdTlsM1ozSlB3Ym1PbnVlNWlKRVk2YTB5dTNtZVMzb1ppSFhxcXRFX2U0SXRXcHJqdHpVX2FVM1N3b0hkUm5zemNrMWFtS1pmOFJOQUhnUEFVWUxtbldzTHRuT3RVeWpjNHhmN0FFT2V2VXJOZ2RXY2FrM1k5VzFZU1VKak9COGxxMGhmTFQ1Y3pISFhreUwySjhB0gHbAUFVX3lxTE9qdlJVSlBzN0RWekQ1Nlp3WjItd2lfUFZ6WURBSE5fRy1oc29JMERFdmxHeUViSmpmcTRkVTFoSmNWSUZXbkNQQThNZDEzVEk3c184VW9Eb2NMcVQyS3pVRER1cDlRdWd0NHQxVTJ2WGd5RnRFRFFUaHN3MEtnT3NTSXpzal9aTGZiNkdYZTBFYnRRUWpPcmFxcmhDcHBuT3diVWg2WjVXV2xadEswUWpIN2RzTTdnMVRzLU1rcVAtNll3TmxWeXZIX2ZXNjBGWDMxaGhwQUtqYUE5UQ?oc=5",
+     "published": "Mon, 30 Nov 2026 14:33:58 GMT",
+     "sentiment": 0.25
     },
     {
-     "title": "Aurobindo Pharma Ltd. is Rated Hold by MarketsMOJO",
-     "source": "MarketsMojo",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU000bGlGNGVCNHdDM1U0cEtOdFVqU3dJbFc3MnBmLWRmZzUwWERNZjFsNmJpMi1WbmpjYlNhWmpkeWlUMm5Gd2RaWWswV1lxQWdROEx5VEZBV2xVdGdmd0prdHJEZ2JTQWNaM3l6dF9HZzRPNGVhZ0ZfSU9fOGUycVJnTjVwX1JJallJR2xmVmFnZTNWbFFIRWs3Vjl0M2ltOE82OGJNNjZ5ODFLdXhfQw?oc=5",
-     "published": "Tue, 01 Dec 2026 06:53:19 GMT",
-     "sentiment": 0.0
-    },
-    {
-     "title": "Sun Pharma's API biz head S Damodharan steps down",
-     "source": "ETPharma",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWXBadmpvQWdGRnNTOVNnaERJRHk5bEdJZHlUOWlUaFJ1TjAxWU9nckRFa1djM3RIbG9GSUlXR0daRUJXVjM4dnlncHFzdEphLS1wTlVsLTd4ZWxEX1k2OGV0R0Y2d21NT0tzUEhZWC13aVphbjFibEYwZEtJakJqdjZCaUZRNXhaNjRPdy1vTkpPczBfRWNrNjJjUzBpeFd6Z3BTQjlybmtCZV9vcGVTQXRkTXVLT1NqYXNkWTc3SzU5MkphVFHSAcYBQVVfeXFMTllwWnZqb0FnRkZzUzlTZ2hESUR5OWxHSWR5VDlpVGhSdU4wMVlPZ3JERWtXYzN0SGxvRklJV0dHWkVCV1YzOHZ5Z3Bxc3RKYS0tcE5VbC03eGVsRF9ZNjhldEdGNndtTU9Lc1BIWVgtd2laYW4xYmxGMGRLSWpCanY2QmlGUTV4WjY0T3ctb05KT3MwX0VjazYyY1MwaXhXemdwU0I5cm5rQmVfb3BlU0F0ZE11S09TamFzZFk3N0s1OTJKYVRR?oc=5",
-     "published": "Tue, 01 Dec 2026 12:46:06 GMT",
+     "title": "Coforge, LIC, Adani Green, Meesho Added to MSCI Standard Index in November 2026 Rejig; Pi Industries Dropped",
+     "source": "Business Upturn",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNDBfSk1GSlZpcklYUDgybjZFZ1N4V0YtaDVYTE9FSE5qU2NyTTI1UTRtOGw3NUQ5QWZPaThnaER2RkdTU01CYlBwUG1abEt0OXp5T3BkZ0VBNXoxREoteHViaFlRbTVfOE80c0pFN3FXdmloeDNNblBkWWRjNjVBb05hRGF3X0JzRFRxOXNycjlicGVQeEU5ZXA4VjhzRGV5QTd1b2JUVWM0Uk1JdjBvaVNJMDE3VGt4MTdpaENYQXV6ek5FMnVDaUF4Q0k5aEZUOFlrMnhiQlZFSFd5VlNXRURzSnk4c0xD?oc=5",
+     "published": "Mon, 30 Nov 2026 11:33:39 GMT",
      "sentiment": 0.0
     }
    ],
    "news_sentiment": {
-    "score": 0.211,
-    "count": 8,
+    "score": 0.245,
+    "count": 4,
     "label": "POSITIVE"
    },
    "win_prob": 50.2,
@@ -544,110 +826,7 @@
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY AUROPHARMA near \u20b91,830.00 (skip if it opens above \u20b91,894.59) \u00b7 SL \u20b91,786.94 \u00b7 T1 \u20b91,894.59 \u00b7 T2 \u20b91,959.18 \u00b7 Qty 2 for \u20b910k @1% risk"
-  },
-  {
-   "symbol": "IDFCFIRSTB",
-   "name": "IDFC First Bank",
-   "bar_date": "2026-12-02",
-   "cmp": 87.59,
-   "day_chg": -0.36,
-   "vol_ratio": 0.68,
-   "vol_badge": "0.7x Vol Surge",
-   "volume_projected": false,
-   "rsi": 64.0,
-   "ema20": 83.76,
-   "ema50": 81.67,
-   "high20": 88.99,
-   "dist_high_pct": 1.57,
-   "atr": 2.22,
-   "checks": {
-    "volume": false,
-    "momentum": true,
-    "trend": true,
-    "breakout": true
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 87.59,
-   "stop": 85.37,
-   "t1": 90.93,
-   "t2": 94.26,
-   "pivots": {
-    "P": 87.51,
-    "R1": 88.52,
-    "S1": 86.59,
-    "R2": 89.44,
-    "S2": 85.58
-   },
-   "risk_per_share": 2.22,
-   "rr_t1": 1.5,
-   "rr_t2": 3.0,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": -0.3839725655110625,
-    "rsi": 63.95568097618694,
-    "dist_high_pct": 1.5732081103234958,
-    "ext_ema20": 4.575771028935405,
-    "atr_pct": 2.539856444431571,
-    "day_chg": -0.36401279578981427,
-    "ret5": 0.1371884961955061,
-    "rs20": 9.449756930681863,
-    "bias_score": -61.0,
-    "news_sent": 0.186,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 9.50991068757816
-   },
-   "r1_a": 0.41654300364987945,
-   "r2_a": 0.8330860072997781,
-   "news": [
-    {
-     "title": "IDFC First Bank Board Meets Dec 4 on a Fundraise. Sources Say Rs 6,000-7,000 Crore Is Likely",
-     "source": "NiftyTrader",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PZ08zYkFpZUFUcEJOSm4wUDZEekI0aDBRdklLbDhEcGJNak1ZVTMyaW81NGpVbjVrcXZMY3lZaHBZbkVad095NXRKTkNMbGlSZ3dCQVN3cnJnQkRHQ1MxYmc5Sm00NUZ6aHBWclNBMnNBa0JjNUZ6bA?oc=5",
-     "published": "Wed, 02 Dec 2026 10:31:10 GMT",
-     "sentiment": 0.0
-    },
-    {
-     "title": "CNBC-TV18 Exclusive: IDFC First Bank may raise funds to the tune of \u20b98,000 crore",
-     "source": "CNBC TV18",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmVTcUZ0eDFnaTBwTlQtbWJkLWFmcUE5aUJOZXhOOEM1M0o3bjhOVV81a3NraHhLU0o1aDZaYmJoREctTHNYZlV4bDd6WDZHUnZnWGNrM3hINEdjbHhNNmpWWkM1UlNFb1NHeG9HWjZtUmt0YTJaVHNaU1RJSnlyakVjRGZoRTZmMEVqR0dPeVFfeWU2OTNSYjdJUXNteGpYLXIyVEhoYl93ekU10gGyAUFVX3lxTE42RTM1bnAtVzVQNy1qbEJlc3lkQUFuQ0VmaUpISk5oT3BHY1RpbFBHR0dCSmxNd1NpbW11S29FTkNDbVRHYm5VeWFzUUtudU1xSUlpVVZMZjJ5N3J5Tl8tcWRwc1FSUDVzbHJDbXNxbTFyekNQTEF2eVB0cFhneVpTRlc0dDViT3VCWlhNN1pqQzR4a1FoTGhSRHF3MW5seGFIaHBXcFJhLVRMLWQ0R0MtNmc?oc=5",
-     "published": "Wed, 02 Dec 2026 06:41:55 GMT",
-     "sentiment": 0.128
-    },
-    {
-     "title": "IDFC First Bank board to meet Dec 4 on fund raising via securities",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWRHRDZJZFZObnRWSjBjai1oMF9CaENPUDdpc1dwazRkTWdDRDV4RVl3WGRYS3VQUVNZQ29vRW90dnZRY0ZhYllZSkt1Nnp6Y3h2MXRwN2tpdWxab01ndlIxdkF1NTFpQnR3SE5Bc0ZYMlR2VGlDMFlpcUU1MnZJSkFmM2Q4akt1ZDI1SllvRUtseHk0V0FvVUpOWGF6RHZHVDhLX0tiLVNOeVB2cUh3T0t0S1h5YjNm?oc=5",
-     "published": "Tue, 01 Dec 2026 16:46:38 GMT",
-     "sentiment": 0.296
-    },
-    {
-     "title": "IDFC FIRST Bank Board To Review Fundraising Proposal On December 4, 2026",
-     "source": "Sahi",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkdNUm5mN1Bub3RlU0JDQWlaRGtOVGNUckQ5dUJfNklFajRSd0NjRWVlYllyaVdyN09wSmQ5TGxSTnUxZDU1bHpKWmNvd1JWbnhBaWhBYmN4VE5zeTRxUEFMcmF2eFktQjRfRGp2YjlucmVyQXFrdUVSME5PV282bktCVE5Ja29wRElzbEc0RUVvVTNZS0k4UFY5VFdBZw?oc=5",
-     "published": "Wed, 02 Dec 2026 15:42:23 GMT",
-     "sentiment": 0.0
-    },
-    {
-     "title": "IDFC First Bank Share Price Rise Streak, Valuation View",
-     "source": "Univest",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUTF6X2VFTWVneEhhUWhBWHBzb2FSd1B6dlcyR1NncmF5b2dCWmlMc3ZiNzhzSjZhZW0yaElVU01PU1h4VVVENWcwLU9rTlhBNzVsWlJHbGE1cWFDcndFU3dWNXN2MzlET2JFdmhXbmNvb2hPYWYzMXNkRFB0X2FKeHFyOEE5VXBnelE?oc=5",
-     "published": "Mon, 30 Nov 2026 10:09:00 GMT",
-     "sentiment": 0.296
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.186,
-    "count": 8,
-    "label": "POSITIVE"
-   },
-   "win_prob": 50.2,
-   "expected_r": 0.14,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY IDFCFIRSTB near \u20b987.59 (skip if it opens above \u20b990.93) \u00b7 SL \u20b985.37 \u00b7 T1 \u20b990.93 \u00b7 T2 \u20b994.26 \u00b7 Qty 45 for \u20b910k @1% risk"
+   "action": "BUY SIEMENS near \u20b93,765.00 (skip if it opens above \u20b93,930.04) \u00b7 SL \u20b93,654.98 \u00b7 T1 \u20b93,930.04 \u00b7 T2 \u20b94,095.07"
   }
  ],
  "scanned": 82,
