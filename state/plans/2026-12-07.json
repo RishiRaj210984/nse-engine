@@ -1,0 +1,760 @@
+{
+ "bias": {
+  "generated_at": "2026-12-04T16:18:02.573260+05:30",
+  "target_session": "2026-12-07",
+  "reference_date": "2026-12-04",
+  "bias": {
+   "label": "BULLISH",
+   "score": 60,
+   "z": 0.7,
+   "model_z": 0.048,
+   "predicted_nifty_move_pct": 0.04,
+   "typical_daily_move_pct": 0.778,
+   "source": "pre-open global snapshot",
+   "india_vix": 15.06,
+   "components": [
+    {
+     "feature": "vix",
+     "label": "India VIX level",
+     "value": 15.06,
+     "contribution_pct": 0.028
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.0,
+     "contribution_pct": 0.013
+    },
+    {
+     "feature": "nprev",
+     "label": "Nifty previous day",
+     "value": 0.2,
+     "contribution_pct": -0.01
+    },
+    {
+     "feature": "es",
+     "label": "S&P 500 futures",
+     "value": 0.0,
+     "contribution_pct": -0.008
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": 0.0,
+     "contribution_pct": 0.004
+    },
+    {
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.0,
+     "contribution_pct": -0.004
+    }
+   ]
+  },
+  "options": {
+   "NIFTY": {
+    "index": "NIFTY",
+    "spot": 25698.9,
+    "atm": 25700,
+    "lot_size": 65,
+    "expiry": "2026-12-08",
+    "days_to_expiry": 1.75,
+    "iv_used_pct": 15.06,
+    "expected_move": 268,
+    "levels": {
+     "prev_close": 25698.9,
+     "ema20": 25271.0,
+     "support": 25503.15,
+     "resistance": 25848.65,
+     "atr": 360.09,
+     "pivots": {
+      "P": 25652.9,
+      "R1": 25848.65,
+      "S1": 25503.15,
+      "R2": 25998.4,
+      "S2": 25307.4
+     }
+    },
+    "strategies": [
+     {
+      "name": "Bull Put Spread",
+      "legs": [
+       {
+        "action": "SELL",
+        "strike": 25450,
+        "type": "PE",
+        "est_premium": 23.8
+       },
+       {
+        "action": "BUY",
+        "strike": 25300,
+        "type": "PE",
+        "est_premium": 7.3
+       }
+      ],
+      "net_premium": 16.5,
+      "max_loss": 8678,
+      "max_reward": 1072,
+      "reward_risk": 0.12,
+      "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,450",
+      "target": "Buy back at \u20b97.4 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,072 per lot)",
+      "breakeven": [
+       25434
+      ],
+      "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 1,
+       "stats": {
+        "trades": 113,
+        "win_pct": 57.5,
+        "avg_pnl": -298,
+        "worst": -9210,
+        "best": 3650,
+        "total": -33784,
+        "sample": "days the model called BULLISH"
+       },
+       "reason": "On days the model called BULLISH, this spread lost overall (57.5% wins, avg \u20b9-298 per lot over 113 trades). A good-looking slice is not trusted on its own."
+      }
+     },
+     {
+      "name": "Bull Call Spread",
+      "legs": [
+       {
+        "action": "BUY",
+        "strike": 25700,
+        "type": "CE",
+        "est_premium": 110.4
+       },
+       {
+        "action": "SELL",
+        "strike": 25850,
+        "type": "CE",
+        "est_premium": 50.5
+       }
+      ],
+      "net_premium": -59.9,
+      "max_loss": 3894,
+      "max_reward": 5856,
+      "reward_risk": 1.5,
+      "entry": "Enter on dips that hold above 25,503 (EMA20 / S1 support zone)",
+      "target": "Exit spread near \u20b9114.0 or NIFTY at 25,850",
+      "stop_loss": "Spread falls to \u20b930.0, or NIFTY closes below 25,307",
+      "breakeven": [
+       25760
+      ],
+      "notes": "Defined risk. Preferred structure.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 1,
+       "stats": {
+        "trades": 115,
+        "win_pct": 37.4,
+        "avg_pnl": -658,
+        "worst": -8128,
+        "best": 10202,
+        "total": -75763,
+        "sample": "days the model called BULLISH"
+       },
+       "reason": "On days the model called BULLISH, this spread lost overall (37.4% wins, avg \u20b9-658 per lot over 115 trades). A good-looking slice is not trusted on its own."
+      }
+     },
+     {
+      "name": "ATM Call Buy",
+      "legs": [
+       {
+        "action": "BUY",
+        "strike": 25700,
+        "type": "CE",
+        "est_premium": 110.4
+       }
+      ],
+      "net_premium": -110.4,
+      "max_loss": 7176,
+      "max_reward": 4987,
+      "reward_risk": 0.69,
+      "entry": "Enter on dips that hold above 25,503 (EMA20 / S1 support zone)",
+      "target": "Premium \u2248 \u20b9187.1 (NIFTY near 25,849)",
+      "stop_loss": "Premium \u20b977.3 (-30%), or NIFTY closes below 25,307",
+      "breakeven": [
+       25810
+      ],
+      "notes": "Max loss = full premium. Theta decay hurts if move is late.",
+      "verdict": {
+       "decision": "CAUTION",
+       "dte": 1,
+       "reason": "ATM Call Buy is not tested by the options lab.",
+       "stats": null
+      }
+     }
+    ],
+    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
+    "setup": {
+     "decision": "SKIP",
+     "dte": 1,
+     "stats": {
+      "trades": 113,
+      "win_pct": 57.5,
+      "avg_pnl": -298,
+      "worst": -9210,
+      "best": 3650,
+      "total": -33784,
+      "sample": "days the model called BULLISH"
+     },
+     "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (57.5% wins, avg \u20b9-298 per lot over 113 trades). A good-looking slice is not trusted on its own."
+    }
+   },
+   "BANKNIFTY": {
+    "index": "BANKNIFTY",
+    "spot": 64118.75,
+    "atm": 64100,
+    "lot_size": 30,
+    "expiry": "2026-12-29",
+    "days_to_expiry": 22.75,
+    "iv_used_pct": 20.82,
+    "expected_move": 3332,
+    "levels": {
+     "prev_close": 64118.75,
+     "ema20": 62032.65,
+     "support": 63029.93,
+     "resistance": 64793.63,
+     "atr": 1148.5,
+     "pivots": {
+      "P": 63704.82,
+      "R1": 64793.63,
+      "S1": 63029.93,
+      "R2": 65468.52,
+      "S2": 61941.12
+     }
+    },
+    "strategies": [
+     {
+      "name": "Bull Put Spread",
+      "legs": [
+       {
+        "action": "SELL",
+        "strike": 61100,
+        "type": "PE",
+        "est_premium": 267.4
+       },
+       {
+        "action": "BUY",
+        "strike": 59400,
+        "type": "PE",
+        "est_premium": 83.8
+       }
+      ],
+      "net_premium": 183.6,
+      "max_loss": 45492,
+      "max_reward": 5508,
+      "reward_risk": 0.12,
+      "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,100",
+      "target": "Buy back at \u20b982.6 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,508 per lot)",
+      "breakeven": [
+       60916
+      ],
+      "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 22,
+       "stats": {
+        "trades": 126,
+        "win_pct": 69.0,
+        "avg_pnl": -115,
+        "worst": -14563,
+        "best": 4611,
+        "total": -14554,
+        "sample": "days the model called BULLISH"
+       },
+       "reason": "On days the model called BULLISH, this spread lost overall (69.0% wins, avg \u20b9-115 per lot over 126 trades). A good-looking slice is not trusted on its own."
+      }
+     },
+     {
+      "name": "Bull Call Spread",
+      "legs": [
+       {
+        "action": "BUY",
+        "strike": 64100,
+        "type": "CE",
+        "est_premium": 1470.0
+       },
+       {
+        "action": "SELL",
+        "strike": 65800,
+        "type": "CE",
+        "est_premium": 753.2
+       }
+      ],
+      "net_premium": -716.8,
+      "max_loss": 21504,
+      "max_reward": 29496,
+      "reward_risk": 1.37,
+      "entry": "Enter on dips that hold above 63,030 (EMA20 / S1 support zone)",
+      "target": "Exit spread near \u20b91306.7 or BANKNIFTY at 65,800",
+      "stop_loss": "Spread falls to \u20b9358.4, or BANKNIFTY closes below 61,941",
+      "breakeven": [
+       64817
+      ],
+      "notes": "Defined risk. Preferred structure.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 22,
+       "stats": {
+        "trades": 135,
+        "win_pct": 44.4,
+        "avg_pnl": -445,
+        "worst": -11570,
+        "best": 11404,
+        "total": -60150,
+        "sample": "days the model called BULLISH"
+       },
+       "reason": "On days the model called BULLISH, this spread lost overall (44.4% wins, avg \u20b9-445 per lot over 135 trades). A good-looking slice is not trusted on its own."
+      }
+     },
+     {
+      "name": "ATM Call Buy",
+      "legs": [
+       {
+        "action": "BUY",
+        "strike": 64100,
+        "type": "CE",
+        "est_premium": 1470.0
+       }
+      ],
+      "net_premium": -1470.0,
+      "max_loss": 44100,
+      "max_reward": 11006,
+      "reward_risk": 0.25,
+      "entry": "Enter on dips that hold above 63,030 (EMA20 / S1 support zone)",
+      "target": "Premium \u2248 \u20b91836.9 (BANKNIFTY near 64,794)",
+      "stop_loss": "Premium \u20b91029.0 (-30%), or BANKNIFTY closes below 61,941",
+      "breakeven": [
+       65570
+      ],
+      "notes": "Max loss = full premium. Theta decay hurts if move is late.",
+      "verdict": {
+       "decision": "CAUTION",
+       "dte": 22,
+       "reason": "ATM Call Buy is not tested by the options lab.",
+       "stats": null
+      }
+     }
+    ],
+    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
+    "setup": {
+     "decision": "SKIP",
+     "dte": 22,
+     "stats": {
+      "trades": 126,
+      "win_pct": 69.0,
+      "avg_pnl": -115,
+      "worst": -14563,
+      "best": 4611,
+      "total": -14554,
+      "sample": "days the model called BULLISH"
+     },
+     "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (69.0% wins, avg \u20b9-115 per lot over 126 trades). A good-looking slice is not trusted on its own."
+    }
+   }
+  },
+  "model": {
+   "oos_days": 300,
+   "directional_calls": 41,
+   "directional_accuracy": 75.6,
+   "sign_accuracy_all_days": 54.3,
+   "gap_corr": 0.26,
+   "gap_sign_pct": 56.0,
+   "trained_rows": 750,
+   "version": 59,
+   "bias_threshold": 0.3
+  }
+ },
+ "plan": {
+  "generated_at": "2026-12-04T16:18:19.044509+05:30",
+  "session": "2026-12-07",
+  "stage": "preview",
+  "expected_open": {
+   "gap_pct": 0.01,
+   "error_pct": 0.39,
+   "day_pct": 0.04,
+   "snapshot": "Fri 04 Dec 16:18 IST",
+   "stage": "preview",
+   "tip": "Flat open expected. Normal entry windows apply.",
+   "markets": [
+    {
+     "key": "es",
+     "name": "S&P 500 futures",
+     "move_pct": 0.0
+    },
+    {
+     "key": "nq",
+     "name": "Nasdaq futures",
+     "move_pct": 0.0
+    },
+    {
+     "key": "ym",
+     "name": "Dow futures",
+     "move_pct": 0.0
+    },
+    {
+     "key": "dax",
+     "name": "DAX (Germany)",
+     "move_pct": 0.0
+    },
+    {
+     "key": "ftse",
+     "name": "FTSE 100 (UK)",
+     "move_pct": 0.0
+    },
+    {
+     "key": "stoxx",
+     "name": "Euro Stoxx 50",
+     "move_pct": 0.0
+    },
+    {
+     "key": "n225",
+     "name": "Nikkei 225",
+     "move_pct": 0.0
+    },
+    {
+     "key": "cl",
+     "name": "Crude oil",
+     "move_pct": 0.0
+    },
+    {
+     "key": "gold",
+     "name": "Gold",
+     "move_pct": 0.0
+    },
+    {
+     "key": "dxy",
+     "name": "Dollar index",
+     "move_pct": 0.0
+    },
+    {
+     "key": "inr",
+     "name": "USD/INR",
+     "move_pct": 0.0
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "vix",
+     "label": "India VIX level",
+     "value": 15.06,
+     "contribution_pct": 0.028
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.0,
+     "contribution_pct": 0.013
+    },
+    {
+     "feature": "nprev",
+     "label": "Nifty previous day",
+     "value": 0.2,
+     "contribution_pct": -0.01
+    },
+    {
+     "feature": "es",
+     "label": "S&P 500 futures",
+     "value": 0.0,
+     "contribution_pct": -0.008
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": 0.0,
+     "contribution_pct": 0.004
+    },
+    {
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.0,
+     "contribution_pct": -0.004
+    }
+   ],
+   "wf": {
+    "oos_days": 300,
+    "gap_corr": 0.26,
+    "gap_sign_pct": 56.0,
+    "directional_calls": 49,
+    "directional_accuracy": 77.6
+   }
+  },
+  "headline": "Market bias UP \u2014 favour buying dips",
+  "bias": "BULLISH",
+  "score": 60,
+  "bias_track_record_pct": 75.6,
+  "options": [
+   {
+    "index": "NIFTY",
+    "strategy": "Bull Put Spread",
+    "legs": "SELL 25450 PE + BUY 25300 PE",
+    "expiry": "2026-12-08",
+    "lot_size": 65,
+    "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,450",
+    "target": "Buy back at \u20b97.4 (keep ~55% of credit), else hold to expiry Tue 08 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,072 per lot)",
+    "max_loss": 8678,
+    "max_reward": 1072,
+    "reward_risk": 0.12,
+    "decision": "SKIP",
+    "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (57.5% wins, avg \u20b9-298 per lot over 113 trades). A good-looking slice is not trusted on its own.",
+    "enter_at": "10:15 IST, after the first hour",
+    "exit_by": "target / stop, else expiry 2026-12-08",
+    "setup_stats": {
+     "trades": 113,
+     "win_pct": 57.5,
+     "avg_pnl": -298,
+     "worst": -9210,
+     "best": 3650,
+     "total": -33784,
+     "sample": "days the model called BULLISH"
+    },
+    "test": null,
+    "money_needed": 47059,
+    "money_basis": "margin for the sold options (estimate)"
+   },
+   {
+    "index": "BANKNIFTY",
+    "strategy": "Bull Put Spread",
+    "legs": "SELL 61100 PE + BUY 59400 PE",
+    "expiry": "2026-12-29",
+    "lot_size": 30,
+    "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,100",
+    "target": "Buy back at \u20b982.6 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,508 per lot)",
+    "max_loss": 45492,
+    "max_reward": 5508,
+    "reward_risk": 0.12,
+    "decision": "SKIP",
+    "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (69.0% wins, avg \u20b9-115 per lot over 126 trades). A good-looking slice is not trusted on its own.",
+    "enter_at": "10:15 IST, after the first hour",
+    "exit_by": "target / stop, else expiry 2026-12-29",
+    "setup_stats": {
+     "trades": 126,
+     "win_pct": 69.0,
+     "avg_pnl": -115,
+     "worst": -14563,
+     "best": 4611,
+     "total": -14554,
+     "sample": "days the model called BULLISH"
+    },
+    "test": null,
+    "money_needed": 109871,
+    "money_basis": "margin for the sold options (estimate)"
+   }
+  ],
+  "stocks": [],
+  "stock_options": [],
+  "capital": 15000,
+  "momentum_money": 6951,
+  "put_gate_open": false,
+  "market_gate_open": true,
+  "events": [],
+  "stock_track_record": null,
+  "no_trade_reason": "No stock passed all 4 rules with a positive expected value. Sitting out is a valid decision.",
+  "timeline": [
+   {
+    "date": "2026-12-07",
+    "start": "07:45",
+    "end": "09:00",
+    "kind": "prep",
+    "title": "Read the final plan",
+    "do": "The ~07:15 run is final (US close, Dow and US futures, Europe, Asia open). Read the expected open, bias and trades. Set price alerts at each entry and stop-loss.",
+    "when": "Mon 07 Dec \u00b7 07:45\u201309:00"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "09:00",
+    "end": "09:15",
+    "kind": "wait",
+    "title": "Pre-open",
+    "do": "Place no market orders. Note where your stocks are indicated to open.",
+    "when": "Mon 07 Dec \u00b7 09:00\u201309:15"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "09:15",
+    "end": "09:30",
+    "kind": "wait",
+    "title": "Wait",
+    "do": "Opening 15 min is the most volatile. Cancel any stock that opens above its T1 or below its SL.",
+    "when": "Mon 07 Dec \u00b7 09:15\u201309:30"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "09:30",
+    "end": "10:30",
+    "kind": "act",
+    "title": "Stock buy window",
+    "do": "Buy only if price is holding above the entry and the 15-min opening high. Place the SL order immediately.",
+    "when": "Mon 07 Dec \u00b7 09:30\u201310:30"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "09:45",
+    "end": "11:00",
+    "kind": "act",
+    "title": "Options window",
+    "do": "Spreads / ATM buys only if the index respects the support/resistance shown. Iron condor / fly only after 10:00 with the index inside the range.",
+    "when": "Mon 07 Dec \u00b7 09:45\u201311:00"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "11:30",
+    "end": "14:30",
+    "kind": "manage",
+    "title": "Manage only",
+    "do": "No new stock entries. If it did not trigger, skip it. Keep stop-loss orders in place.",
+    "when": "Mon 07 Dec \u00b7 11:30\u201314:30"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "14:30",
+    "end": "15:00",
+    "kind": "exit",
+    "title": "Option buyers exit",
+    "do": "Exit option buys by 15:00 if target not hit (time decay). Spreads/condors: hold only if still inside the plan.",
+    "when": "Mon 07 Dec \u00b7 14:30\u201315:00"
+   },
+   {
+    "date": "2026-12-07",
+    "start": "16:30",
+    "end": "17:00",
+    "kind": "review",
+    "title": "Review",
+    "do": "The engine grades today's plan. Check the Results tab: what worked, what the gap was.",
+    "when": "Mon 07 Dec \u00b7 16:30\u201317:00"
+   },
+   {
+    "date": "2026-12-08",
+    "start": "09:15",
+    "end": "15:15",
+    "kind": "exit",
+    "title": "Day 2: exit by 15:15",
+    "do": "Book half at T1, trail SL to entry. Exit everything still open by 15:15 (this is a 1\u20132 day setup).",
+    "when": "Tue 08 Dec \u00b7 09:15\u201315:15"
+   },
+   {
+    "date": "2026-12-08",
+    "start": "14:30",
+    "end": "15:30",
+    "kind": "exit",
+    "title": "Expiry day",
+    "do": "Do not hold short options into the last hour of expiry day.",
+    "when": "Expiry 2026-12-08"
+   }
+  ],
+  "golden_rules": [
+   "Only grade A/B stocks. C = watch, don't trade.",
+   "Stop-loss order goes in the moment you buy. Never move it down.",
+   "Risk max 1% of capital per trade, max 3 open trades.",
+   "No trigger in the buy window = no trade. Missing a trade costs nothing.",
+   "If the app's live hit-rate (Learning tab) drops below its backtest, cut size in half."
+  ],
+  "disclaimer": "Algorithmic research output based on technical rules and statistics. Not investment advice. Not a SEBI-registered investment adviser or research analyst. No returns are guaranteed; options can lose 100% of premium and more for sellers. Verify every level with your broker and consult a SEBI-registered adviser before trading."
+ },
+ "stocks": [
+  {
+   "symbol": "IDFCFIRSTB",
+   "name": "IDFC First Bank",
+   "grade": "B",
+   "passed": false,
+   "entry": 86.5,
+   "stop": 84.07,
+   "t1": 90.15,
+   "t2": 93.8,
+   "atr": 2.43,
+   "skip_reason": null
+  },
+  {
+   "symbol": "BANKBARODA",
+   "name": "Bank of Baroda",
+   "grade": "B",
+   "passed": false,
+   "entry": 289.0,
+   "stop": 281.47,
+   "t1": 300.29,
+   "t2": 311.59,
+   "atr": 7.53,
+   "skip_reason": null
+  },
+  {
+   "symbol": "HCLTECH",
+   "name": "HCL Technologies",
+   "grade": "B",
+   "passed": false,
+   "entry": 1438.8,
+   "stop": 1395.91,
+   "t1": 1503.13,
+   "t2": 1567.47,
+   "atr": 42.89,
+   "skip_reason": null
+  },
+  {
+   "symbol": "AXISBANK",
+   "name": "Axis Bank",
+   "grade": "B",
+   "passed": false,
+   "entry": 1443.0,
+   "stop": 1407.61,
+   "t1": 1496.09,
+   "t2": 1549.18,
+   "atr": 35.39,
+   "skip_reason": null
+  },
+  {
+   "symbol": "HINDUNILVR",
+   "name": "Hindustan Unilever",
+   "grade": "B",
+   "passed": false,
+   "entry": 2207.0,
+   "stop": 2156.39,
+   "t1": 2282.91,
+   "t2": 2358.83,
+   "atr": 50.61,
+   "skip_reason": null
+  },
+  {
+   "symbol": "DRREDDY",
+   "name": "Dr Reddy's",
+   "grade": "B",
+   "passed": false,
+   "entry": 1383.6,
+   "stop": 1355.85,
+   "t1": 1425.23,
+   "t2": 1466.86,
+   "atr": 27.75,
+   "skip_reason": null
+  },
+  {
+   "symbol": "GAIL",
+   "name": "GAIL",
+   "grade": "B",
+   "passed": false,
+   "entry": 192.28,
+   "stop": 188.12,
+   "t1": 198.52,
+   "t2": 204.76,
+   "atr": 4.16,
+   "skip_reason": null
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank",
+   "grade": "B",
+   "passed": false,
+   "entry": 1663.0,
+   "stop": 1624.89,
+   "t1": 1720.17,
+   "t2": 1777.34,
+   "atr": 38.11,
+   "skip_reason": null
+  }
+ ]
+}
