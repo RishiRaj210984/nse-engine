@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T10:30:31.247403+05:30",
+ "updated": "2026-12-04T10:40:19.180821+05:30",
  "session": "2026-12-04",
  "global_table": {
-  "updated": "2026-12-04T10:30:33.406612+05:30",
+  "updated": "2026-12-04T10:40:22.651342+05:30",
   "rows": [
    {
     "group": "US, last close",
@@ -24,15 +24,15 @@
    },
    {
     "group": "Asia today",
-    "move": "Nikkei -1.8%, Hang Seng -1.2%, Kospi -2.6%",
+    "move": "Nikkei -2.0%, Hang Seng -1.2%, Kospi -2.8%",
     "effect": "red",
     "note": "Clearly weak"
    },
    {
     "group": "Crude oil",
     "move": "WTI ~$84, Brent ~$89 (-1.0%)",
-    "effect": "green",
-    "note": "Falling oil helps India"
+    "effect": "flat",
+    "note": "Steady"
    },
    {
     "group": "US 10-year yield",
@@ -42,19 +42,19 @@
    },
    {
     "group": "Dollar index",
-    "move": "105.08 (+0.04%)",
+    "move": "105.07 (+0.03%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Rupee",
-    "move": "92.79 per $ (-0.09%)",
+    "move": "92.86 per $ (-0.01%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "India VIX (fear)",
-    "move": "15.58 (+1.7%)",
+    "move": "15.46 (+1.0%)",
     "effect": "flat",
     "note": "Normal"
    },
@@ -67,7 +67,7 @@
    }
   ],
   "tilt": "mixed",
-  "score": 0
+  "score": -1
  },
  "sources": {
   "quotes": "Yahoo (1-min, may lag 1\u201315 min)",
@@ -76,32 +76,32 @@
  },
  "indices": {
   "NIFTY": {
-   "last": 25673.1,
+   "last": 25739.25,
    "prev_close": 25648.5,
-   "chg_pct": 0.1,
-   "high": 25732.3,
+   "chg_pct": 0.35,
+   "high": 25754.9,
    "low": 25457.15,
-   "as_of": "10:30",
+   "as_of": "10:40",
    "open": 25677.65,
    "at_1015": 25668.4
   },
   "BANKNIFTY": {
-   "last": 63777.4,
+   "last": 64058.5,
    "prev_close": 63275.7,
-   "chg_pct": 0.79,
-   "high": 63979.7,
+   "chg_pct": 1.24,
+   "high": 64139.2,
    "low": 62618.45,
-   "as_of": "10:30",
+   "as_of": "10:40",
    "open": 63284.5,
    "at_1015": 63636.65
   },
   "INDIAVIX": {
-   "last": 15.58,
+   "last": 15.46,
    "prev_close": 15.31,
-   "chg_pct": 1.73,
+   "chg_pct": 1.0,
    "high": 16.03,
    "low": 14.34,
-   "as_of": "10:30",
+   "as_of": "10:40",
    "open": 15.31,
    "at_1015": 15.63
   }
@@ -112,14 +112,14 @@
    "index": "NIFTY",
    "strategy": "Bull Put Spread",
    "decision": "SKIP",
-   "spot": 25673.1,
+   "spot": 25739.25,
    "legs": [
     {
      "action": "SELL",
      "strike": 25250,
      "type": "PE",
      "est_premium": 43.3,
-     "live": 32.97,
+     "live": 23.61,
      "source": "estimate"
     },
     {
@@ -127,13 +127,13 @@
      "strike": 25000,
      "type": "PE",
      "est_premium": 14.1,
-     "live": 9.11,
+     "live": 5.97,
      "source": "estimate"
     }
    ],
    "entry_value": -29.2,
-   "value_now": -23.86,
-   "pnl_per_lot": 347,
+   "value_now": -17.64,
+   "pnl_per_lot": 752,
    "status": "WATCH",
    "hint": "",
    "price_source": "estimate"
@@ -142,14 +142,14 @@
    "index": "BANKNIFTY",
    "strategy": "Bull Put Spread",
    "decision": "SKIP",
-   "spot": 63777.4,
+   "spot": 64058.5,
    "legs": [
     {
      "action": "SELL",
      "strike": 60600,
      "type": "PE",
      "est_premium": 295.6,
-     "live": 288.64,
+     "live": 248.25,
      "source": "estimate"
     },
     {
@@ -157,13 +157,13 @@
      "strike": 58800,
      "type": "PE",
      "est_premium": 94.7,
-     "live": 90.99,
+     "live": 75.75,
      "source": "estimate"
     }
    ],
    "entry_value": -200.9,
-   "value_now": -197.65,
-   "pnl_per_lot": 97,
+   "value_now": -172.51,
+   "pnl_per_lot": 852,
    "status": "WATCH",
    "hint": "",
    "price_source": "estimate"
@@ -173,21 +173,21 @@
   {
    "symbol": "CIPLA",
    "grade": "B",
-   "last": 1459.5,
-   "chg_pct": -0.31,
+   "last": 1455.2,
+   "chg_pct": -0.6,
    "entry": 1464.0,
    "stop": 1435.06,
    "t1": 1507.41,
    "t2": 1550.82,
    "status": "WAITING",
    "high": 1472.6,
-   "low": 1455.1
+   "low": 1452.9
   },
   {
    "symbol": "DRREDDY",
    "grade": "B",
-   "last": 1389.6,
-   "chg_pct": -1.1,
+   "last": 1388.2,
+   "chg_pct": -1.2,
    "entry": 1405.0,
    "stop": 1377.51,
    "t1": 1446.23,
@@ -199,8 +199,8 @@
   {
    "symbol": "BEL",
    "grade": "B",
-   "last": 421.35,
-   "chg_pct": -0.67,
+   "last": 422.2,
+   "chg_pct": -0.47,
    "entry": 424.2,
    "stop": 415.35,
    "t1": 437.47,
@@ -212,8 +212,8 @@
   {
    "symbol": "AUROPHARMA",
    "grade": "B",
-   "last": 1899.0,
-   "chg_pct": 1.1,
+   "last": 1888.3,
+   "chg_pct": 0.53,
    "entry": 1878.4,
    "stop": 1834.49,
    "t1": 1944.27,
@@ -225,8 +225,8 @@
   {
    "symbol": "GAIL",
    "grade": "B",
-   "last": 190.16,
-   "chg_pct": 0.11,
+   "last": 190.35,
+   "chg_pct": 0.21,
    "entry": 189.96,
    "stop": 185.8,
    "t1": 196.2,
@@ -238,8 +238,8 @@
   {
    "symbol": "ETERNAL",
    "grade": "B",
-   "last": 372.15,
-   "chg_pct": -1.01,
+   "last": 372.7,
+   "chg_pct": -0.86,
    "entry": 375.95,
    "stop": 365.69,
    "t1": 391.34,
@@ -251,8 +251,8 @@
   {
    "symbol": "BHEL",
    "grade": "B",
-   "last": 435.8,
-   "chg_pct": -2.24,
+   "last": 437.1,
+   "chg_pct": -1.95,
    "entry": 445.8,
    "stop": 432.63,
    "t1": 465.56,
@@ -264,15 +264,15 @@
   {
    "symbol": "SIEMENS",
    "grade": "B",
-   "last": 3670.6,
-   "chg_pct": -2.51,
+   "last": 3676.0,
+   "chg_pct": -2.36,
    "entry": 3765.0,
    "stop": 3654.98,
    "t1": 3930.04,
    "t2": 4095.07,
    "status": "WAITING",
    "high": 3742.6,
-   "low": 3670.6
+   "low": 3666.9
   }
  ],
  "paper_marks": 0,
@@ -361,7 +361,62 @@
  },
  "stock_options": {
   "date": "2026-12-04",
-  "today": [],
+  "today": [
+   {
+    "date": "2026-12-04",
+    "symbol": "CIPLA",
+    "kind": "CE",
+    "trigger": 1464.0,
+    "tier": "5K",
+    "status": "NO ENTRY",
+    "note": "no live option price or lot size between 09:30 and 10:30"
+   },
+   {
+    "date": "2026-12-04",
+    "symbol": "CIPLA",
+    "kind": "CE",
+    "trigger": 1464.0,
+    "tier": "10K",
+    "status": "NO ENTRY",
+    "note": "no live option price or lot size between 09:30 and 10:30"
+   },
+   {
+    "date": "2026-12-04",
+    "symbol": "CIPLA",
+    "kind": "CE",
+    "trigger": 1464.0,
+    "tier": "15K",
+    "status": "NO ENTRY",
+    "note": "no live option price or lot size between 09:30 and 10:30"
+   },
+   {
+    "date": "2026-12-04",
+    "symbol": "DRREDDY",
+    "kind": "CE",
+    "trigger": 1405.0,
+    "tier": "5K",
+    "status": "NO ENTRY",
+    "note": "did not cross 1405.0 between 09:30 and 10:30"
+   },
+   {
+    "date": "2026-12-04",
+    "symbol": "DRREDDY",
+    "kind": "CE",
+    "trigger": 1405.0,
+    "tier": "10K",
+    "status": "NO ENTRY",
+    "note": "did not cross 1405.0 between 09:30 and 10:30"
+   },
+   {
+    "date": "2026-12-04",
+    "symbol": "DRREDDY",
+    "kind": "CE",
+    "trigger": 1405.0,
+    "tier": "15K",
+    "status": "NO ENTRY",
+    "note": "did not cross 1405.0 between 09:30 and 10:30"
+   }
+  ],
   "trades": 39,
   "wins": 8,
   "total": -20122,
