@@ -1,17 +1,9 @@
 {
- "generated_at": "2026-12-07T06:05:51.202039+05:30",
+ "generated_at": "2026-12-07T07:13:27.019151+05:30",
  "target_session": "2026-12-07",
  "reference_date": "2026-12-04",
  "us_session_used": "2026-12-06",
  "tickers": [
-  {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "last": 7297.07,
-   "change": -1.471,
-   "change_unit": "%",
-   "as_of": "2026-12-04"
-  },
   {
    "name": "Nasdaq",
    "symbol": "^IXIC",
@@ -39,24 +31,24 @@
   {
    "name": "Crude Oil",
    "symbol": "CL=F",
-   "last": 83.1,
-   "change": -0.06,
+   "last": 83.98,
+   "change": 0.998,
    "change_unit": "%",
    "as_of": "2026-12-06"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 104.96,
-   "change": 0.062,
+   "last": 104.99,
+   "change": 0.089,
    "change_unit": "%",
    "as_of": "2026-12-06"
   },
   {
    "name": "Nikkei 225",
    "symbol": "^N225",
-   "last": 60244.91,
-   "change": 0.501,
+   "last": 59596.07,
+   "change": -0.582,
    "change_unit": "%",
    "as_of": "2026-12-07"
   },
@@ -95,60 +87,67 @@
  ],
  "bias": {
   "label": "BULLISH",
-  "score": 47,
-  "z": 0.511,
-  "model_z": 0.076,
-  "predicted_nifty_move_pct": 0.05,
-  "typical_daily_move_pct": 0.716,
+  "score": 30,
+  "z": 0.314,
+  "model_z": -0.066,
+  "predicted_nifty_move_pct": -0.05,
+  "typical_daily_move_pct": 0.722,
   "source": "pre-open global snapshot",
   "india_vix": 15.06,
   "components": [
    {
     "feature": "es",
     "label": "S&P 500 futures",
-    "value": -0.59,
-    "contribution_pct": -0.236
-   },
-   {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": -0.28,
-    "contribution_pct": 0.114
+    "value": -0.91,
+    "contribution_pct": -0.289
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.4,
-    "contribution_pct": 0.092
+    "value": -0.93,
+    "contribution_pct": 0.156
    },
    {
-    "feature": "gold",
-    "label": "Gold",
-    "value": 4.76,
-    "contribution_pct": 0.039
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": -0.26,
+    "contribution_pct": 0.099
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 0.53,
-    "contribution_pct": -0.03
+    "value": 1.58,
+    "contribution_pct": -0.086
    },
    {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": -0.75,
-    "contribution_pct": 0.023
+    "feature": "gold",
+    "label": "Gold",
+    "value": 3.49,
+    "contribution_pct": 0.039
+   },
+   {
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 15.06,
+    "contribution_pct": 0.022
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.2,
+   "score": 0.175,
    "count": 40,
    "label": "POSITIVE"
   },
   "weight": 0.326,
   "headlines": [
+   {
+    "title": "Global Market Today: Asian stocks erase early gains as investors assess AI bubble fears, Fed outlook",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-as-investors-assess-ai-bubble-fears-fed-outlook/articleshow/136511773.cms",
+    "published": "Mon, 07 Dec 2026 06:25:52 +0530",
+    "sentiment": -0.153
+   },
    {
     "title": "Bharti Airtel, Eternal among 8 largecap stocks Axis Securities sees rising up to 23%",
     "source": "ET Markets",
@@ -225,13 +224,6 @@
     "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-7-nifty-500-stocks-delivered-double-digit-returns-of-up-to-24/slideshow/136472869.cms",
     "published": "Sat, 05 Dec 2026 11:37:39 +0530",
     "sentiment": 0.726
-   },
-   {
-    "title": "Natural gas remains range-bound despite seasonal demand surge",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/commodities/news/natural-gas-remains-range-bound-despite-seasonal-demand-surge/articleshow/136472420.cms",
-    "published": "Sat, 05 Dec 2026 11:32:27 +0530",
-    "sentiment": 0.138
    }
   ]
  },
@@ -239,9 +231,9 @@
   "oos_days": 300,
   "directional_calls": 144,
   "directional_accuracy": 73.6,
-  "sign_accuracy_all_days": 65.7,
-  "gap_corr": 0.67,
-  "gap_sign_pct": 70.7,
+  "sign_accuracy_all_days": 64.3,
+  "gap_corr": 0.68,
+  "gap_sign_pct": 68.3,
   "trained_rows": 750,
   "version": 59,
   "bias_threshold": 0.3
@@ -556,28 +548,28 @@
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Mon 07 Dec 06:05 IST",
-  "stage": "preview",
-  "expected_gap_pct": -0.12,
-  "gap_typical_error_pct": 0.3,
-  "expected_day_pct": 0.05,
-  "z": 0.076,
-  "typical_daily_move_pct": 0.716,
+  "snapshot_ist": "Mon 07 Dec 07:13 IST",
+  "stage": "final",
+  "expected_gap_pct": -0.16,
+  "gap_typical_error_pct": 0.31,
+  "expected_day_pct": -0.05,
+  "z": -0.066,
+  "typical_daily_move_pct": 0.722,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": -0.59
+    "move_pct": -0.91
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": -0.4
+    "move_pct": -0.93
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": -0.75
+    "move_pct": -1.04
    },
    {
     "key": "dax",
@@ -597,22 +589,22 @@
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": 0.45
+    "move_pct": -0.59
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 0.53
+    "move_pct": 1.58
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 4.76
+    "move_pct": 3.49
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": -0.28
+    "move_pct": -0.26
    },
    {
     "key": "inr",
@@ -624,51 +616,51 @@
    {
     "feature": "es",
     "label": "S&P 500 futures",
-    "value": -0.59,
-    "contribution_pct": -0.236
-   },
-   {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": -0.28,
-    "contribution_pct": 0.114
+    "value": -0.91,
+    "contribution_pct": -0.289
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.4,
-    "contribution_pct": 0.092
+    "value": -0.93,
+    "contribution_pct": 0.156
    },
    {
-    "feature": "gold",
-    "label": "Gold",
-    "value": 4.76,
-    "contribution_pct": 0.039
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": -0.26,
+    "contribution_pct": 0.099
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 0.53,
-    "contribution_pct": -0.03
+    "value": 1.58,
+    "contribution_pct": -0.086
    },
    {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": -0.75,
-    "contribution_pct": 0.023
+    "feature": "gold",
+    "label": "Gold",
+    "value": 3.49,
+    "contribution_pct": 0.039
+   },
+   {
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 15.06,
+    "contribution_pct": 0.022
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.67,
-   "gap_sign_pct": 70.7,
-   "directional_calls": 152,
-   "directional_accuracy": 72.4
+   "gap_corr": 0.68,
+   "gap_sign_pct": 68.3,
+   "directional_calls": 156,
+   "directional_accuracy": 74.4
   },
   "vix": 15.06
  },
  "global_table": {
-  "updated": "2026-12-07T06:06:09.902737+05:30",
+  "updated": "2026-12-07T07:13:44.139902+05:30",
   "rows": [
    {
     "group": "US, last close",
@@ -678,7 +670,7 @@
    },
    {
     "group": "US futures now",
-    "move": "S&P -0.59%, Nasdaq -0.40%, Dow -0.75% (since Nifty's close)",
+    "move": "S&P -0.91%, Nasdaq -0.93%, Dow -1.04% (since Nifty's close)",
     "effect": "red",
     "note": "Futures point to a softer open"
    },
@@ -690,15 +682,15 @@
    },
    {
     "group": "Asia today",
-    "move": "Nikkei +0.5%, Hang Seng -1.2%, Kospi +0.7%",
-    "effect": "flat",
-    "note": "Mixed / flat"
+    "move": "Nikkei -0.5%, Hang Seng +0.3%, Kospi -1.2%",
+    "effect": "red",
+    "note": "Weak"
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$83, Brent ~$92 (-0.0%)",
-    "effect": "flat",
-    "note": "Steady"
+    "move": "WTI ~$84, Brent ~$93 (+1.0%)",
+    "effect": "red",
+    "note": "Rising oil hurts India"
    },
    {
     "group": "US 10-year yield",
@@ -708,7 +700,7 @@
    },
    {
     "group": "Dollar index",
-    "move": "104.96 (+0.06%)",
+    "move": "104.99 (+0.09%)",
     "effect": "flat",
     "note": "Steady"
    },
@@ -726,14 +718,14 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "-0.12% (\u00b10.30%)",
+    "move": "-0.16% (\u00b10.31%)",
     "effect": "flat",
-    "note": "Combined forecast from all markets (preview)",
+    "note": "Combined forecast from all markets (final)",
     "model": true
    }
   ],
   "tilt": "negative",
-  "score": -3
+  "score": -5
  },
  "notes": [
   "GIFT Nifty has no free data feed; the pre-open model reads what drives it (US/Dow futures, Europe, Asia, crude, rupee).",
