@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T13:10:26.621562+05:30",
+ "updated": "2026-12-07T13:20:24.811973+05:30",
  "session": "2026-12-07",
  "global_table": {
-  "updated": "2026-12-07T13:10:28.638235+05:30",
+  "updated": "2026-12-07T13:20:28.575888+05:30",
   "rows": [
    {
     "group": "US, last close",
@@ -24,13 +24,13 @@
    },
    {
     "group": "Asia today",
-    "move": "Nikkei -0.5%, Hang Seng +0.3%, Kospi -0.3%",
+    "move": "Nikkei -0.5%, Hang Seng +0.5%, Kospi -0.3%",
     "effect": "flat",
     "note": "Mixed / flat"
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$84, Brent ~$93 (+1.4%)",
+    "move": "WTI ~$84, Brent ~$93 (+1.3%)",
     "effect": "red",
     "note": "Rising oil hurts India"
    },
@@ -48,13 +48,13 @@
    },
    {
     "group": "Rupee",
-    "move": "92.82 per $ (-0.15%)",
+    "move": "92.81 per $ (-0.16%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "India VIX (fear)",
-    "move": "15.18 (+0.8%)",
+    "move": "15.21 (+1.0%)",
     "effect": "flat",
     "note": "Normal"
    },
@@ -71,123 +71,1046 @@
  },
  "sources": {
   "quotes": "Yahoo (1-min, may lag 1\u201315 min)",
-  "option_chain": "unavailable",
-  "error": "403 Client Error: Forbidden for url: https://www.nseindia.com/api/option-chain-contract-info?symbol=NIFTY"
+  "option_chain": "NSE",
+  "error": null
  },
  "indices": {
   "NIFTY": {
-   "last": 25750.5,
+   "last": 25748.25,
    "prev_close": 25698.9,
-   "chg_pct": 0.2,
+   "chg_pct": 0.19,
    "high": 25796.05,
    "low": 25677.35,
-   "as_of": "13:10",
+   "as_of": "13:20",
    "open": 25726.9,
    "at_1015": 25715.3
   },
   "BANKNIFTY": {
-   "last": 63860.55,
+   "last": 63852.8,
    "prev_close": 64118.75,
-   "chg_pct": -0.4,
+   "chg_pct": -0.41,
    "high": 64276.0,
    "low": 63700.5,
-   "as_of": "13:10",
+   "as_of": "13:20",
    "open": 64194.5,
    "at_1015": 63860.8
   },
   "INDIAVIX": {
-   "last": 15.19,
+   "last": 15.2,
    "prev_close": 15.06,
-   "chg_pct": 0.85,
+   "chg_pct": 0.93,
    "high": 15.72,
    "low": 13.99,
-   "as_of": "13:10",
+   "as_of": "13:20",
    "open": 15.06,
    "at_1015": 15.23
   }
  },
- "chains": {},
+ "chains": {
+  "NIFTY": {
+   "spot": 25743.15,
+   "atm": 25750,
+   "pcr_oi": 0.95,
+   "max_pain": 25750,
+   "straddle": 183.5,
+   "implied_move_pct": 0.71,
+   "call_walls": [
+    {
+     "strike": 25800,
+     "oi": 369994,
+     "chg_oi": 248358
+    },
+    {
+     "strike": 26000,
+     "oi": 368154,
+     "chg_oi": 158530
+    },
+    {
+     "strike": 25750,
+     "oi": 219112,
+     "chg_oi": 160955
+    }
+   ],
+   "put_walls": [
+    {
+     "strike": 25700,
+     "oi": 372387,
+     "chg_oi": 244978
+    },
+    {
+     "strike": 25500,
+     "oi": 270428,
+     "chg_oi": 128123
+    },
+    {
+     "strike": 25600,
+     "oi": 233358,
+     "chg_oi": 123740
+    }
+   ],
+   "fresh_call_writing": [
+    {
+     "strike": 25800,
+     "chg_oi": 248358
+    },
+    {
+     "strike": 25750,
+     "chg_oi": 160955
+    }
+   ],
+   "fresh_put_writing": [
+    {
+     "strike": 25700,
+     "chg_oi": 244978
+    },
+    {
+     "strike": 25750,
+     "chg_oi": 220238
+    }
+   ],
+   "view": [
+    "Call writers are heaviest at 25,800 (resistance) and put writers at 25,700 (support).",
+    "Put-call ratio 0.95: balanced.",
+    "ATM straddle \u2248 \u20b9184: the market is pricing about \u00b1184 points to expiry."
+   ],
+   "note": "Context only: in 200 days of NSE data, OI walls, PCR and max pain did not predict moves better than chance.",
+   "strikes": [
+    {
+     "strike": 25150,
+     "ce_ltp": 617.2,
+     "ce_oi": 667,
+     "ce_chg_oi": 52,
+     "ce_iv": 38.72,
+     "ce_bid": 616.5,
+     "ce_ask": 619.55,
+     "pe_ltp": 3.55,
+     "pe_oi": 52584,
+     "pe_chg_oi": 8946,
+     "pe_iv": 23.73,
+     "pe_bid": 3.55,
+     "pe_ask": 3.6
+    },
+    {
+     "strike": 25200,
+     "ce_ltp": 568.5,
+     "ce_oi": 2874,
+     "ce_chg_oi": -1976,
+     "ce_iv": 32.41,
+     "ce_bid": 567,
+     "ce_ask": 568.95,
+     "pe_ltp": 4.3,
+     "pe_oi": 116596,
+     "pe_chg_oi": 33587,
+     "pe_iv": 22.78,
+     "pe_bid": 4.25,
+     "pe_ask": 4.3
+    },
+    {
+     "strike": 25250,
+     "ce_ltp": 518,
+     "ce_oi": 668,
+     "ce_chg_oi": -174,
+     "ce_iv": 29.77,
+     "ce_bid": 518.6,
+     "ce_ask": 520.1,
+     "pe_ltp": 5.15,
+     "pe_oi": 68564,
+     "pe_chg_oi": 30744,
+     "pe_iv": 21.83,
+     "pe_bid": 5.15,
+     "pe_ask": 5.2
+    },
+    {
+     "strike": 25300,
+     "ce_ltp": 467.05,
+     "ce_oi": 3688,
+     "ce_chg_oi": -1098,
+     "ce_iv": 27.16,
+     "ce_bid": 469.25,
+     "ce_ask": 470.7,
+     "pe_ltp": 6.4,
+     "pe_oi": 169269,
+     "pe_chg_oi": 55862,
+     "pe_iv": 20.91,
+     "pe_bid": 6.4,
+     "pe_ask": 6.45
+    },
+    {
+     "strike": 25350,
+     "ce_ltp": 421.95,
+     "ce_oi": 1180,
+     "ce_chg_oi": -346,
+     "ce_iv": 26.68,
+     "ce_bid": 421.8,
+     "ce_ask": 422.95,
+     "pe_ltp": 8.5,
+     "pe_oi": 76445,
+     "pe_chg_oi": 40089,
+     "pe_iv": 20.23,
+     "pe_bid": 8.45,
+     "pe_ask": 8.5
+    },
+    {
+     "strike": 25400,
+     "ce_ltp": 375.25,
+     "ce_oi": 5775,
+     "ce_chg_oi": 247,
+     "ce_iv": 24.73,
+     "ce_bid": 374.4,
+     "ce_ask": 375.5,
+     "pe_ltp": 11.2,
+     "pe_oi": 143147,
+     "pe_chg_oi": 60856,
+     "pe_iv": 19.57,
+     "pe_bid": 11.15,
+     "pe_ask": 11.25
+    },
+    {
+     "strike": 25450,
+     "ce_ltp": 328.1,
+     "ce_oi": 2983,
+     "ce_chg_oi": 338,
+     "ce_iv": 23.58,
+     "ce_bid": 328.5,
+     "ce_ask": 329.4,
+     "pe_ltp": 15.05,
+     "pe_oi": 83369,
+     "pe_chg_oi": 23778,
+     "pe_iv": 18.99,
+     "pe_bid": 15,
+     "pe_ask": 15.05
+    },
+    {
+     "strike": 25500,
+     "ce_ltp": 284.15,
+     "ce_oi": 26238,
+     "ce_chg_oi": -2416,
+     "ce_iv": 22.24,
+     "ce_bid": 283.5,
+     "ce_ask": 284.3,
+     "pe_ltp": 20.55,
+     "pe_oi": 270428,
+     "pe_chg_oi": 128123,
+     "pe_iv": 18.48,
+     "pe_bid": 20.45,
+     "pe_ask": 20.55
+    },
+    {
+     "strike": 25550,
+     "ce_ltp": 240.15,
+     "ce_oi": 10909,
+     "ce_chg_oi": -594,
+     "ce_iv": 21.1,
+     "ce_bid": 240.35,
+     "ce_ask": 240.95,
+     "pe_ltp": 27.15,
+     "pe_oi": 114401,
+     "pe_chg_oi": 62783,
+     "pe_iv": 17.81,
+     "pe_bid": 27.1,
+     "pe_ask": 27.2
+    },
+    {
+     "strike": 25600,
+     "ce_ltp": 199.85,
+     "ce_oi": 45814,
+     "ce_chg_oi": 6071,
+     "ce_iv": 20.2,
+     "ce_bid": 199.85,
+     "ce_ask": 200.35,
+     "pe_ltp": 36.6,
+     "pe_oi": 233358,
+     "pe_chg_oi": 123740,
+     "pe_iv": 17.29,
+     "pe_bid": 36.6,
+     "pe_ask": 36.7
+    },
+    {
+     "strike": 25650,
+     "ce_ltp": 162,
+     "ce_oi": 34377,
+     "ce_chg_oi": 12045,
+     "ce_iv": 19.49,
+     "ce_bid": 161.8,
+     "ce_ask": 162.25,
+     "pe_ltp": 48.7,
+     "pe_oi": 154144,
+     "pe_chg_oi": 91446,
+     "pe_iv": 16.72,
+     "pe_bid": 48.6,
+     "pe_ask": 48.7
+    },
+    {
+     "strike": 25700,
+     "ce_ltp": 128.2,
+     "ce_oi": 189140,
+     "ce_chg_oi": 85710,
+     "ce_iv": 18.75,
+     "ce_bid": 128,
+     "ce_ask": 128.2,
+     "pe_ltp": 64.75,
+     "pe_oi": 372387,
+     "pe_chg_oi": 244978,
+     "pe_iv": 16.23,
+     "pe_bid": 64.6,
+     "pe_ask": 64.75
+    },
+    {
+     "strike": 25750,
+     "ce_ltp": 98.55,
+     "ce_oi": 219112,
+     "ce_chg_oi": 160955,
+     "ce_iv": 18.23,
+     "ce_bid": 98.25,
+     "ce_ask": 98.55,
+     "pe_ltp": 84.95,
+     "pe_oi": 254040,
+     "pe_chg_oi": 220238,
+     "pe_iv": 15.73,
+     "pe_bid": 84.7,
+     "pe_ask": 84.95
+    },
+    {
+     "strike": 25800,
+     "ce_ltp": 73.85,
+     "ce_oi": 369994,
+     "ce_chg_oi": 248358,
+     "ce_iv": 17.93,
+     "ce_bid": 73.85,
+     "ce_ask": 74.05,
+     "pe_ltp": 110,
+     "pe_oi": 210400,
+     "pe_chg_oi": 142287,
+     "pe_iv": 15.35,
+     "pe_bid": 109.8,
+     "pe_ask": 110
+    },
+    {
+     "strike": 25850,
+     "ce_ltp": 53.85,
+     "ce_oi": 154191,
+     "ce_chg_oi": 110388,
+     "ce_iv": 17.72,
+     "ce_bid": 53.65,
+     "ce_ask": 53.85,
+     "pe_ltp": 139.95,
+     "pe_oi": 42810,
+     "pe_chg_oi": 33893,
+     "pe_iv": 14.96,
+     "pe_bid": 140,
+     "pe_ask": 140.3
+    },
+    {
+     "strike": 25900,
+     "ce_ltp": 38.3,
+     "ce_oi": 215112,
+     "ce_chg_oi": 124957,
+     "ce_iv": 17.64,
+     "ce_bid": 38.3,
+     "ce_ask": 38.45,
+     "pe_ltp": 174.9,
+     "pe_oi": 49884,
+     "pe_chg_oi": 23303,
+     "pe_iv": 14.37,
+     "pe_bid": 174.4,
+     "pe_ask": 174.8
+    },
+    {
+     "strike": 25950,
+     "ce_ltp": 26.9,
+     "ce_oi": 103813,
+     "ce_chg_oi": 55147,
+     "ce_iv": 17.64,
+     "ce_bid": 26.8,
+     "ce_ask": 26.9,
+     "pe_ltp": 213.6,
+     "pe_oi": 11951,
+     "pe_chg_oi": 6129,
+     "pe_iv": 13.75,
+     "pe_bid": 213.05,
+     "pe_ask": 213.65
+    },
+    {
+     "strike": 26000,
+     "ce_ltp": 18.9,
+     "ce_oi": 368154,
+     "ce_chg_oi": 158530,
+     "ce_iv": 17.87,
+     "ce_bid": 18.8,
+     "ce_ask": 18.9,
+     "pe_ltp": 255.1,
+     "pe_oi": 38454,
+     "pe_chg_oi": 95,
+     "pe_iv": 12.15,
+     "pe_bid": 255,
+     "pe_ask": 255.5
+    },
+    {
+     "strike": 26050,
+     "ce_ltp": 12.9,
+     "ce_oi": 83783,
+     "ce_chg_oi": 39720,
+     "ce_iv": 18.03,
+     "ce_bid": 12.85,
+     "ce_ask": 12.9,
+     "pe_ltp": 299.45,
+     "pe_oi": 3190,
+     "pe_chg_oi": 276,
+     "pe_iv": 9.54,
+     "pe_bid": 299.1,
+     "pe_ask": 299.85
+    },
+    {
+     "strike": 26100,
+     "ce_ltp": 8.9,
+     "ce_oi": 187990,
+     "ce_chg_oi": 99353,
+     "ce_iv": 18.3,
+     "ce_bid": 8.85,
+     "ce_ask": 8.9,
+     "pe_ltp": 346.15,
+     "pe_oi": 6537,
+     "pe_chg_oi": 574,
+     "pe_iv": 0,
+     "pe_bid": 344.95,
+     "pe_ask": 345.5
+    },
+    {
+     "strike": 26150,
+     "ce_ltp": 6.5,
+     "ce_oi": 79890,
+     "ce_chg_oi": 27498,
+     "ce_iv": 18.87,
+     "ce_bid": 6.45,
+     "ce_ask": 6.55,
+     "pe_ltp": 394.1,
+     "pe_oi": 1174,
+     "pe_chg_oi": -417,
+     "pe_iv": 0,
+     "pe_bid": 391.95,
+     "pe_ask": 393.1
+    },
+    {
+     "strike": 26200,
+     "ce_ltp": 4.85,
+     "ce_oi": 168051,
+     "ce_chg_oi": 35218,
+     "ce_iv": 19.46,
+     "ce_bid": 4.8,
+     "ce_ask": 4.85,
+     "pe_ltp": 441.75,
+     "pe_oi": 9650,
+     "pe_chg_oi": 300,
+     "pe_iv": 0,
+     "pe_bid": 440.45,
+     "pe_ask": 441.85
+    },
+    {
+     "strike": 26250,
+     "ce_ltp": 3.7,
+     "ce_oi": 92906,
+     "ce_chg_oi": 10479,
+     "ce_iv": 20.19,
+     "ce_bid": 3.65,
+     "ce_ask": 3.7,
+     "pe_ltp": 491.2,
+     "pe_oi": 1136,
+     "pe_chg_oi": -684,
+     "pe_iv": 0,
+     "pe_bid": 489.6,
+     "pe_ask": 491.1
+    },
+    {
+     "strike": 26300,
+     "ce_ltp": 3.1,
+     "ce_oi": 158821,
+     "ce_chg_oi": 48764,
+     "ce_iv": 21.12,
+     "ce_bid": 3.05,
+     "ce_ask": 3.1,
+     "pe_ltp": 542.15,
+     "pe_oi": 2141,
+     "pe_chg_oi": -1383,
+     "pe_iv": 0,
+     "pe_bid": 538.15,
+     "pe_ask": 540.25
+    },
+    {
+     "strike": 26350,
+     "ce_ltp": 2.6,
+     "ce_oi": 103065,
+     "ce_chg_oi": 45957,
+     "ce_iv": 22.13,
+     "ce_bid": 2.6,
+     "ce_ask": 2.65,
+     "pe_ltp": 586.95,
+     "pe_oi": 409,
+     "pe_chg_oi": 40,
+     "pe_iv": 0,
+     "pe_bid": 587.6,
+     "pe_ask": 590.5
+    }
+   ],
+   "expiry": "08-Dec-2026"
+  },
+  "BANKNIFTY": {
+   "spot": 63828.35,
+   "atm": 63800,
+   "pcr_oi": 0.9,
+   "max_pain": 64000,
+   "straddle": 2172.1,
+   "implied_move_pct": 3.4,
+   "call_walls": [
+    {
+     "strike": 66000,
+     "oi": 58753,
+     "chg_oi": 918
+    },
+    {
+     "strike": 65000,
+     "oi": 42970,
+     "chg_oi": 2647
+    },
+    {
+     "strike": 70000,
+     "oi": 38716,
+     "chg_oi": 369
+    }
+   ],
+   "put_walls": [
+    {
+     "strike": 60000,
+     "oi": 29195,
+     "chg_oi": -942
+    },
+    {
+     "strike": 62000,
+     "oi": 24696,
+     "chg_oi": 622
+    },
+    {
+     "strike": 61000,
+     "oi": 23895,
+     "chg_oi": 412
+    }
+   ],
+   "fresh_call_writing": [
+    {
+     "strike": 64000,
+     "chg_oi": 4777
+    },
+    {
+     "strike": 66500,
+     "chg_oi": 4253
+    }
+   ],
+   "fresh_put_writing": [
+    {
+     "strike": 64800,
+     "chg_oi": 848
+    },
+    {
+     "strike": 63900,
+     "chg_oi": 815
+    }
+   ],
+   "view": [
+    "Call writers are heaviest at 66,000 (resistance) and put writers at 60,000 (support).",
+    "Put-call ratio 0.90: balanced.",
+    "ATM straddle \u2248 \u20b92172: the market is pricing about \u00b12172 points to expiry."
+   ],
+   "note": "Context only: in 200 days of NSE data, OI walls, PCR and max pain did not predict moves better than chance.",
+   "strikes": [
+    {
+     "strike": 59400,
+     "ce_ltp": 0,
+     "ce_oi": 68,
+     "ce_chg_oi": 0,
+     "ce_iv": 0,
+     "ce_bid": 4782.95,
+     "ce_ask": 4913.1,
+     "pe_ltp": 86.85,
+     "pe_oi": 591,
+     "pe_chg_oi": 55,
+     "pe_iv": 20.35,
+     "pe_bid": 86.35,
+     "pe_ask": 87.75
+    },
+    {
+     "strike": 61100,
+     "ce_ltp": 0,
+     "ce_oi": 75,
+     "ce_chg_oi": 0,
+     "ce_iv": 22.42,
+     "ce_bid": 3245.95,
+     "ce_ask": 3299.5,
+     "pe_ltp": 217.15,
+     "pe_oi": 806,
+     "pe_chg_oi": 11,
+     "pe_iv": 18.64,
+     "pe_bid": 221.45,
+     "pe_ask": 222.75
+    },
+    {
+     "strike": 62600,
+     "ce_ltp": 2057.95,
+     "ce_oi": 350,
+     "ce_chg_oi": -10,
+     "ce_iv": 18.81,
+     "ce_bid": 2049.5,
+     "ce_ask": 2073.7,
+     "pe_ltp": 496.55,
+     "pe_oi": 1233,
+     "pe_chg_oi": 114,
+     "pe_iv": 17.42,
+     "pe_bid": 493,
+     "pe_ask": 494.95
+    },
+    {
+     "strike": 62700,
+     "ce_ltp": 1984.5,
+     "ce_oi": 461,
+     "ce_chg_oi": -9,
+     "ce_iv": 18.71,
+     "ce_bid": 1976.5,
+     "ce_ask": 1998.5,
+     "pe_ltp": 523.3,
+     "pe_oi": 1321,
+     "pe_chg_oi": -35,
+     "pe_iv": 17.2,
+     "pe_bid": 519.1,
+     "pe_ask": 521.05
+    },
+    {
+     "strike": 62800,
+     "ce_ltp": 1929.5,
+     "ce_oi": 521,
+     "ce_chg_oi": -4,
+     "ce_iv": 18.92,
+     "ce_bid": 1901.4,
+     "ce_ask": 1925.15,
+     "pe_ltp": 545.1,
+     "pe_oi": 2294,
+     "pe_chg_oi": -112,
+     "pe_iv": 17.3,
+     "pe_bid": 546.3,
+     "pe_ask": 548.45
+    },
+    {
+     "strike": 62900,
+     "ce_ltp": 1855.1,
+     "ce_oi": 1379,
+     "ce_chg_oi": 21,
+     "ce_iv": 18.76,
+     "ce_bid": 1832.35,
+     "ce_ask": 1848.9,
+     "pe_ltp": 577.5,
+     "pe_oi": 2291,
+     "pe_chg_oi": -130,
+     "pe_iv": 17.12,
+     "pe_bid": 574.95,
+     "pe_ask": 577.4
+    },
+    {
+     "strike": 63000,
+     "ce_ltp": 1765,
+     "ce_oi": 14327,
+     "ce_chg_oi": -11,
+     "ce_iv": 18.62,
+     "ce_bid": 1771.4,
+     "ce_ask": 1778.6,
+     "pe_ltp": 606,
+     "pe_oi": 23477,
+     "pe_chg_oi": -1284,
+     "pe_iv": 17.16,
+     "pe_bid": 605.05,
+     "pe_ask": 606.6
+    },
+    {
+     "strike": 63100,
+     "ce_ltp": 1710.8,
+     "ce_oi": 1998,
+     "ce_chg_oi": -30,
+     "ce_iv": 18.47,
+     "ce_bid": 1698.25,
+     "ce_ask": 1715.15,
+     "pe_ltp": 635.05,
+     "pe_oi": 2687,
+     "pe_chg_oi": -86,
+     "pe_iv": 17.08,
+     "pe_bid": 635.7,
+     "pe_ask": 638.35
+    },
+    {
+     "strike": 63200,
+     "ce_ltp": 1649.95,
+     "ce_oi": 1584,
+     "ce_chg_oi": 0,
+     "ce_iv": 18.48,
+     "ce_bid": 1632.25,
+     "ce_ask": 1645.85,
+     "pe_ltp": 665.8,
+     "pe_oi": 2379,
+     "pe_chg_oi": 36,
+     "pe_iv": 16.97,
+     "pe_bid": 668.55,
+     "pe_ask": 670.9
+    },
+    {
+     "strike": 63300,
+     "ce_ltp": 1579.4,
+     "ce_oi": 2082,
+     "ce_chg_oi": 38,
+     "ce_iv": 18.31,
+     "ce_bid": 1568.4,
+     "ce_ask": 1579.3,
+     "pe_ltp": 705.3,
+     "pe_oi": 2634,
+     "pe_chg_oi": 101,
+     "pe_iv": 16.94,
+     "pe_bid": 701.75,
+     "pe_ask": 705.15
+    },
+    {
+     "strike": 63400,
+     "ce_ltp": 1522.3,
+     "ce_oi": 2258,
+     "ce_chg_oi": -75,
+     "ce_iv": 18.35,
+     "ce_bid": 1503.6,
+     "ce_ask": 1511,
+     "pe_ltp": 742.25,
+     "pe_oi": 3305,
+     "pe_chg_oi": 254,
+     "pe_iv": 16.87,
+     "pe_bid": 738.5,
+     "pe_ask": 741.2
+    },
+    {
+     "strike": 63500,
+     "ce_ltp": 1447.7,
+     "ce_oi": 12803,
+     "ce_chg_oi": 197,
+     "ce_iv": 18.22,
+     "ce_bid": 1447.7,
+     "ce_ask": 1453.85,
+     "pe_ltp": 774.9,
+     "pe_oi": 15634,
+     "pe_chg_oi": 347,
+     "pe_iv": 16.76,
+     "pe_bid": 775.15,
+     "pe_ask": 776.6
+    },
+    {
+     "strike": 63600,
+     "ce_ltp": 1380.5,
+     "ce_oi": 2312,
+     "ce_chg_oi": 58,
+     "ce_iv": 18.23,
+     "ce_bid": 1380.5,
+     "ce_ask": 1393.45,
+     "pe_ltp": 811.9,
+     "pe_oi": 3184,
+     "pe_chg_oi": 269,
+     "pe_iv": 16.68,
+     "pe_bid": 812.8,
+     "pe_ask": 815.35
+    },
+    {
+     "strike": 63700,
+     "ce_ltp": 1324.25,
+     "ce_oi": 1995,
+     "ce_chg_oi": 296,
+     "ce_iv": 17.98,
+     "ce_bid": 1325.25,
+     "ce_ask": 1331.1,
+     "pe_ltp": 856.45,
+     "pe_oi": 3249,
+     "pe_chg_oi": 185,
+     "pe_iv": 16.62,
+     "pe_bid": 854,
+     "pe_ask": 855.7
+    },
+    {
+     "strike": 63800,
+     "ce_ltp": 1272.1,
+     "ce_oi": 3878,
+     "ce_chg_oi": 1166,
+     "ce_iv": 17.95,
+     "ce_bid": 1269.85,
+     "ce_ask": 1274,
+     "pe_ltp": 899.95,
+     "pe_oi": 4023,
+     "pe_chg_oi": 711,
+     "pe_iv": 16.61,
+     "pe_bid": 894.7,
+     "pe_ask": 897.6
+    },
+    {
+     "strike": 63900,
+     "ce_ltp": 1217.8,
+     "ce_oi": 4923,
+     "ce_chg_oi": 2006,
+     "ce_iv": 17.94,
+     "ce_bid": 1214.3,
+     "ce_ask": 1218.65,
+     "pe_ltp": 940,
+     "pe_oi": 3801,
+     "pe_chg_oi": 815,
+     "pe_iv": 16.53,
+     "pe_bid": 936.8,
+     "pe_ask": 939.85
+    },
+    {
+     "strike": 64000,
+     "ce_ltp": 1160.85,
+     "ce_oi": 31975,
+     "ce_chg_oi": 4777,
+     "ce_iv": 17.84,
+     "ce_bid": 1160.2,
+     "ce_ask": 1163.7,
+     "pe_ltp": 983.8,
+     "pe_oi": 28481,
+     "pe_chg_oi": 664,
+     "pe_iv": 16.46,
+     "pe_bid": 981.15,
+     "pe_ask": 983.95
+    },
+    {
+     "strike": 64100,
+     "ce_ltp": 1106.55,
+     "ce_oi": 4802,
+     "ce_chg_oi": 1321,
+     "ce_iv": 17.75,
+     "ce_bid": 1105.1,
+     "ce_ask": 1108.4,
+     "pe_ltp": 1031.8,
+     "pe_oi": 2948,
+     "pe_chg_oi": 485,
+     "pe_iv": 16.35,
+     "pe_bid": 1027.6,
+     "pe_ask": 1030.7
+    },
+    {
+     "strike": 64200,
+     "ce_ltp": 1051.8,
+     "ce_oi": 7151,
+     "ce_chg_oi": 1874,
+     "ce_iv": 17.68,
+     "ce_bid": 1052.15,
+     "ce_ask": 1055.15,
+     "pe_ltp": 1080.6,
+     "pe_oi": 4794,
+     "pe_chg_oi": -731,
+     "pe_iv": 16.33,
+     "pe_bid": 1076.6,
+     "pe_ask": 1078.15
+    },
+    {
+     "strike": 64300,
+     "ce_ltp": 1004.9,
+     "ce_oi": 5093,
+     "ce_chg_oi": 327,
+     "ce_iv": 17.65,
+     "ce_bid": 1002.95,
+     "ce_ask": 1006,
+     "pe_ltp": 1127.95,
+     "pe_oi": 3175,
+     "pe_chg_oi": 200,
+     "pe_iv": 16.31,
+     "pe_bid": 1124.55,
+     "pe_ask": 1127.75
+    },
+    {
+     "strike": 64400,
+     "ce_ltp": 957.15,
+     "ce_oi": 4473,
+     "ce_chg_oi": 174,
+     "ce_iv": 17.53,
+     "ce_bid": 955.05,
+     "ce_ask": 957.45,
+     "pe_ltp": 1176.05,
+     "pe_oi": 2666,
+     "pe_chg_oi": -431,
+     "pe_iv": 16.16,
+     "pe_bid": 1175.15,
+     "pe_ask": 1178.9
+    },
+    {
+     "strike": 64500,
+     "ce_ltp": 902.95,
+     "ce_oi": 15862,
+     "ce_chg_oi": 173,
+     "ce_iv": 17.49,
+     "ce_bid": 906.45,
+     "ce_ask": 908.4,
+     "pe_ltp": 1232.2,
+     "pe_oi": 9021,
+     "pe_chg_oi": -3160,
+     "pe_iv": 16.15,
+     "pe_bid": 1225.7,
+     "pe_ask": 1227.45
+    },
+    {
+     "strike": 64600,
+     "ce_ltp": 864.1,
+     "ce_oi": 4184,
+     "ce_chg_oi": 52,
+     "ce_iv": 17.49,
+     "ce_bid": 862.55,
+     "ce_ask": 865.15,
+     "pe_ltp": 1275.45,
+     "pe_oi": 2520,
+     "pe_chg_oi": -184,
+     "pe_iv": 16.03,
+     "pe_bid": 1280.3,
+     "pe_ask": 1285.4
+    },
+    {
+     "strike": 64700,
+     "ce_ltp": 820.55,
+     "ce_oi": 2688,
+     "ce_chg_oi": 53,
+     "ce_iv": 17.43,
+     "ce_bid": 819.3,
+     "ce_ask": 821.65,
+     "pe_ltp": 1323.85,
+     "pe_oi": 895,
+     "pe_chg_oi": -353,
+     "pe_iv": 15.86,
+     "pe_bid": 1334.65,
+     "pe_ask": 1341.1
+    },
+    {
+     "strike": 64800,
+     "ce_ltp": 777.6,
+     "ce_oi": 2296,
+     "ce_chg_oi": 81,
+     "ce_iv": 17.42,
+     "ce_bid": 775.5,
+     "ce_ask": 778.4,
+     "pe_ltp": 1392,
+     "pe_oi": 1611,
+     "pe_chg_oi": 848,
+     "pe_iv": 15.98,
+     "pe_bid": 1394.2,
+     "pe_ask": 1400.55
+    },
+    {
+     "strike": 64900,
+     "ce_ltp": 737.25,
+     "ce_oi": 2197,
+     "ce_chg_oi": 201,
+     "ce_iv": 17.3,
+     "ce_bid": 734.6,
+     "ce_ask": 737.75,
+     "pe_ltp": 1453.7,
+     "pe_oi": 398,
+     "pe_chg_oi": 20,
+     "pe_iv": 15.97,
+     "pe_bid": 1448.65,
+     "pe_ask": 1459.65
+    },
+    {
+     "strike": 65000,
+     "ce_ltp": 696.15,
+     "ce_oi": 42970,
+     "ce_chg_oi": 2647,
+     "ce_iv": 17.3,
+     "ce_bid": 696.3,
+     "ce_ask": 698.1,
+     "pe_ltp": 1512.1,
+     "pe_oi": 30654,
+     "pe_chg_oi": -575,
+     "pe_iv": 15.62,
+     "pe_bid": 1510.55,
+     "pe_ask": 1516.9
+    }
+   ],
+   "expiry": "29-Dec-2026"
+  }
+ },
  "plan": [
   {
    "index": "NIFTY",
    "strategy": "Bull Put Spread",
    "decision": "SKIP",
-   "spot": 25750.5,
+   "spot": 25748.25,
    "legs": [
     {
      "action": "SELL",
      "strike": 25450,
      "type": "PE",
      "est_premium": 23.8,
-     "live": 7.26,
-     "source": "estimate"
+     "live": 15.05,
+     "source": "NSE"
     },
     {
      "action": "BUY",
      "strike": 25300,
      "type": "PE",
      "est_premium": 7.3,
-     "live": 1.22,
-     "source": "estimate"
+     "live": 6.4,
+     "source": "NSE"
     }
    ],
    "entry_value": -16.5,
-   "value_now": -6.04,
-   "pnl_per_lot": 680,
-   "status": "TARGET",
-   "hint": "55% of the credit is in hand: book profit.",
-   "price_source": "estimate"
+   "value_now": -8.65,
+   "pnl_per_lot": 510,
+   "status": "WATCH",
+   "hint": "",
+   "price_source": "NSE"
   },
   {
    "index": "BANKNIFTY",
    "strategy": "Bull Put Spread",
    "decision": "SKIP",
-   "spot": 63860.55,
+   "spot": 63852.8,
    "legs": [
     {
      "action": "SELL",
      "strike": 61100,
      "type": "PE",
      "est_premium": 267.4,
-     "live": 298.15,
-     "source": "estimate"
+     "live": 217.15,
+     "source": "NSE"
     },
     {
      "action": "BUY",
      "strike": 59400,
      "type": "PE",
      "est_premium": 83.8,
-     "live": 94.33,
-     "source": "estimate"
+     "live": 86.85,
+     "source": "NSE"
     }
    ],
    "entry_value": -183.6,
-   "value_now": -203.82,
-   "pnl_per_lot": -607,
+   "value_now": -130.3,
+   "pnl_per_lot": 1599,
    "status": "WATCH",
    "hint": "",
-   "price_source": "estimate"
+   "price_source": "NSE"
   }
  ],
  "stocks": [
   {
    "symbol": "IDFCFIRSTB",
    "grade": "B",
-   "last": 82.94,
-   "chg_pct": -4.12,
+   "last": 82.97,
+   "chg_pct": -4.08,
    "entry": 86.5,
    "stop": 84.07,
    "t1": 90.15,
    "t2": 93.8,
    "status": "SL ZONE",
    "high": 86.85,
-   "low": 82.93
+   "low": 82.63
   },
   {
    "symbol": "BANKBARODA",
    "grade": "B",
-   "last": 289.7,
-   "chg_pct": 0.24,
+   "last": 289.65,
+   "chg_pct": 0.22,
    "entry": 289.0,
    "stop": 281.47,
    "t1": 300.29,
@@ -199,21 +1122,21 @@
   {
    "symbol": "HCLTECH",
    "grade": "B",
-   "last": 1508.5,
-   "chg_pct": 4.84,
+   "last": 1509.9,
+   "chg_pct": 4.94,
    "entry": 1438.8,
    "stop": 1395.91,
    "t1": 1503.13,
    "t2": 1567.47,
    "status": "T1 HIT",
-   "high": 1510.6,
+   "high": 1512.0,
    "low": 1456.3
   },
   {
    "symbol": "AXISBANK",
    "grade": "B",
-   "last": 1435.0,
-   "chg_pct": -0.55,
+   "last": 1433.3,
+   "chg_pct": -0.67,
    "entry": 1443.0,
    "stop": 1407.61,
    "t1": 1496.09,
@@ -225,8 +1148,8 @@
   {
    "symbol": "HINDUNILVR",
    "grade": "B",
-   "last": 2218.2,
-   "chg_pct": 0.51,
+   "last": 2218.1,
+   "chg_pct": 0.5,
    "entry": 2207.0,
    "stop": 2156.39,
    "t1": 2282.91,
@@ -238,8 +1161,8 @@
   {
    "symbol": "DRREDDY",
    "grade": "B",
-   "last": 1426.2,
-   "chg_pct": 3.08,
+   "last": 1424.9,
+   "chg_pct": 2.98,
    "entry": 1383.6,
    "stop": 1355.85,
    "t1": 1425.23,
@@ -251,8 +1174,8 @@
   {
    "symbol": "GAIL",
    "grade": "B",
-   "last": 197.03,
-   "chg_pct": 2.47,
+   "last": 196.98,
+   "chg_pct": 2.44,
    "entry": 192.28,
    "stop": 188.12,
    "t1": 198.52,
@@ -264,8 +1187,8 @@
   {
    "symbol": "ICICIBANK",
    "grade": "B",
-   "last": 1652.9,
-   "chg_pct": -0.61,
+   "last": 1652.1,
+   "chg_pct": -0.66,
    "entry": 1663.0,
    "stop": 1624.89,
    "t1": 1720.17,
@@ -275,7 +1198,7 @@
    "low": 1646.4
   }
  ],
- "paper_marks": 0,
+ "paper_marks": 2,
  "paper_today": [],
  "paper_open": [],
  "paper_open_adjusted": [],
