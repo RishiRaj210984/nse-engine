@@ -1,141 +1,149 @@
 {
- "generated_at": "2026-12-08T07:13:57.691066+05:30",
- "session": "2026-12-08",
- "stage": "final",
+ "generated_at": "2026-12-08T16:18:18.524765+05:30",
+ "session": "2026-12-09",
+ "stage": "preview",
  "expected_open": {
-  "gap_pct": 0.23,
-  "error_pct": 0.32,
-  "day_pct": 0.37,
-  "snapshot": "Tue 08 Dec 07:13 IST",
-  "stage": "final",
-  "tip": "Moderate gap up expected. Use limit orders only, and wait for 09:30.",
+  "gap_pct": 0.01,
+  "error_pct": 0.39,
+  "day_pct": 0.03,
+  "snapshot": "Tue 08 Dec 16:18 IST",
+  "stage": "preview",
+  "tip": "Flat open expected. Normal entry windows apply.",
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": -1.84
+    "move_pct": 0.0
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": -2.39
+    "move_pct": 0.0
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": -1.48
+    "move_pct": 0.0
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": -0.31
+    "move_pct": 0.0
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": -0.04
+    "move_pct": 0.0
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": -0.48
+    "move_pct": 0.0
    },
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": -1.71
+    "move_pct": 0.0
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": -2.02
+    "move_pct": 0.0
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 3.65
+    "move_pct": 0.0
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": -0.61
+    "move_pct": 0.0
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": -0.27
+    "move_pct": 0.0
    }
   ],
   "drivers": [
    {
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.0,
+    "contribution_pct": 0.012
+   },
+   {
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 14.43,
+    "contribution_pct": 0.011
+   },
+   {
     "feature": "es",
     "label": "S&P 500 futures",
-    "value": -1.84,
-    "contribution_pct": -0.549
+    "value": 0.0,
+    "contribution_pct": -0.006
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -2.39,
-    "contribution_pct": 0.373
-   },
-   {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": -0.61,
-    "contribution_pct": 0.235
-   },
-   {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": -0.27,
-    "contribution_pct": 0.162
+    "value": 0.0,
+    "contribution_pct": -0.004
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": -2.02,
-    "contribution_pct": 0.131
+    "value": 0.0,
+    "contribution_pct": 0.004
    },
    {
-    "feature": "n225",
-    "label": "Nikkei 225",
-    "value": -1.71,
-    "contribution_pct": -0.046
+    "feature": "inr",
+    "label": "USD/INR",
+    "value": 0.0,
+    "contribution_pct": -0.004
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.67,
-   "gap_sign_pct": 68.7,
-   "directional_calls": 148,
-   "directional_accuracy": 74.3
+   "gap_corr": 0.25,
+   "gap_sign_pct": 55.7,
+   "directional_calls": 47,
+   "directional_accuracy": 78.7
   }
  },
  "headline": "Market bias UP \u2014 favour buying dips",
  "bias": "BULLISH",
- "score": 78,
- "bias_track_record_pct": 73.5,
+ "score": 37,
+ "bias_track_record_pct": 75.6,
  "options": [
   {
    "index": "NIFTY",
-   "strategy": "Bull Call Spread",
-   "legs": "BUY 25900 CE + SELL 26000 CE",
-   "expiry": "2026-12-08",
+   "strategy": "Bull Put Spread",
+   "legs": "SELL 25500 PE + BUY 25250 PE",
+   "expiry": "2026-12-15",
    "lot_size": 65,
-   "entry": "Enter on dips that hold above 25,758 (EMA20 / S1 support zone)",
-   "target": "Exit spread near \u20b977.7 or NIFTY at 26,000",
-   "stop_loss": "Spread falls to \u20b922.1, or NIFTY closes below 25,596",
-   "max_loss": 2873,
-   "max_reward": 3627,
-   "reward_risk": 1.26,
+   "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,500",
+   "target": "Buy back at \u20b914.0 (keep ~55% of credit), else hold to expiry Tue 15 Dec",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,022 per lot)",
+   "max_loss": 14228,
+   "max_reward": 2022,
+   "reward_risk": 0.14,
    "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. Expiry day: a trade opened today can't be tested on NSE's closing prices, and the earlier model test lost money on expiry-day entries.",
-   "enter_at": "09:45\u201311:00 IST",
-   "exit_by": "15:00 IST same day if no target",
-   "setup_stats": null,
+   "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (55.4% wins, avg \u20b9-343 per lot over 112 trades). A good-looking slice is not trusted on its own.",
+   "enter_at": "10:15 IST, after the first hour",
+   "exit_by": "target / stop, else expiry 2026-12-15",
+   "setup_stats": {
+    "trades": 112,
+    "win_pct": 55.4,
+    "avg_pnl": -343,
+    "worst": -9210,
+    "best": 3650,
+    "total": -38422,
+    "sample": "days the model called BULLISH"
+   },
    "test": null,
-   "money_needed": 45671,
+   "money_needed": 56466,
    "money_basis": "margin for the sold options (estimate)"
   },
   {
@@ -145,26 +153,26 @@
    "expiry": "2026-12-29",
    "lot_size": 30,
    "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,300",
-   "target": "Buy back at \u20b979.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,271 per lot)",
-   "max_loss": 42729,
-   "max_reward": 5271,
-   "reward_risk": 0.12,
+   "target": "Buy back at \u20b981.5 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,436 per lot)",
+   "max_loss": 42564,
+   "max_reward": 5436,
+   "reward_risk": 0.13,
    "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (67.2% wins, avg \u20b9-157 per lot over 125 trades). A good-looking slice is not trusted on its own.",
+   "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (67.7% wins, avg \u20b9-109 per lot over 124 trades). A good-looking slice is not trusted on its own.",
    "enter_at": "10:15 IST, after the first hour",
    "exit_by": "target / stop, else expiry 2026-12-29",
    "setup_stats": {
-    "trades": 125,
-    "win_pct": 67.2,
-    "avg_pnl": -157,
+    "trades": 124,
+    "win_pct": 67.7,
+    "avg_pnl": -109,
     "worst": -14563,
     "best": 4611,
-    "total": -19667,
+    "total": -13576,
     "sample": "days the model called BULLISH"
    },
    "test": null,
-   "money_needed": 105759,
+   "money_needed": 105693,
    "money_basis": "margin for the sold options (estimate)"
   }
  ],
@@ -172,67 +180,15 @@
   {
    "symbol": "TECHM",
    "grade": "B",
-   "action": "BUY TECHM near \u20b9963.05 (skip if it opens above \u20b91,006.39) \u00b7 SL \u20b9926.93 \u00b7 T1 \u20b91,006.39 \u00b7 T2 \u20b91,049.74 \u00b7 Qty 2 for \u20b910k @1% risk",
-   "entry": 963.05,
+   "action": "BUY TECHM near \u20b9958.45 (skip if it opens above \u20b91,002.90) \u00b7 SL \u20b9921.41 \u00b7 T1 \u20b91,002.90 \u00b7 T2 \u20b91,047.35 \u00b7 Qty 2 for \u20b910k @1% risk",
+   "entry": 958.45,
    "enter_at": "09:30\u201310:30 IST, only above the 15-min opening high",
    "exit_by": "day 2, 15:15 IST",
-   "stop": 926.93,
-   "t1": 1006.39,
-   "t2": 1049.74,
+   "stop": 921.41,
+   "t1": 1002.9,
+   "t2": 1047.35,
    "win_prob": 52.1,
-   "vol_badge": "2.5x Vol Surge"
-  },
-  {
-   "symbol": "DIXON",
-   "grade": "B",
-   "action": "BUY DIXON near \u20b913,477.00 (skip if it opens above \u20b914,184.19) \u00b7 SL \u20b912,887.67 \u00b7 T1 \u20b914,184.19 \u00b7 T2 \u20b914,891.39",
-   "entry": 13477.0,
-   "enter_at": "09:30\u201310:30 IST, only above the 15-min opening high",
-   "exit_by": "day 2, 15:15 IST",
-   "stop": 12887.67,
-   "t1": 14184.19,
-   "t2": 14891.39,
-   "win_prob": 52.1,
-   "vol_badge": "2.1x Vol Surge"
-  },
-  {
-   "symbol": "WIPRO",
-   "grade": "B",
-   "action": "BUY WIPRO near \u20b9200.90 (skip if it opens above \u20b9208.88) \u00b7 SL \u20b9194.25 \u00b7 T1 \u20b9208.88 \u00b7 T2 \u20b9216.86 \u00b7 Qty 15 for \u20b910k @1% risk",
-   "entry": 200.9,
-   "enter_at": "09:30\u201310:30 IST, only above the 15-min opening high",
-   "exit_by": "day 2, 15:15 IST",
-   "stop": 194.25,
-   "t1": 208.88,
-   "t2": 216.86,
-   "win_prob": 52.1,
-   "vol_badge": "1.8x Vol Surge"
-  },
-  {
-   "symbol": "PERSISTENT",
-   "grade": "B",
-   "action": "BUY PERSISTENT near \u20b96,401.00 (skip if it opens above \u20b96,677.72) \u00b7 SL \u20b96,170.40 \u00b7 T1 \u20b96,677.72 \u00b7 T2 \u20b96,954.44",
-   "entry": 6401.0,
-   "enter_at": "09:30\u201310:30 IST, only above the 15-min opening high",
-   "exit_by": "day 2, 15:15 IST",
-   "stop": 6170.4,
-   "t1": 6677.72,
-   "t2": 6954.44,
-   "win_prob": 52.1,
-   "vol_badge": "1.8x Vol Surge"
-  },
-  {
-   "symbol": "TCS",
-   "grade": "B",
-   "action": "BUY TCS near \u20b92,664.60 (skip if it opens above \u20b92,783.05) \u00b7 SL \u20b92,565.89 \u00b7 T1 \u20b92,783.05 \u00b7 T2 \u20b92,901.51 \u00b7 Qty 1 for \u20b910k @1% risk",
-   "entry": 2664.6,
-   "enter_at": "09:30\u201310:30 IST, only above the 15-min opening high",
-   "exit_by": "day 2, 15:15 IST",
-   "stop": 2565.89,
-   "t1": 2783.05,
-   "t2": 2901.51,
-   "win_prob": 52.1,
-   "vol_badge": "1.7x Vol Surge"
+   "vol_badge": "2.6x Vol Surge"
   }
  ],
  "stock_options": [
@@ -241,131 +197,30 @@
    "kind": "CE",
    "side": "BUY",
    "grade": "B",
-   "trigger": 963.05,
-   "stop": 926.93,
-   "t1": 1006.39,
+   "trigger": 958.45,
+   "stop": 921.41,
+   "t1": 1002.9,
    "lot": 1200,
    "strike": 960.0,
-   "premium": 35700,
+   "premium": 29340,
    "tiers": {
     "5K": {
-     "strike": 1070.0,
-     "premium": 4320
+     "strike": 1050.0,
+     "premium": 4920
     },
     "10K": {
-     "strike": 1030.0,
-     "premium": 9336
+     "strike": 1020.0,
+     "premium": 8964
     },
     "15K": {
-     "strike": 1010.0,
-     "premium": 13980
-    }
-   }
-  },
-  {
-   "symbol": "DIXON",
-   "kind": "CE",
-   "side": "BUY",
-   "grade": "B",
-   "trigger": 13477.0,
-   "stop": 12887.67,
-   "t1": 14184.19,
-   "lot": 50,
-   "strike": 13500.0,
-   "premium": 22966,
-   "tiers": {
-    "5K": {
-     "strike": 15000.0,
-     "premium": 4010
-    },
-    "10K": {
-     "strike": 14500.0,
-     "premium": 7481
-    },
-    "15K": {
-     "strike": 14000.0,
-     "premium": 13452
-    }
-   }
-  },
-  {
-   "symbol": "WIPRO",
-   "kind": "CE",
-   "side": "BUY",
-   "grade": "B",
-   "trigger": 200.9,
-   "stop": 194.25,
-   "t1": 208.88,
-   "lot": 3000,
-   "strike": 200.0,
-   "premium": 21000,
-   "tiers": {
-    "5K": null,
-    "10K": {
-     "strike": 210.0,
-     "premium": 9180
-    },
-    "15K": {
-     "strike": 205.0,
-     "premium": 13860
-    }
-   }
-  },
-  {
-   "symbol": "PERSISTENT",
-   "kind": "CE",
-   "side": "BUY",
-   "grade": "B",
-   "trigger": 6401.0,
-   "stop": 6170.4,
-   "t1": 6677.72,
-   "lot": 125,
-   "strike": 6400.0,
-   "premium": 27944,
-   "tiers": {
-    "5K": {
-     "strike": 7200.0,
-     "premium": 3365
-    },
-    "10K": {
-     "strike": 6900.0,
-     "premium": 7856
-    },
-    "15K": {
-     "strike": 6700.0,
-     "premium": 13260
-    }
-   }
-  },
-  {
-   "symbol": "TCS",
-   "kind": "CE",
-   "side": "BUY",
-   "grade": "B",
-   "trigger": 2664.6,
-   "stop": 2565.89,
-   "t1": 2783.05,
-   "lot": 225,
-   "strike": 2660.0,
-   "premium": 17932,
-   "tiers": {
-    "5K": {
-     "strike": 2860.0,
-     "premium": 4410
-    },
-    "10K": {
-     "strike": 2760.0,
-     "premium": 9180
-    },
-    "15K": {
-     "strike": 2700.0,
-     "premium": 13939
+     "strike": 1000.0,
+     "premium": 13476
     }
    }
   }
  ],
  "capital": 15000,
- "momentum_money": 4601,
+ "momentum_money": 13200,
  "put_gate_open": false,
  "market_gate_open": true,
  "events": [],
@@ -373,94 +228,94 @@
  "no_trade_reason": null,
  "timeline": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "07:45",
    "end": "09:00",
    "kind": "prep",
    "title": "Read the final plan",
    "do": "The ~07:15 run is final (US close, Dow and US futures, Europe, Asia open). Read the expected open, bias and trades. Set price alerts at each entry and stop-loss.",
-   "when": "Tue 08 Dec \u00b7 07:45\u201309:00"
+   "when": "Wed 09 Dec \u00b7 07:45\u201309:00"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "09:00",
    "end": "09:15",
    "kind": "wait",
    "title": "Pre-open",
    "do": "Place no market orders. Note where your stocks are indicated to open.",
-   "when": "Tue 08 Dec \u00b7 09:00\u201309:15"
+   "when": "Wed 09 Dec \u00b7 09:00\u201309:15"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "09:15",
    "end": "09:30",
    "kind": "wait",
    "title": "Wait",
    "do": "Opening 15 min is the most volatile. Cancel any stock that opens above its T1 or below its SL.",
-   "when": "Tue 08 Dec \u00b7 09:15\u201309:30"
+   "when": "Wed 09 Dec \u00b7 09:15\u201309:30"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "09:30",
    "end": "10:30",
    "kind": "act",
    "title": "Stock buy window",
    "do": "Buy only if price is holding above the entry and the 15-min opening high. Place the SL order immediately.",
-   "when": "Tue 08 Dec \u00b7 09:30\u201310:30"
+   "when": "Wed 09 Dec \u00b7 09:30\u201310:30"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "09:45",
    "end": "11:00",
    "kind": "act",
    "title": "Options window",
    "do": "Spreads / ATM buys only if the index respects the support/resistance shown. Iron condor / fly only after 10:00 with the index inside the range.",
-   "when": "Tue 08 Dec \u00b7 09:45\u201311:00"
+   "when": "Wed 09 Dec \u00b7 09:45\u201311:00"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "11:30",
    "end": "14:30",
    "kind": "manage",
    "title": "Manage only",
    "do": "No new stock entries. If it did not trigger, skip it. Keep stop-loss orders in place.",
-   "when": "Tue 08 Dec \u00b7 11:30\u201314:30"
+   "when": "Wed 09 Dec \u00b7 11:30\u201314:30"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "14:30",
    "end": "15:00",
    "kind": "exit",
    "title": "Option buyers exit",
    "do": "Exit option buys by 15:00 if target not hit (time decay). Spreads/condors: hold only if still inside the plan.",
-   "when": "Tue 08 Dec \u00b7 14:30\u201315:00"
+   "when": "Wed 09 Dec \u00b7 14:30\u201315:00"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "start": "16:30",
    "end": "17:00",
    "kind": "review",
    "title": "Review",
    "do": "The engine grades today's plan. Check the Results tab: what worked, what the gap was.",
-   "when": "Tue 08 Dec \u00b7 16:30\u201317:00"
+   "when": "Wed 09 Dec \u00b7 16:30\u201317:00"
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "start": "09:15",
    "end": "15:15",
    "kind": "exit",
    "title": "Day 2: exit by 15:15",
    "do": "Book half at T1, trail SL to entry. Exit everything still open by 15:15 (this is a 1\u20132 day setup).",
-   "when": "Wed 09 Dec \u00b7 09:15\u201315:15"
+   "when": "Thu 10 Dec \u00b7 09:15\u201315:15"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-15",
    "start": "14:30",
    "end": "15:30",
    "kind": "exit",
    "title": "Expiry day",
    "do": "Do not hold short options into the last hour of expiry day.",
-   "when": "Expiry 2026-12-08"
+   "when": "Expiry 2026-12-15"
   }
  ],
  "golden_rules": [
