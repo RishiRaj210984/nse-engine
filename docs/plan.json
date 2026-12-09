@@ -1,178 +1,255 @@
 {
- "generated_at": "2026-12-09T00:07:56.052436+05:30",
+ "generated_at": "2026-12-09T07:13:59.006497+05:30",
  "session": "2026-12-09",
- "stage": "preview",
+ "stage": "final",
  "expected_open": {
-  "gap_pct": 0.36,
-  "error_pct": 0.34,
-  "day_pct": 0.24,
-  "snapshot": "Wed 09 Dec 00:07 IST",
-  "stage": "preview",
-  "tip": "Moderate gap up expected. Use limit orders only, and wait for 09:30.",
+  "gap_pct": 0.0,
+  "error_pct": 0.32,
+  "day_pct": -0.07,
+  "snapshot": "Wed 09 Dec 07:13 IST",
+  "stage": "final",
+  "tip": "Flat open expected. Normal entry windows apply.",
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": -0.57
+    "move_pct": -0.17
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": -0.38
+    "move_pct": -0.06
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": -0.48
+    "move_pct": 0.28
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": -0.64
+    "move_pct": -0.19
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": -0.4
+    "move_pct": -0.17
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": -0.55
+    "move_pct": -0.58
    },
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": 0.71
+    "move_pct": -1.09
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": -2.01
+    "move_pct": -0.06
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 0.01
+    "move_pct": -0.78
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.1
+    "move_pct": 0.0
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": -0.2
+    "move_pct": 0.0
    }
   ],
   "drivers": [
    {
     "feature": "es",
     "label": "S&P 500 futures",
-    "value": -0.57,
-    "contribution_pct": -0.197
-   },
-   {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -2.01,
-    "contribution_pct": 0.164
+    "value": -0.17,
+    "contribution_pct": -0.07
    },
    {
     "feature": "n225",
     "label": "Nikkei 225",
-    "value": 0.71,
-    "contribution_pct": 0.148
+    "value": -1.09,
+    "contribution_pct": -0.026
    },
    {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": -0.2,
-    "contribution_pct": 0.108
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 14.96,
+    "contribution_pct": 0.021
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.38,
-    "contribution_pct": 0.066
+    "value": -0.06,
+    "contribution_pct": 0.018
    },
    {
     "feature": "dax",
     "label": "DAX (Germany)",
-    "value": -0.64,
-    "contribution_pct": -0.059
+    "value": -0.19,
+    "contribution_pct": -0.015
+   },
+   {
+    "feature": "gold",
+    "label": "Gold",
+    "value": -0.78,
+    "contribution_pct": -0.015
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.53,
-   "gap_sign_pct": 69.7,
-   "directional_calls": 119,
-   "directional_accuracy": 72.3
+   "gap_corr": 0.67,
+   "gap_sign_pct": 69.3,
+   "directional_calls": 152,
+   "directional_accuracy": 74.3
   }
  },
- "headline": "Market bias UP \u2014 favour buying dips",
- "bias": "BULLISH",
- "score": 65,
- "bias_track_record_pct": 70.5,
+ "headline": "Market bias SIDEWAYS \u2014 favour hedged premium selling",
+ "bias": "RANGEBOUND",
+ "score": 25,
+ "bias_track_record_pct": 74.5,
  "options": [
   {
    "index": "NIFTY",
-   "strategy": "Bull Put Spread",
-   "legs": "SELL 25500 PE + BUY 25250 PE",
+   "strategy": "Iron Condor",
+   "legs": "SELL 26400 CE + BUY 26650 CE + SELL 25500 PE + BUY 25250 PE",
    "expiry": "2026-12-15",
    "lot_size": 65,
-   "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,500",
-   "target": "Buy back at \u20b914.0 (keep ~55% of credit), else hold to expiry Tue 15 Dec",
-   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,022 per lot)",
-   "max_loss": 14228,
-   "max_reward": 2022,
-   "reward_risk": 0.14,
+   "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,500 and 26,400",
+   "target": "Buy back at \u20b929.7 (keep ~55% of credit), else hold to expiry Tue 15 Dec",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,284 per lot)",
+   "max_loss": 11966,
+   "max_reward": 4284,
+   "reward_risk": 0.36,
    "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (55.4% wins, avg \u20b9-343 per lot over 112 trades). A good-looking slice is not trusted on its own.",
+   "decision_reason": "No tested structure qualifies for today. 6 days before: this setup lost money historically (68.8% wins, avg \u20b9-608 per lot over 32 trades).",
    "enter_at": "10:15 IST, after the first hour",
    "exit_by": "target / stop, else expiry 2026-12-15",
    "setup_stats": {
-    "trades": 112,
-    "win_pct": 55.4,
-    "avg_pnl": -343,
-    "worst": -9210,
-    "best": 3650,
-    "total": -38422,
-    "sample": "days the model called BULLISH"
+    "trades": 32,
+    "win_pct": 68.8,
+    "avg_pnl": -608,
+    "worst": -9903,
+    "best": 4111,
+    "total": -19474,
+    "sample": "days the model called SIDEWAYS, current expiry schedule",
+    "allowed": false,
+    "halves": [
+     53,
+     -1271
+    ],
+    "unsteady": false,
+    "marginal": false,
+    "quiet_first_hour": {
+     "trades": 19,
+     "win_pct": 73.7,
+     "avg_pnl": -463,
+     "worst": -9903,
+     "best": 4111,
+     "total": -8811
+    },
+    "trending_first_hour": {
+     "trades": 12,
+     "win_pct": 58.3,
+     "avg_pnl": -1008,
+     "worst": -6396,
+     "best": 2635,
+     "total": -12106
+    }
    },
-   "test": null,
-   "money_needed": 56466,
+   "test": {
+    "wing": 150,
+    "legs": [
+     {
+      "action": "SELL",
+      "strike": 26400,
+      "type": "CE",
+      "est_premium": 57.1
+     },
+     {
+      "action": "BUY",
+      "strike": 26550,
+      "type": "CE",
+      "est_premium": 33.1
+     },
+     {
+      "action": "SELL",
+      "strike": 25500,
+      "type": "PE",
+      "est_premium": 48.5
+     },
+     {
+      "action": "BUY",
+      "strike": 25350,
+      "type": "PE",
+      "est_premium": 26.8
+     }
+    ],
+    "net_premium": 45.7,
+    "max_loss": 6780,
+    "max_reward": 2970
+   },
+   "money_needed": 90182,
    "money_basis": "margin for the sold options (estimate)"
   },
   {
    "index": "BANKNIFTY",
-   "strategy": "Bull Put Spread",
-   "legs": "SELL 61300 PE + BUY 59700 PE",
+   "strategy": "Iron Condor",
+   "legs": "SELL 67000 CE + BUY 68600 CE + SELL 61300 PE + BUY 59700 PE",
    "expiry": "2026-12-29",
    "lot_size": 30,
-   "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,300",
-   "target": "Buy back at \u20b981.5 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b95,430 per lot)",
-   "max_loss": 42570,
-   "max_reward": 5430,
-   "reward_risk": 0.13,
-   "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (67.7% wins, avg \u20b9-109 per lot over 124 trades). A good-looking slice is not trusted on its own.",
+   "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 61,300 and 67,000",
+   "target": "Buy back at \u20b9187.6 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b912,507 per lot)",
+   "max_loss": 35493,
+   "max_reward": 12507,
+   "reward_risk": 0.35,
+   "decision": "CAUTION",
+   "decision_reason": "2+ weeks before: barely positive historically (71.4% wins, avg \u20b986 per lot over 70 trades). Too thin an edge after model error; half size or skip.",
    "enter_at": "10:15 IST, after the first hour",
    "exit_by": "target / stop, else expiry 2026-12-29",
    "setup_stats": {
-    "trades": 124,
-    "win_pct": 67.7,
-    "avg_pnl": -109,
-    "worst": -14563,
-    "best": 4611,
-    "total": -13576,
-    "sample": "days the model called BULLISH"
+    "trades": 70,
+    "win_pct": 71.4,
+    "avg_pnl": 86,
+    "worst": -15557,
+    "best": 8275,
+    "total": 6068,
+    "sample": "days the model called SIDEWAYS, current expiry schedule",
+    "allowed": false,
+    "halves": [
+     -235,
+     409
+    ],
+    "unsteady": false,
+    "marginal": true,
+    "quiet_first_hour": {
+     "trades": 37,
+     "win_pct": 67.6,
+     "avg_pnl": -405,
+     "worst": -15557,
+     "best": 6368,
+     "total": -14986
+    },
+    "trending_first_hour": {
+     "trades": 31,
+     "win_pct": 74.2,
+     "avg_pnl": 453,
+     "worst": -14571,
+     "best": 8275,
+     "total": 14053
+    }
    },
    "test": null,
-   "money_needed": 105693,
+   "money_needed": 144187,
    "money_basis": "margin for the sold options (estimate)"
   }
  ],
