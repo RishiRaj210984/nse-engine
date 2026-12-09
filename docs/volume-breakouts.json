@@ -1,155 +1,51 @@
 {
- "generated_at": "2026-12-09T07:13:51.682424+05:30",
+ "generated_at": "2026-12-09T16:18:24.281089+05:30",
  "market_open": false,
  "volume_projected": false,
  "bias": {
-  "label": "RANGEBOUND",
-  "score": 25
+  "label": "BULLISH",
+  "score": 49
  },
  "rules": {
-  "vol_mult": 1.5,
+  "vol_mult": 2.0,
   "rsi_lo": 55,
   "rsi_hi": 65,
   "near_high_pct": 2.0,
   "sl_atr": 1.25,
   "t1_atr": 1.5,
   "t2_atr": 3.0,
-  "max_day_chg": 7.0,
+  "max_day_chg": 5.0,
   "regime_gate": 1
  },
  "market_gate_open": true,
  "model": {
-  "version": 61,
-  "updated": "2026-12-08T16:17:55.064166+05:30",
+  "version": 62,
+  "updated": "2026-12-09T16:17:54.844533+05:30",
   "ranker_on": false,
-  "samples": 2744,
-  "live_samples": 623,
-  "base_win_rate": 0.5212,
-  "expectancy_r": 0.123,
-  "holdout_auc": 0.453,
-  "note": "news_weight 0.326\u21920.32; ranker OFF: no out-of-sample edge, using rule stats only"
+  "samples": 2758,
+  "live_samples": 637,
+  "base_win_rate": 0.5437,
+  "expectancy_r": 0.116,
+  "holdout_auc": 0.445,
+  "note": "vol_mult 1.5\u21922.0; news_weight 0.32\u21920.315; max_day_chg 7.0\u21925.0; ranker OFF: no out-of-sample edge, using rule stats only"
  },
- "candidates": [
-  {
-   "symbol": "TECHM",
-   "name": "Tech Mahindra",
-   "bar_date": "2026-12-08",
-   "cmp": 958.45,
-   "day_chg": -0.48,
-   "vol_ratio": 2.53,
-   "vol_badge": "2.5x Vol Surge",
-   "volume_projected": false,
-   "rsi": 63.4,
-   "ema20": 909.32,
-   "ema50": 871.78,
-   "high20": 964.0,
-   "dist_high_pct": 0.58,
-   "atr": 29.63,
-   "checks": {
-    "volume": true,
-    "momentum": true,
-    "trend": true,
-    "breakout": true
-   },
-   "checks_passed": 4,
-   "passed": true,
-   "entry": 958.45,
-   "stop": 921.41,
-   "t1": 1002.9,
-   "t2": 1047.35,
-   "pivots": {
-    "P": 947.4,
-    "R1": 971.0,
-    "S1": 934.85,
-    "R2": 983.55,
-    "S2": 911.25
-   },
-   "risk_per_share": 37.04,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": 0.9293679168984633,
-    "rsi": 63.437040361531295,
-    "dist_high_pct": 0.5757261410788335,
-    "ext_ema20": 5.40326020915054,
-    "atr_pct": 3.0919548356338566,
-    "day_chg": -0.47764787407459375,
-    "ret5": 3.677861143816452,
-    "rs20": 1.075814745475534,
-    "bias_score": 25.0,
-    "news_sent": 0.358,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.42348801359447885,
-   "r2_a": 0.8469760271889616,
-   "news": [
-    {
-     "title": "Tech Mahindra Limited (TECHM.BO) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96Y1d3cXl6RHlPV2NaX3h6OGRSOXlfY2xBeUN4SXhIMUgxcDhKSlJxZ2pEM2ZFN21JRE01RkxWZnAybVJ4cHRRSXREd0NFVjFRRmZJXzVqTQ?oc=5",
-     "published": "Tue, 08 Dec 2026 11:35:08 GMT",
-     "sentiment": -0.226
-    },
-    {
-     "title": "Tech Mahindra Share Price - Live NSE: TECHM Stock Price & Chart",
-     "source": "Upstox",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QQm0zbE8ydTFJNzV3VTNXX2FIRnA0WmI2czZ1UWE1a2k2Mi01a2dzZnBpaGEwSHo2Q0ticnJxSGQ0YWpTMzRRbjF0aDhkaG9oRTdSeGlEbERSWTlrVEVFdTdGSXR4ckZKSm4tZA?oc=5",
-     "published": "Mon, 07 Dec 2026 22:06:02 GMT",
-     "sentiment": 0.296
-    },
-    {
-     "title": "Why IT Stocks are up Today: Nifty IT Surges Nearly 3% in Early Trade as Infosys, Tech Mahindra, TCS, and HCL Tech Lead Gains",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xZkg2X1RvR0tJNi1USDhsckpJZmZxUDQ5V0kwY2stRlN6T0daSXhoaU93UDBjVjFOSXNkNkhhMmtCY1BrbTZVTnhRQ2V6YVNOeF9aVFRFUFAta0VPSVRrOEdUbkhmd1lZb003UGxKQUUzLTZGWnBHbw?oc=5",
-     "published": "Tue, 08 Dec 2026 11:07:07 GMT",
-     "sentiment": 0.772
-    },
-    {
-     "title": "Tech Mahindra stock rating: Brokerages eye AI-led growth, margin expansion after 20% rally this year",
-     "source": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZjZUMzVIQUJYSXM2aEFuUVNtYzVPV0t4RF8xWTBHT1JHX0tGZnpEZy1vRkdYM3B2Szg3bEF1bXJfZGE1cGpDLTBMQzJfT0FfS0ZkdkRyNmxNVjh1c0ZobmFCMFVjbjRsRU9iWWVxLThVM0JxUVd6Z2FMTVVDanp0bHVMRFVfMVV2dk0xeVBKQ3lLb0YxN2N4a055V3doUUs1YktjdXVVX1EwanA2VzRMeThMZjFlb19JU2dLRllFNzFPUXRGX252cWJwa3VzRHFfYV9wWWxSeDFzcTZKRlozdm5rXzNKN1RzRzQ0cmVmWWpKaUhJ0gH6AUFVX3lxTE9iRldWYm95c1d1R3hfMHR6S3IwY2ZpWm1FWlZDRC10Z3NxS3JXTGpLdWxaR1VtUXQxQml4R0J2dzIxLUtPcHZGWE12RWs2WEl0TmJtZjluOEhpdmx4d1YzTl8wQ0ZzWXVoeTAtd285RkNDUGRKQm01YUROV3RpV3dJN2lCT0R0WlZJM0JqblBFMVNKXzd4bkk0a28xcWx5Y3F1S005U3piSHhIZHBCekxDcS1zTi1iUHdtVmgyc3NSakl1Sm9MTS1MRTlGMmZuMl9PSmJGa2haT0tvdENmbTVWRVhOaVNmNUFVY1VUeVJGOUJrMDF6YkpkU0E?oc=5",
-     "published": "Tue, 08 Dec 2026 03:34:28 GMT",
-     "sentiment": 0.637
-    },
-    {
-     "title": "Tech Mahindra stock rating: Brokerages eye AI-led growth, margin expansion after 20% rally this year",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFBSZGV1Q0xkUjh4WF9KYThjMm9mX09hNUZNQzdndDhBNE1NckNUeUp0aXJoVXZVcV8xUWRaN0luWlFfSXFvSURaRTZVMjJPSWtKalpUaXJ2LTFjZWZEelY5VDh1aEs1bmdVRGE5MDNUcFBCRlhVTjZ5LTVnUmtma1o3aXNKRHQtcnRQZmFuM1RvXzhXRGxtc1FldmMzN0pXX3JHa2lrRXJqamIxRmc3RjRkUVhRTVpyd3k3c0M3OERiVnhreGJXc3IxWl95MjEzUnZHT2VYUG56a0xUUUlDYzBRRWpDekNtTGd3eUJkZFFpQQ?oc=5",
-     "published": "Tue, 08 Dec 2026 03:34:00 GMT",
-     "sentiment": 0.637
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.358,
-    "count": 8,
-    "label": "POSITIVE"
-   },
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY TECHM near \u20b9958.45 (skip if it opens above \u20b91,002.90) \u00b7 SL \u20b9921.41 \u00b7 T1 \u20b91,002.90 \u00b7 T2 \u20b91,047.35 \u00b7 Qty 2 for \u20b910k @1% risk"
-  }
- ],
+ "candidates": [],
  "near_misses": [
   {
    "symbol": "HCLTECH",
    "name": "HCL Technologies",
-   "bar_date": "2026-12-08",
-   "cmp": 1555.0,
-   "day_chg": 2.84,
-   "vol_ratio": 1.79,
-   "vol_badge": "1.8x Vol Surge",
+   "bar_date": "2026-12-09",
+   "cmp": 1604.6,
+   "day_chg": 3.19,
+   "vol_ratio": 2.26,
+   "vol_badge": "2.3x Vol Surge",
    "volume_projected": false,
-   "rsi": 69.6,
-   "ema20": 1421.86,
-   "ema50": 1374.46,
-   "high20": 1558.8,
-   "dist_high_pct": 0.24,
-   "atr": 47.38,
+   "rsi": 73.1,
+   "ema20": 1439.26,
+   "ema50": 1383.49,
+   "high20": 1604.8,
+   "dist_high_pct": 0.01,
+   "atr": 48.61,
    "checks": {
     "volume": true,
     "momentum": false,
@@ -158,44 +54,44 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 1555.0,
-   "stop": 1495.77,
-   "t1": 1626.08,
-   "t2": 1697.15,
+   "entry": 1604.6,
+   "stop": 1543.83,
+   "t1": 1677.52,
+   "t2": 1750.44,
    "pivots": {
-    "P": 1533.0,
-    "R1": 1580.8,
-    "S1": 1507.2,
-    "R2": 1606.6,
-    "S2": 1459.4
+    "P": 1583.2,
+    "R1": 1626.2,
+    "S1": 1561.6,
+    "R2": 1647.8,
+    "S2": 1518.6
    },
-   "risk_per_share": 59.23,
+   "risk_per_share": 60.77,
    "rr_t1": 1.2,
    "rr_t2": 2.4,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 0.5813022542322666,
-    "rsi": 69.56526144965167,
-    "dist_high_pct": 0.24377726456248106,
-    "ext_ema20": 9.364156529876189,
-    "atr_pct": 3.047261743979919,
-    "day_chg": 2.8439153439153486,
-    "ret5": 8.468193811488046,
-    "rs20": 4.370500406013189,
-    "bias_score": 25.0,
-    "news_sent": 0.305,
+    "log_vol_ratio": 0.8161722665245886,
+    "rsi": 73.12913986442558,
+    "dist_high_pct": 0.01246717572906355,
+    "ext_ema20": 11.487884293802985,
+    "atr_pct": 3.0297010470279866,
+    "day_chg": 3.1897090408963047,
+    "ret5": 15.025087855622754,
+    "rs20": 10.375818320641716,
+    "bias_score": 49.0,
+    "news_sent": 0.162,
     "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
+    "mkt_ret20": 3.668245331521569
    },
-   "r1_a": 0.5444770179050279,
-   "r2_a": 1.0889540358100558,
+   "r1_a": 0.44431230222668655,
+   "r2_a": 0.8886246044533684,
    "news": [
     {
-     "title": "Why IT Stocks are up Today: Nifty IT Surges Nearly 3% in Early Trade as Infosys, Tech Mahindra, TCS, and HCL Tech Lead Gains",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xZkg2X1RvR0tJNi1USDhsckpJZmZxUDQ5V0kwY2stRlN6T0daSXhoaU93UDBjVjFOSXNkNkhhMmtCY1BrbTZVTnhRQ2V6YVNOeF9aVFRFUFAta0VPSVRrOEdUbkhmd1lZb003UGxKQUUzLTZGWnBHbw?oc=5",
-     "published": "Tue, 08 Dec 2026 11:07:07 GMT",
-     "sentiment": 0.772
+     "title": "HCL Technologies Share Price Rises 2.16% on Valuation",
+     "source": "Univest",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2RLbzFabE5ScXBqWnBiUFZjR0tQa1VtSmFFR0ZJVWI1YW8zSHVsTUs2SmFlSC11RklkeHhjMDRfRVZUNzlXRkN2RjRNNjcxaWZiZkJOYXFNYUJhUDljRDBuSGRCZnVhMmJDNGZyUmd4ZFRnaDZ3WUZDeFhWUDJycjlabw?oc=5",
+     "published": "Tue, 08 Dec 2026 23:50:55 GMT",
+     "sentiment": 0.296
     },
     {
      "title": "HCL Technologies Share Price - Live NSE: HCLTECH Stock Price & Chart",
@@ -205,203 +101,18 @@
      "sentiment": 0.296
     },
     {
-     "title": "Top Gainers & Losers Today, December 8, 2026 at 3:30 PM IST",
-     "source": "HDFC Sky",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhU3RuRjZNUldESHgwbURXbEVPQzl1S09XSnNFMmdnSGFIOVg2MjQzRmxJT1RheHpzNTRoZHYtT1FjNU43NXFYQmtaNm54SzU5OFlCa2dTa2FtM2VBWTAxcjczSmItTl8wSlNLeUd5MEgwNnp2eW92LTF3?oc=5",
-     "published": "Tue, 08 Dec 2026 10:23:13 GMT",
-     "sentiment": -0.382
-    },
-    {
-     "title": "HCL Technologies Limited outpaces TCS in IT rally, gains 5.09%",
-     "source": "Multibagg AI",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzZqZmlWWTZ0ZmstWGNDV3JIWkpabmVlRU94VmM2UmhnTXREbTFjWFNXVUtvbFRnUVJiWnQyTmt1OXA1c04wdlpTbExkak1aWGd3bkwySkUtd0FYY2lfN0xjaVQ3Vmp4aEZBT2hzQk9WSDZhTHM2ZW9mVE8wUy1ITXhsT3ZZd0VGMlV4SWJBc2VWV1JwQU80aTBHX0FBN09WY2l0bA?oc=5",
-     "published": "Tue, 08 Dec 2026 03:00:40 GMT",
-     "sentiment": 0.44
-    },
-    {
-     "title": "HCL Technologies signs Rs 14,257 crore AI data center deal in Odisha",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbnduYUxvSFV4aHhvVTR0V3RlTG5oUTAzSjBSd0VLMnlxa1JRTklNWWh4a2lxb2xKU3QyLWRjNnZzWVVhTEdWWE9uS2JyZEdiTG93VXhjdm03UDlobkpxSjA4aGhSREhxdk03ZktQVHFsQWx3Rm5pOUtLcUlpX0VMSmplYmRFQXhnZG9kSDNaQUJOWHFzSkZwSWd0ZWlaTmttdDRBbGZPNTE4eFd1WUVSNjhZRF96emlmcFpVV04xTklPMUstVndQT2dRSmJKcVNtczR6RWRZX2h0NWd0Vm5qbVlvYjdXWDdjNmEta3BOeW01QlhpbThmQjJfSE1rRS1Yb0JOTWM0T3RnS1A0SzNrUnlGQXBRcE41dGpGQ3VxdDRPQQ?oc=5",
-     "published": "Tue, 08 Dec 2026 01:15:16 GMT",
-     "sentiment": 0.0
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.305,
-    "count": 8,
-    "label": "POSITIVE"
-   },
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY HCLTECH near \u20b91,555.00 (skip if it opens above \u20b91,626.08) \u00b7 SL \u20b91,495.77 \u00b7 T1 \u20b91,626.08 \u00b7 T2 \u20b91,697.15 \u00b7 Qty 1 for \u20b910k @1% risk"
-  },
-  {
-   "symbol": "HEROMOTOCO",
-   "name": "Hero MotoCorp",
-   "bar_date": "2026-12-08",
-   "cmp": 5575.0,
-   "day_chg": 2.95,
-   "vol_ratio": 1.73,
-   "vol_badge": "1.7x Vol Surge",
-   "volume_projected": false,
-   "rsi": 56.3,
-   "ema20": 5463.74,
-   "ema50": 5380.24,
-   "high20": 5848.0,
-   "dist_high_pct": 4.67,
-   "atr": 160.43,
-   "checks": {
-    "volume": true,
-    "momentum": true,
-    "trend": true,
-    "breakout": false
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 5575.0,
-   "stop": 5374.47,
-   "t1": 5815.64,
-   "t2": 6056.28,
-   "pivots": {
-    "P": 5534.83,
-    "R1": 5639.17,
-    "S1": 5470.67,
-    "R2": 5703.33,
-    "S2": 5366.33
-   },
-   "risk_per_share": 200.53,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": 0.5494797035848455,
-    "rsi": 56.34290122817093,
-    "dist_high_pct": 4.668262653898768,
-    "ext_ema20": 2.036289547579684,
-    "atr_pct": 2.8776209676393907,
-    "day_chg": 2.9547553093259404,
-    "ret5": 2.2935779816513735,
-    "rs20": -2.4909961576645934,
-    "bias_score": 25.0,
-    "news_sent": 0.575,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.39997331557750726,
-   "r2_a": 0.7999466311550202,
-   "news": [
-    {
-     "title": "Hero MotoCorp Share Price Rise Streak After Latest Trade",
-     "source": "Univest",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd215ZEVzMlpQRVhQUk5GZmR5VjJ6VDBQRjNjUGxENU5mNnpwZGhlaXNHRmZuTEViaFU1ZmJRS2NfVnpyUEVVUlVIcXZmcTZLeWxoODVCUmUwTlI2a01neEhtNlhvMGVNVl9qRzNMeDNEN2w0a0tIN0FtN3R2SXpGY0dKUnp2Tjg?oc=5",
-     "published": "Tue, 08 Dec 2026 05:03:00 GMT",
-     "sentiment": 0.7
-    },
-    {
-     "title": "Two-Wheeler Retail Sales Surge 28% In November; Hero MotoCorp Leads Market",
-     "source": "ACKO Drive",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDdjbXZYSXVHUU45VDBucWh3MUVBUThPR3JvbmtGM002ZFRNNEVSWGRuR0VCS1VNbG51angyaWJfVGpqNUh5enlGYS1NZjhfZWxCcUd3UzI3LUlzcGY0bnRXYlV3MkpZc0RKYS1XalMyT2lJTlBmSEVRdmlHTlhNVWZNWDcwVWRmbEl6T243RWpyWEJBdEUyMndJZ1FJakVEeWNn?oc=5",
-     "published": "Mon, 07 Dec 2026 14:55:35 GMT",
-     "sentiment": 0.751
-    },
-    {
-     "title": "Top 10 2W Brands Nov 2026 - Hero, Honda, TVS, Bajaj, Yamaha, Suzuki",
-     "source": "Gaadiwaadi.com",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2VoSXg0RWtnQXo3eDhPcjFteWxwVGF1a1NYYzBxaWZGdnc1RlE3b09IUTRaYU5GNnNaRnVGWFpncm5BTURlMmV2OGNKSWt2LWJHbjNrczNTYk5rU08tSGF6ZlkzZW1tUjJuZzRnOWpoazJ0czZMUk5wcFd3N01CX1JmLVp1QW9ZTllQMdIBjAFBVV95cUxPV2VoSXg0RWtnQXo3eDhPcjFteWxwVGF1a1NYYzBxaWZGdnc1RlE3b09IUTRaYU5GNnNaRnVGWFpncm5BTURlMmV2OGNKSWt2LWJHbjNrczNTYk5rU08tSGF6ZlkzZW1tUjJuZzRnOWpoazJ0czZMUk5wcFd3N01CX1JmLVp1QW9ZTllQMQ?oc=5",
-     "published": "Tue, 08 Dec 2026 06:26:19 GMT",
-     "sentiment": 0.66
-    },
-    {
-     "title": "Ola Electric Share Price Falls Over 5% After Friday's 18% Rally as EV Market Share Concerns Persist",
+     "title": "Why IT Stocks are up Today: Nifty IT Surges Nearly 3% in Early Trade as Infosys, Tech Mahindra, TCS, and HCL Tech Lead Gains",
      "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTZlLWF2OC02TndyZE1xMkNqMWJicl9hN3ZxbF9wY1gzSURyWnpzV2dvLTRxUWpZenVmcGcyazBRaG5qMk1oaVVCYjFXcnJQQUc2cW5nM3N3Y2R3SnZERmpkUUNDVFRmazZkemp3dklNN3NCSkZJc0pjdzc5TXduQTdVaEFpZ1NQekJ2b2d3M1M1UXlrdndySUpnbW5XblBTVTBYYnk5OXlLNVFWUDNJT085VEs3aGM?oc=5",
-     "published": "Mon, 07 Dec 2026 10:46:31 GMT",
-     "sentiment": 0.586
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xZkg2X1RvR0tJNi1USDhsckpJZmZxUDQ5V0kwY2stRlN6T0daSXhoaU93UDBjVjFOSXNkNkhhMmtCY1BrbTZVTnhRQ2V6YVNOeF9aVFRFUFAta0VPSVRrOEdUbkhmd1lZb003UGxKQUUzLTZGWnBHbw?oc=5",
+     "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+     "sentiment": 0.772
     },
     {
-     "title": "MP man buys Hero Karizma ZMR for Rs 1.11 lakh from Sapna Sangeet automobiles in 2014, claims pre-sale re",
-     "source": "The Times of India",
-     "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPamdPcW9Qb3ZONmREdUI4b1RuRFVDNnU0ek84OGtFbFZLc2FDRGFyTkZDSkhWY0FWUkxFVnNPVENlMDZhendmWVI2RWJzdkF1Z1ZBZUFkcVozbUtWYlFkU09kUzlXa0l0YVdXNWVfcFM5UDdvQldCU3VkbEE4VEZuWERfNGpZTUxDb2xabWRHdkJheFhkTUwzelNNNFBBSlBsQ2RfMFJZV1JIV1VGLVpBbkVhYVN0QkhjZVhJOW1QdWhjVEdTMGxGQzR3X1R3b193RGNlVmpsOFpoMVFRTHczNHJSZmN0RHFEQnpIbWswNTVXbThITDNNUDhRSTZWNTdVUGxGZlJ6N2QxdmtsSGlJd1lGeFlqa1ZXbmRZZEhROFhEVW1LS0g3VC1pUjl1d0hrOWhMME5iVFVQMlc2Ti1KWmlWX0lTN2xiVkx1WURackNobkNobG9PWkc0UVAyN1JmcVJCaU5UTkFoVnVDeHZ5VGNqUjZ5OVBDSlpmVllGaHo3N1VOM3BYYXl4ZnFYVDRJWDBkMXZRTVQ1VE3SAZsDQVVfeXFMT2pnT3FvUG92TjZkRHVCOG9UbkRVQzZ1NHpPODhrRWxWS3NhQ0Rhck5GQ0pIVmNBVlJMRVZzT1RDZTA2YXp3ZllSNkVic3ZBdWdWQWVBZHFaM21LVmJRZFNPZFM5V2tJdGFXVzVlX3BTOVA3b0JXQlN1ZGxBOFRGblhEXzRqWU1MQ29sWm1kR3ZCYXhYZE1MM3pTTTRQQUpQbENkXzBSWVdSSFdVRi1aQW5FYWFTdEJIY2VYSTltUHVoY1RHUzBsRkM0d19Ud29fd0RjZVZqbDhaaDFRUUx3MzRyUmZjdERxREJ6SG1rMDU1V204SEwzTVA4UUk2VjU3VVBsRmZSejdkMXZrbEhpSXdZRnhZamtWV25kWWRIUThYRFVtS0tIN1QtaVI5dXdIazloTDBOYlRVUDJXNk4tSlppVl9JUzdsYlZMdVlEWnJDaG5DaGxvT1pHNFFQMjdSZnFSQmlOVE5BaFZ1Q3h2eVRjalI2eTlQQ0paZlZZRmh6NzdVTjNwWGF5eGZxWFQ0SVgwZDF2UU1UNVRN?oc=5",
-     "published": "Tue, 08 Dec 2026 08:30:00 GMT",
-     "sentiment": 0.557
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.575,
-    "count": 8,
-    "label": "POSITIVE"
-   },
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY HEROMOTOCO near \u20b95,575.00 (skip if it opens above \u20b95,815.64) \u00b7 SL \u20b95,374.47 \u00b7 T1 \u20b95,815.64 \u00b7 T2 \u20b96,056.28"
-  },
-  {
-   "symbol": "TITAN",
-   "name": "Titan Company",
-   "bar_date": "2026-12-08",
-   "cmp": 4828.7,
-   "day_chg": 3.43,
-   "vol_ratio": 1.69,
-   "vol_badge": "1.7x Vol Surge",
-   "volume_projected": false,
-   "rsi": 58.4,
-   "ema20": 4687.31,
-   "ema50": 4684.32,
-   "high20": 5056.6,
-   "dist_high_pct": 4.51,
-   "atr": 122.23,
-   "checks": {
-    "volume": true,
-    "momentum": true,
-    "trend": true,
-    "breakout": false
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 4828.7,
-   "stop": 4675.92,
-   "t1": 5012.04,
-   "t2": 5195.38,
-   "pivots": {
-    "P": 4777.3,
-    "R1": 4893.4,
-    "S1": 4712.6,
-    "R2": 4958.1,
-    "S2": 4596.5
-   },
-   "risk_per_share": 152.78,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": 0.5228633486075122,
-    "rsi": 58.438584917301405,
-    "dist_high_pct": 4.506982819580346,
-    "ext_ema20": 3.01654056236067,
-    "atr_pct": 2.531228053202313,
-    "day_chg": 3.4337267802565963,
-    "ret5": 2.5201698513800386,
-    "rs20": -7.041610705097934,
-    "bias_score": 25.0,
-    "news_sent": 0.399,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.5293498342669856,
-   "r2_a": 1.0586996685339638,
-   "news": [
-    {
-     "title": "Titan gains 4%, Kalyan Jewellers nears 52-week high; here's why",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzB2dEZqQzhEdi1nSHdwYU0xNzlUT2N3MW9EMDNNbVVkWVBuOVB4b1pmR2F2UTdDVjdHNDdVMXlTbFU3eGk5U1U3NkFpbV9lal9HV25RNjFpRjN6U2VkRmtRUXNJRFdzZmlocGFOMld1ejFzVTNJWkhsY3ktbm5GNHk5a3J6RVd5VDBhT1BlbHlVSHNMUElYUF9DSGhLMDdFQlRrdDNISHNRd0dQdkhVSURnS0pVempYN0wyNTJ3NWVhQzlYWEHSAcsBQVVfeXFMTklkRDd1T0d2RXQyTUJQNkgtRTFuQzFxT0FtRGZkZjFIeFI0dHZRMzNrYlhwQnQyXzB5S1ZIZENfdm9IbmVZeV81VWtQMWNVLTlYOVh5ZzhQZ0VWTURIcUtFdl82YmxOWXVRZkI4OEtMbHVUWk0weERpc1lGclVHUl9yUmtkMmhOOTBPcjJnRGZSYTZ1ekwxWVpnLXlnaHJCQ2xMbElsMjNUYnVwMVhWQlpXbjBNX2RteDI2VFduR2otakZzQVdiZy1OTU0?oc=5",
-     "published": "Tue, 08 Dec 2026 08:27:17 GMT",
-     "sentiment": 0.296
+     "title": "Aurobindo Pharma, HCL Tech, Acutaas shares: Top 3 stocks to buy on 8 Dec;check expected returns, stop loss, target price",
+     "source": "Livemint",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdkZzYWhvRUthOGt6NHFpM0JNWjBCZFpEdmF6ZERHb0xXbDAtUnVsYW45TGI1cHg5MFVQcFpDRWtTMWRyaWNwWFRjTTN4MnQzMm9OaWdud1lHWGREZmI2YS1Ra0tzdUxVQXQ0Z3ZsN1o1aU02X3Z1TmNJOU5hSUxnSm9VdzZoamdGN1Y2dFN0RWlNbHg3c0NNNkhpQmFVdHFuTHBPRFR5WXFSY1VTVFhQUG14dXZVNXo5LXVSZ2tsSURKWU8zVGNjcHR5VTdLMk9paFdQMFZ5WUd1NkU0Ny1iMF9Oc1NIVjRwNWp5Z1BHcG93V2FUN0pWeXA3UVBra0l4SDFEVHdUazh6YUl1SHo1QUtvZ9IBmAJBVV95cUxNNzVBc2ZQUUFVRGZLd2ZqanNsaGIxZXRRNXItcVJ0SzVBUzIzVmJ1TUtyOWVhb0hCV2FsMEkxOHdlT18xNmNIUE1TME13RmN4WVZKMnJ2N3lrdU9jZzZET1RiSWpwN2d5WDZRc0JHMG9ncWlvVW1SaDcyQ2NwdUtiS0VQNk9kbV9EeE56c3F5bHE1dVNiOWFIWUtwOXBNNktrWEhHS0ZmNVNVZkpUZy03SGR6bHVKX0Y0X1Fya1ZQa1JTWFhNN1phc3NjYmFSYkdHTjZaaEtMZmJWWDZPS2lIQWZIMU0tVmoxaDJNT1NkM0o1b1BlTWRKRU45cEE0Q281MDJSWlN2bG9HRDdJWlZaNnRBbVFmOFM0?oc=5",
+     "published": "Tue, 08 Dec 2026 01:51:32 GMT",
+     "sentiment": -0.128
     },
     {
      "title": "Top Gainers & Losers Today, December 8, 2026 at 3:30 PM IST",
@@ -409,56 +120,35 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhU3RuRjZNUldESHgwbURXbEVPQzl1S09XSnNFMmdnSGFIOVg2MjQzRmxJT1RheHpzNTRoZHYtT1FjNU43NXFYQmtaNm54SzU5OFlCa2dTa2FtM2VBWTAxcjczSmItTl8wSlNLeUd5MEgwNnp2eW92LTF3?oc=5",
      "published": "Tue, 08 Dec 2026 10:23:13 GMT",
      "sentiment": -0.382
-    },
-    {
-     "title": "Why Jewellery Stocks Are Rising Today: Rs 3,300 Gold Surge, Wedding Demand, Titan Tops Nifty, Kalyan Up 3.5%",
-     "source": "NiftyTrader",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85WlhVbklsWkxZcG1FYmhLYVBsVktKeHM2UjI3SUxhT2JoRkJTNEZpcWp2Y1Q3N3d3M2QxQnhCdGJpSTY1MkpzT1c4dFM1bnQwQk8zekY1azBINm9NRmw2U2RabUdSbHFCeWhkblVPVlQ2ZjJQV0UyQVJvaWF0Zw?oc=5",
-     "published": "Tue, 08 Dec 2026 09:55:01 GMT",
-     "sentiment": 0.807
-    },
-    {
-     "title": "Titan, Kalyan among other jewellery shares gain up to 4% amid wedding season, rising gold prices",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ2hwOGRXcGhnaE9KVk5IQm1KQllRUDJIVTJCamZsc3UwZ0dSZUpGcDBzS05TY1BONnBURVFjd3BWR0V6LVV0dUNuak5HczFjMzZidTFmMzUzb1c0cnZxYUk4Nm9pSWktU2J1Vm9OQmRaNk01N3l5X1NodnVoLW9nT2x2U3hrU3RhcTkwQW9RR0lWRGJ3bjJsWGZtcHVUb3JNal9FMndiaFViVHV4d2tJckJNak1OSGdzTGJqaTlTWTVESkNnYWcwalJqT0JwX3hzT2NXRkhZNV9qWngtRjhmSUs2bkg0UmdhdFNDdg?oc=5",
-     "published": "Tue, 08 Dec 2026 07:26:00 GMT",
-     "sentiment": 0.681
-    },
-    {
-     "title": "Kalyan Jewellers Share Price Climbs Towards 52-Week High as Wedding Jewellery Demand Picks Up",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVEJZS2RCMFhwclQteWtZNEFIZTN5NEw1S2MwSE5zbkZiXzc4eC1pRUVPaWgzTkpiWElvV1R5THV6ZDFiOERyQzk5ZXRhXzVXWmk3bVpmMTZldjZHMVBpWEhmNnJFSEhnUnRsNHJwQUkyd1lUaGM2V1NzMElzWGhfcWFPR1E3Sm13cVE5V1d0b1dPcjBzbjczc3BuVFpqWHFIMTdaYURnUnN4WmlYLXlQT0U3OVlJS3lURFA5Um5sZE9DdXF0dlE5R2p1OA?oc=5",
-     "published": "Tue, 08 Dec 2026 10:37:00 GMT",
-     "sentiment": 0.178
     }
    ],
    "news_sentiment": {
-    "score": 0.399,
+    "score": 0.162,
     "count": 8,
     "label": "POSITIVE"
    },
-   "win_prob": 52.1,
+   "win_prob": 54.4,
    "expected_r": 0.12,
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY TITAN near \u20b94,828.70 (skip if it opens above \u20b95,012.04) \u00b7 SL \u20b94,675.92 \u00b7 T1 \u20b95,012.04 \u00b7 T2 \u20b95,195.38"
+   "action": "BUY HCLTECH near \u20b91,604.60 (skip if it opens above \u20b91,677.52) \u00b7 SL \u20b91,543.83 \u00b7 T1 \u20b91,677.52 \u00b7 T2 \u20b91,750.44 \u00b7 Qty 1 for \u20b910k @1% risk"
   },
   {
-   "symbol": "DIXON",
-   "name": "Dixon Technologies",
-   "bar_date": "2026-12-08",
-   "cmp": 13666.0,
-   "day_chg": 1.4,
-   "vol_ratio": 1.24,
-   "vol_badge": "1.2x Vol Surge",
+   "symbol": "TECHM",
+   "name": "Tech Mahindra",
+   "bar_date": "2026-12-09",
+   "cmp": 962.25,
+   "day_chg": 0.4,
+   "vol_ratio": 1.75,
+   "vol_badge": "1.7x Vol Surge",
    "volume_projected": false,
-   "rsi": 60.7,
-   "ema20": 13015.23,
-   "ema50": 12900.18,
-   "high20": 13812.0,
-   "dist_high_pct": 1.06,
-   "atr": 463.43,
+   "rsi": 64.1,
+   "ema20": 914.36,
+   "ema50": 875.33,
+   "high20": 972.8,
+   "dist_high_pct": 1.08,
+   "atr": 29.57,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -467,101 +157,101 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 13666.0,
-   "stop": 13086.71,
-   "t1": 14361.14,
-   "t2": 15056.29,
+   "entry": 962.25,
+   "stop": 925.29,
+   "t1": 1006.6,
+   "t2": 1050.95,
    "pivots": {
-    "P": 13643.67,
-    "R1": 13834.33,
-    "S1": 13475.33,
-    "R2": 14002.67,
-    "S2": 13284.67
+    "P": 959.72,
+    "R1": 975.33,
+    "S1": 946.63,
+    "R2": 988.42,
+    "S2": 931.02
    },
-   "risk_per_share": 579.29,
+   "risk_per_share": 36.96,
    "rr_t1": 1.2,
    "rr_t2": 2.4,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 0.21785570517858102,
-    "rsi": 60.71224764424135,
-    "dist_high_pct": 1.0570518389805965,
-    "ext_ema20": 5.000090210968988,
-    "atr_pct": 3.3911144315045556,
-    "day_chg": 1.4023892557690987,
-    "ret5": 2.7518796992481276,
-    "rs20": 4.629933849357526,
-    "bias_score": 25.0,
-    "news_sent": 0.147,
+    "log_vol_ratio": 0.556840482753729,
+    "rsi": 64.06043838285612,
+    "dist_high_pct": 1.0844971140371762,
+    "ext_ema20": 5.237722512425957,
+    "atr_pct": 3.0728052438163544,
+    "day_chg": 0.3964721941229321,
+    "ret5": 6.1500275785990155,
+    "rs20": 2.9522532834368898,
+    "bias_score": 49.0,
+    "news_sent": 0.397,
     "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
+    "mkt_ret20": 3.668245331521569
    },
-   "r1_a": 0.3632338065163584,
-   "r2_a": 0.7264676130327207,
+   "r1_a": 0.44248183988216494,
+   "r2_a": 0.8849636797643338,
    "news": [
     {
-     "title": "Dixon Technologies Q1 Results: Revenue at \u20b9156B, Net Profit Surges to \u20b96.6B",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDNtR3RHMm92R3RJWG5mMXVyWm8xMkhpVEFKbTBycG9EelpENUVQczd2WlJlWkNmcFpxMGdzc21CbGNpMWR5Ri1FWi1NYVhFYnNRdG5ONzZpV0J0cGUzV01lbGpGTXVtckxxVDhrQzZIdUFzMVpIeUNNajhaX2x3cGVDOHlDcGNFOWdCUkNrTWJaWk4xTXJFN1FEUFhwdmJobUZ1UWxBUzgyV1hmV1ZBaXY0cGF2STFxWjlTd25xNA?oc=5",
-     "published": "Tue, 08 Dec 2026 02:15:18 GMT",
-     "sentiment": 0.586
+     "title": "Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnRMNDJvdHozNHlhMDdUSWRFN1JxeDJ0UGJneGJIRU5Hd3RJYWdLejBKd3cxWXlBQkMwWGdoSFJ1eUpZMkdXTFpsa2RtUkdLdzQ5UGZwbTRESTFkczFWWmJlSnlnc1d0WjF5UnFobWRBcy1tcHEzV183RlljNDFGV2RicVlqZEx0SkdQV2F3dkNCbG9qNmEtemEyOW1Icmw0R29ZR3l2VE9aZkliSHdSR2FudEl3Z2hTN3dNMWtVM3ZXb0llQ1ZET2hOR0hsVHVhekpN0gHYAUFVX3lxTE9zZWpoUUxoQmd0TXM0eTdqcDBVSHJvSVh0dHB0VUZXUGtLejJwbzlrVjk1Y2xPNUFMNExCR2JCa25DYjhVWTlQOHRGd2xaN2d3SVdpNHVXMTI5NHZWakxKalk3VV9OV1dma1pmcFpJR2tLaXlDaU1QUThRUE9iWHpqV3o3alBUUmE3cXlJcXpxVmh6YVBObkxPUWc5aWJHU09YQmwtVzc2dXBRR3pIckNYQ1RVWDJZN0cxNnVFZmUwT05tV0F1d3dQRFhJN3YxMk5LWFJrY1lFUA?oc=5",
+     "published": "Wed, 09 Dec 2026 09:15:27 GMT",
+     "sentiment": 0.649
     },
     {
-     "title": "Dixon Technologies Share Price Today with Sector Context",
-     "source": "Univest",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2pvdnBuVDBpb1Z0Y2daQndCa0V6cWlGWlJsdGd3akdYWkZLSWc4UGJLOFVJU0J3THVHSkREUzJIX1RDcjE5Z2JYNDAtbUpYX3d0bkIwN3k0dUF1YjlLNVhuVnR4TG1tS1prdmpZS1JSTUZCUXJZbjR1Sk1UNHlReTJQYVNxTjY2WUUwVzl3?oc=5",
-     "published": "Mon, 07 Dec 2026 09:42:08 GMT",
+     "title": "Tech Mahindra Share Price - Live NSE: TECHM Stock Price & Chart",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QQm0zbE8ydTFJNzV3VTNXX2FIRnA0WmI2czZ1UWE1a2k2Mi01a2dzZnBpaGEwSHo2Q0ticnJxSGQ0YWpTMzRRbjF0aDhkaG9oRTdSeGlEbERSWTlrVEVFdTdGSXR4ckZKSm4tZA?oc=5",
+     "published": "Tue, 08 Dec 2026 06:04:02 GMT",
      "sentiment": 0.296
     },
     {
-     "title": "Dixon Technologies (India) Ltd (DIXON) Financials: Income Statement, Balance Sheet and Cash Flow",
-     "source": "TechGraph",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXNmNZQVFnaVhlVTRPWnNJS1diSlNoZUdVcEMwZXliQkJYeEJTUkRfaWJ2UDJFMm9VR083Q0JXeVZ5anNsS2VjdmNGWlI5d1dlRXhPRFNITVFSRmphNVZ5d2pnS3hNby1ZUG1CeA?oc=5",
-     "published": "Mon, 07 Dec 2026 00:34:43 GMT",
-     "sentiment": 0.0
+     "title": "Tech Mahindra Limited (TECHM.BO) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96Y1d3cXl6RHlPV2NaX3h6OGRSOXlfY2xBeUN4SXhIMUgxcDhKSlJxZ2pEM2ZFN21JRE01RkxWZnAybVJ4cHRRSXREd0NFVjFRRmZJXzVqTQ?oc=5",
+     "published": "Tue, 08 Dec 2026 11:35:08 GMT",
+     "sentiment": -0.226
     },
     {
-     "title": "11,476 Call Contracts on Dixon Technologies Signal Near-Term Upside Ahead of December Expiry",
-     "source": "MarketsMojo",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONG1ZdExUcl9JdEdDZzdLUVlwN24yclpNeHBDdHlUaEx3Y1ZsczI4NkFVNTV5VEJWb2JnalgwSVJIZnpMaENnQ1JSamFNR3pxUkVheEI2WmJlam52REE5RXNNazZrTkJrcHdPRENZVm5RbWJSMlJYbVc2SzZMakhqQ1Z3SFlsZlNXU2p6WWN1QnUwSUJMN25md2ZPV0hNem50X2lrYmJhbl9SN3cxdXdRU0g5TXhHUDJFSW54emQtUE51dzBKLV9DcWY0V05JcnFENHc?oc=5",
-     "published": "Tue, 08 Dec 2026 15:19:57 GMT",
-     "sentiment": 0.0
+     "title": "Tech Mahindra stock rating: Brokerages eye AI-led growth, margin expansion after 20% rally this year",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFBSZGV1Q0xkUjh4WF9KYThjMm9mX09hNUZNQzdndDhBNE1NckNUeUp0aXJoVXZVcV8xUWRaN0luWlFfSXFvSURaRTZVMjJPSWtKalpUaXJ2LTFjZWZEelY5VDh1aEs1bmdVRGE5MDNUcFBCRlhVTjZ5LTVnUmtma1o3aXNKRHQtcnRQZmFuM1RvXzhXRGxtc1FldmMzN0pXX3JHa2lrRXJqamIxRmc3RjRkUVhRTVpyd3k3c0M3OERiVnhreGJXc3IxWl95MjEzUnZHT2VYUG56a0xUUUlDYzBRRWpDekNtTGd3eUJkZFFpQQ?oc=5",
+     "published": "Tue, 08 Dec 2026 03:34:00 GMT",
+     "sentiment": 0.637
     },
     {
-     "title": "Buy Dixon Technologies; target of Rs 16,400: Emkay Global Financial",
-     "source": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMzQ5Z0NLcHpiRWV2bDNqVzBNbWRsZTJsTW1PeHI4S203SnJWZEV5MG1hWklXcUVLcGRPT3AzSDNqTWFMQjZmcDNESkI3SUdTM1VNVWdnVlFmYS1iVDVad3pGVzBXRW5Odm1fYm5XLUlIY1BkdHRuajNsczBGMThaMW1EMno4Z211bnhJTk5TSjJqc3NpYlgyN0hjSXc4c012WERoOVRqdW9mcUhvN2VHRllod2ZEeWtidFljNk9tMzBOUFlJcEdhc1ZpWnBqWUJz0gHQAUFVX3lxTE0zNDlnQ0twemJFZXZsM2pXME1tZGxlMmxNbU94cjhLbTdKclZkRXkwbWFaSVdxRUtwZE9PcDNIM2pNYUxCNmZwM0RKQjdJR1MzVU1VZ2dWUWZhLWJUNVp3ekZXMFdFbk52bV9iblctSUhjUGR0dG5qM2xzMEYxOFoxbUQyejhnbXVueElOTlNKMmpzc2liWDI3SGNJdzhzTXZYRGg5VGp1b2ZxSG83ZUdGWWh3ZkR5a2J0WWM2T20zME5QWUlwR2FzVmlacGpZQnM?oc=5",
-     "published": "Mon, 07 Dec 2026 04:51:00 GMT",
-     "sentiment": 0.0
+     "title": "Tech Mahindra Shares Hit Record High as IT Stocks Rally",
+     "source": "Equitypandit",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzNfVEpqb2VQMDVROFJmWndzdVVJUUN3cDdDVVU3T1VRbDc4MnVjOXlmOTJHWVI2eVpBSktqYXpJbTNPNkxxTXZ4SE1QdTcxczNUME1iejlHU3FXM0pRbnJ4c0RDN1pFZElmek1EZzdqYlo4dHBhcnBuUlY1d2t6MnhNZmREZFVucl91Wlp3?oc=5",
+     "published": "Mon, 07 Dec 2026 09:39:05 GMT",
+     "sentiment": 0.7
     }
    ],
    "news_sentiment": {
-    "score": 0.147,
+    "score": 0.397,
     "count": 8,
     "label": "POSITIVE"
    },
-   "win_prob": 52.1,
+   "win_prob": 54.4,
    "expected_r": 0.12,
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY DIXON near \u20b913,666.00 (skip if it opens above \u20b914,361.14) \u00b7 SL \u20b913,086.71 \u00b7 T1 \u20b914,361.14 \u00b7 T2 \u20b915,056.29"
+   "action": "BUY TECHM near \u20b9962.25 (skip if it opens above \u20b91,006.60) \u00b7 SL \u20b9925.29 \u00b7 T1 \u20b91,006.60 \u00b7 T2 \u20b91,050.95 \u00b7 Qty 2 for \u20b910k @1% risk"
   },
   {
-   "symbol": "TCS",
-   "name": "Tata Consultancy Services",
-   "bar_date": "2026-12-08",
-   "cmp": 2667.1,
-   "day_chg": 0.09,
-   "vol_ratio": 1.06,
+   "symbol": "JSWSTEEL",
+   "name": "JSW Steel",
+   "bar_date": "2026-12-09",
+   "cmp": 1358.6,
+   "day_chg": 0.39,
+   "vol_ratio": 1.09,
    "vol_badge": "1.1x Vol Surge",
    "volume_projected": false,
-   "rsi": 64.4,
-   "ema20": 2526.0,
-   "ema50": 2433.07,
-   "high20": 2702.8,
-   "dist_high_pct": 1.32,
-   "atr": 80.03,
+   "rsi": 61.8,
+   "ema20": 1325.03,
+   "ema50": 1302.09,
+   "high20": 1366.7,
+   "dist_high_pct": 0.59,
+   "atr": 27.98,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -570,410 +260,101 @@
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 2667.1,
-   "stop": 2567.07,
-   "t1": 2787.14,
-   "t2": 2907.18,
+   "entry": 1358.6,
+   "stop": 1323.63,
+   "t1": 1400.57,
+   "t2": 1442.53,
    "pivots": {
-    "P": 2659.63,
-    "R1": 2710.27,
-    "S1": 2616.47,
-    "R2": 2753.43,
-    "S2": 2565.83
+    "P": 1354.27,
+    "R1": 1364.93,
+    "S1": 1347.93,
+    "R2": 1371.27,
+    "S2": 1337.27
    },
-   "risk_per_share": 100.03,
+   "risk_per_share": 34.97,
    "rr_t1": 1.2,
    "rr_t2": 2.4,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": 0.05982999886731746,
-    "rsi": 64.35065527528731,
-    "dist_high_pct": 1.3208524493118348,
-    "ext_ema20": 5.585878544873535,
-    "atr_pct": 3.0005559202611454,
-    "day_chg": 0.09381904421412735,
-    "ret5": 1.5999352703254477,
-    "rs20": 3.1324381241996546,
-    "bias_score": 25.0,
-    "news_sent": 0.276,
+    "log_vol_ratio": 0.08272941622787515,
+    "rsi": 61.815180692044784,
+    "dist_high_pct": 0.5926667063236658,
+    "ext_ema20": 2.533877121370409,
+    "atr_pct": 2.0593089089481724,
+    "day_chg": 0.3916298357043546,
+    "ret5": 2.7296767928875143,
+    "rs20": -2.807074167012469,
+    "bias_score": 49.0,
+    "news_sent": 0.228,
     "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
+    "mkt_ret20": 3.668245331521569
    },
-   "r1_a": 0.5393957116194342,
-   "r2_a": 1.078791423238874,
+   "r1_a": 0.22637019525425184,
+   "r2_a": 0.45274039050849557,
    "news": [
     {
-     "title": "TCS Partners With Mistral for AI-Powered Crash Engineering; Shares Rise 0.62%",
+     "title": "JSW Steel Reports 16% Rise in November Crude Steel Production; Shares Rise 0.24%",
      "source": "HDFC Sky",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bUs1OUtpMDdibHoxb0ZHMkJOOWNWRUh5OWt3RWpJMUxBOWppcTdmOW1QaXFtMVhYdkdMc29NY1I0NDFnR3Z3SmUzalF6NTBEZTA1Z2hmd1ZzOUJ3UmZVdFZKYWtiV09hTGhEM1l4RmVlNms?oc=5",
-     "published": "Tue, 08 Dec 2026 06:54:35 GMT",
-     "sentiment": -0.318
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZVEpLWVk0RjlGaFN6Z2t4SkE5ZWxzRExrSi1nQU0yMFQzcW9ubUEwaG1scmdRM0Y4Rmx6THFxdTdiWUxraE5rdVNrMjV5eEk0RHcwUHNIUVMtNGtQUG55S0xoSUhnN3RQaHhNam8wcVo2ekx2Q2JmdGZHaw?oc=5",
+     "published": "Tue, 08 Dec 2026 07:46:26 GMT",
+     "sentiment": -0.361
     },
     {
-     "title": "TCS shares rise as company partners with Mistral AI to develop automotive engineering solutions",
-     "source": "Upstox",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdVhwZVVPTi0xU1dmTmRKOUtuckhCR3NJbmJMMWlfcm5Qejh1TUpUQ192cGRYRlZUZ1JVdERtelJwMnI2Rzk4TGhYb2VYN25iNjJuNFcyV0F5RFJlNE0wVjd0OVEtSmZ6NWZ5cHNXaUZUdE1fRzVGb3lpbUg2dmp5MkV5bWNudVpLXzRtNWZiMGRqWUwyZmoyZzlQU1FyY21tM3FReklIR1I0V3pPZ1RYNERNRWFNdmw2OXNNMzNLbS0zaGhiVThqZWRkUFFqUFQ1aVREVXI0cXlncl9iYVVUSDhGTkN3a0ZjSEE?oc=5",
-     "published": "Tue, 08 Dec 2026 09:41:49 GMT",
-     "sentiment": 0.44
-    },
-    {
-     "title": "TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNjEzcVlqanpFZWxwSXoxSDNmRUpTeEVsRDZKZER2S2QtalhMTmJia2xSUWpROXZHNzFxZXBtZXN4ek44amJaNENTclc2SnJvbm5DYm90Nmh4NFM5NkVnUnhlbnJySkVjMWo2U01Ecnp2a2ozZThZYVVfQWc3VUdZZUtEOTFzTmhwLXdjZzRVSWZnV1RuWXo4NHp0d3NTSmFfQjhfTWdBVDk0SHlHRElaSGY4ZEtSaWE3OV9FbVhScGQwaGtTWGFHLS03cTR6eVlRTzZB?oc=5",
-     "published": "Tue, 08 Dec 2026 08:12:15 GMT",
-     "sentiment": 0.382
-    },
-    {
-     "title": "TCS Share Price Jumps Over 4% as Nifty IT Hits Nearly 10-Month High Amid Strong Recovery in IT Stocks",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHM4bGFIcFFCby13eGd0R2YyZW9GRmdrWm9uUDM0V2Fac1VPeDVCWHdQblMtc1lJSGRsRUtnazdnenA5Y0hZM1VJZlhOZjNQbDY0eUpmRnR4el9kbjlPLUQzekFmcU4wZ09qX2VvZWplMm9PN21XQ2NEX1pmTzBOVXZqYWY4NXpGeG1sbFdHYUE3UHUxOWNMM29xSjFwODVoaU1XbGVTVQ?oc=5",
-     "published": "Mon, 07 Dec 2026 10:11:20 GMT",
-     "sentiment": 0.823
-    },
-    {
-     "title": "TCS chosen as first systems integrator for Mistral's Crash Dynamics model",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmR5a2pnQkdxOERkaXVmai1vWG9FNUJqMzNDNmlvNC1uT0lQcWpaZG5LeFcyNVNabFJuZ1lXWXhja01haUVNQVRrSTQ5QWJtUE1KQ3p0ZDRsSzBEaEdNbUNRcjlPZks0a2pjTDVHMUFmanBPQUFyNzMtT3dQUjRsUHlCbE9KUFVEZmFTWGg1Nko2Y21WUmduWGQzRlpwajJMYUdQS242a3M0bVdPZXNiMDl1LUN1UHJqZjVzLTFoQ0ZqQXM?oc=5",
-     "published": "Tue, 08 Dec 2026 11:29:08 GMT",
-     "sentiment": -0.34
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.276,
-    "count": 8,
-    "label": "POSITIVE"
-   },
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY TCS near \u20b92,667.10 (skip if it opens above \u20b92,787.14) \u00b7 SL \u20b92,567.07 \u00b7 T1 \u20b92,787.14 \u00b7 T2 \u20b92,907.18"
-  },
-  {
-   "symbol": "WIPRO",
-   "name": "Wipro",
-   "bar_date": "2026-12-08",
-   "cmp": 202.36,
-   "day_chg": 0.73,
-   "vol_ratio": 1.03,
-   "vol_badge": "1.0x Vol Surge",
-   "volume_projected": false,
-   "rsi": 64.0,
-   "ema20": 193.24,
-   "ema50": 187.47,
-   "high20": 203.1,
-   "dist_high_pct": 0.36,
-   "atr": 5.39,
-   "checks": {
-    "volume": false,
-    "momentum": true,
-    "trend": true,
-    "breakout": true
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 202.36,
-   "stop": 195.62,
-   "t1": 210.45,
-   "t2": 218.54,
-   "pivots": {
-    "P": 200.74,
-    "R1": 204.72,
-    "S1": 198.39,
-    "R2": 207.07,
-    "S2": 194.41
-   },
-   "risk_per_share": 6.74,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": 0.03275716836970882,
-    "rsi": 64.0394532621535,
-    "dist_high_pct": 0.3643525356966916,
-    "ext_ema20": 4.721602393132551,
-    "atr_pct": 2.664985242081177,
-    "day_chg": 0.7267327764419518,
-    "ret5": 3.413740583732916,
-    "rs20": -1.4135905030777218,
-    "bias_score": 25.0,
-    "news_sent": 0.283,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.43699722583203493,
-   "r2_a": 0.8739944516640699,
-   "news": [
-    {
-     "title": "Wipro Limited (WIT) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11TnBRUTJocWdiZWlxS2tIaXlmdGVUWE95ODZEdF91bEdTT3JrV1p3R29ZNmp2U084elpYdHd6VTRoQktGbGlyQ2tIT2ZfOUlJ?oc=5",
-     "published": "Tue, 08 Dec 2026 16:37:52 GMT",
-     "sentiment": -0.226
-    },
-    {
-     "title": "Wipro, HSCL, Astra Microwave, Nilkamal, Eternal, Eicher Motors, ITC Hotels Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?",
-     "source": "YouTube",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyRUpQMFJqWTN5U2JCLUpyd2VMOFRtWEZpaUpQRG56QmZUdGxFSWJndVJSQWNvUWFrS0NVaGVtY1RQdw?oc=5",
-     "published": "Tue, 08 Dec 2026 12:30:22 GMT",
-     "sentiment": 0.296
-    },
-    {
-     "title": "Wipro Completes Acquisition of Olam Group's Mindsprint Ahead of Schedule",
-     "source": "scanx.trade",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVVFGYk82dmVya014RlBGNHpreWt3R2FSNzloX1lxNGgxZlVMNGg5ckNrcmE4TUdXSFpYV3F0RXZMSzlfN1g0RHpTdUt2bU81czZDSUFkREswSDByNmRaT0ZKMTNCVjZTRW5MUW5CbVJ0YWhhZWVxbFBSUm1nM0EtWmYtbFBMRkRiWmFxTnBpX2I5YTJxdUxVLUlOdnFTZWE5V1hDNUdKRXZiTXM5WHNDVUJvSWZkT0JYMkVpVURVWmdYYnpINGJuNVdMWQ?oc=5",
-     "published": "Tue, 08 Dec 2026 00:10:19 GMT",
+     "title": "JSW Steel\u2019s November output rises 16% to 24.40 lakh tonnes",
+     "source": "BusinessLine",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRktFTWg2NjlwczJ2V19NTG9kUXhlR2ltWFBfWWNPcjgzYXBIX2VwWHV6clFtRmFhUk1tVXh5RXhMelB4YmxGMDdicHRKV3QyVXJ5YXFSOTBxTUd6UE9McFY2bjZ4VU9hdEs2S3dvcWNuRTZMaXRHTUVHOE5ndUZRcmUtVXZBVkt5aGU1X2UyQ3VaLVdaMzAwSFpsUnBaaThSbWdpQldrZGZULTRwM1JrZF9QUE5zUVhyU0s1SEVXN1FRUndJelREZ012OTA1X3hZQmRDbG1n0gHWAUFVX3lxTE9GS0VNaDY2OXBzMnZXX01Mb2RReGVHaW1YUF9ZY09yODNhcEhfZXBYdXpyUW1GYWFSTW1VeHlFeEx6UHhibEYwN2JwdEpXdDJVcnlhcVI5MHFNR3pQT0xwVjZuNnhVT2F0SzZLd29xY25FNkxpdEdNRUc4Tmd1RlFyZS1VdkFWS3loZTVfZTJDdVotV1ozMDBIWmxScFppOFJtZ2lCV2tkZlQtNHAzUmtkX1BQTnNRWHJTSzVIRVc3UVFSd0l6VERnTXY5MDVfeFlCZENsbWc?oc=5",
+     "published": "Tue, 08 Dec 2026 09:07:13 GMT",
      "sentiment": 0.0
     },
     {
-     "title": "Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list",
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaDktUVBfNTBOaEJqWTVadkpMUFZ3amlLeG0xQ2htWTRzSDh2WjR0LUl5cF82QUhxRGZVMjVPazhMSUM2SUxoWmY1NzhLX0E1YVBmX0hwdHlHYS0ySVVCSk5mczM0ZXRHb1ZJckRIYWQ3emZxX19ONXM3Ry15RzdzcnhzWkM2MF8tdnJXT3ROZ005TEJPNWJpS1A5ZFg4YzJUTE5ORi1GMHNxUm1vNW53MmhKdzhFZVBMQjBYQkZqQ1FSdEhrbGM2c2d2MHNBQTgxaEZIaUdTRkxOeVZPeHBkNXFiWm9VVExKcUxLcmxacjBlRmcwSXZDa1RZNFFwYkk3eEJOV3J1ZngzLTFoU1NZ0gGUAkFVX3lxTFBldmhtVnh2c1pxZWFieTFJSGVZSXV6QjcxaF9ORTJXSkxZNm5QMmpaNzBOTHlKRDVuWHppc2JfQnUzYVRiN3p2bUFZOEtQY2xtbkJrM2pQaHJzdjdVYmQ2TjBva1VzVkVIQjdyanhpVzZudUhWR2NGeWhUWmV6RnVnN2twUlNSSG8xUUxJbU4xUTREeDNQX2RWeDFfSm9JdzF2YU1yTGxESG5TT2RBT05KRkp1QU5OTTNGbVpJRFRVUmp0MW1JLUUzSlR2anRqdWp0dHpvdVFnNXBFcm9hTVRGM29aZ1NHWEJtdG9SbEd2TXRzcU5sdzNVOWZGWlRyVzhpYVUxcnBXSy1CVjhjck9tU05RbQ?oc=5",
-     "published": "Tue, 08 Dec 2026 04:38:03 GMT",
-     "sentiment": 0.691
+     "title": "Top 5 stocks to buy today: Stock market recommendations for December 8, 2026; check list",
+     "source": "The Times of India",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPeUQyVFh4TWxxVUUxdHlDQXBKV2JVbTduQWRzYVc4cEcwNFVVU0FvQjN0R011Qk9VblpSU3BMeGdRNmpDSWpBSnJJZkJJSnNGeDdEY296ZWVyYURTUmJOSVYyX2twYU05aWFiSko0TGVBT3liRHp0ZXhuSWVCUWhTcHZoVWxVSXRBOXVyQWI3LUdlT29pTFVqdE4zY1V6amlvS0c4M3Q1VzAwS2dCZEx4Ni1HYmptZmJqTnVxNkFra1NRaHMwUWNnLW1HZFlPWElCSjJZbHNXMWgwb1Z0cDVJdGJIYVkxcUdIdHRYM3lBMF83b1hVRlRweGptcy1qaHZGQzd2dDFDTFdXWnNsTUVkX3ZrWV9kUHhlSzBPdDNGT1Bna1BnUmpOMk44bzFfUW15cmpObTFhRdIBvAJBVV95cUxNZURCMG5ua2tDSXFjeC1DbTVPVzFNbzY0WlZkUlJnUFV6ZmJldjUwbHdyQk9hSktIdDRNOVFTb0l3cVpWbXpUODZmaTV4MWkxN2xScDdaaHdQOXA3dkxncUlCb0VGVUdTZ0lyU0pzRUVZV2NjMDhvYzdoYXpXTlVwaGp0ZnYtX3RlY0JFVnBQUG52RVhDQk5Ka0xSU2VmbjR4ZDdnUGs0NUNjVlFVa0Q3T2RkRlRHSDN4V01adllDbEJvVElIVlEwcVhTUm83QkZ1MTBJVjZGNjhjcFVZTmZRcWtzQmlxZWhrNEVoYU9fVm1Sc3p6MmEzOGstalhPeGptTWtPS3l0Rzdub3pSUC00UVB4Z2dNWVZQejZzQWk2RUhOOFE5Zm1BVzZDejZ1U25LS1cyZW9ZLVUyZ1RY?oc=5",
+     "published": "Tue, 08 Dec 2026 03:22:00 GMT",
+     "sentiment": 0.202
     },
     {
-     "title": "HDFC Bank, Reliance Industries, Jio Financial, PNB, Mazagon Dock, Ather Energy Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?",
-     "source": "YouTube",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBNTERRTm9OUGI0TVpzY1daeERRSFladS1SeUlwU0NzMlEwZ29MUUFxVEhIS1VVT3dxVnRlR2RxNW1QQQ?oc=5",
-     "published": "Tue, 08 Dec 2026 12:00:08 GMT",
-     "sentiment": 0.511
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.283,
-    "count": 8,
-    "label": "POSITIVE"
-   },
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY WIPRO near \u20b9202.36 (skip if it opens above \u20b9210.45) \u00b7 SL \u20b9195.62 \u00b7 T1 \u20b9210.45 \u00b7 T2 \u20b9218.54 \u00b7 Qty 14 for \u20b910k @1% risk"
-  },
-  {
-   "symbol": "ICICIBANK",
-   "name": "ICICI Bank",
-   "bar_date": "2026-12-08",
-   "cmp": 1666.5,
-   "day_chg": 0.87,
-   "vol_ratio": 0.96,
-   "vol_badge": "1.0x Vol Surge",
-   "volume_projected": false,
-   "rsi": 64.4,
-   "ema20": 1605.18,
-   "ema50": 1520.82,
-   "high20": 1685.1,
-   "dist_high_pct": 1.1,
-   "atr": 36.48,
-   "checks": {
-    "volume": false,
-    "momentum": true,
-    "trend": true,
-    "breakout": true
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 1666.5,
-   "stop": 1620.9,
-   "t1": 1721.22,
-   "t2": 1775.95,
-   "pivots": {
-    "P": 1669.4,
-    "R1": 1678.7,
-    "S1": 1657.2,
-    "R2": 1690.9,
-    "S2": 1647.9
-   },
-   "risk_per_share": 45.6,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": -0.04448144537498583,
-    "rsi": 64.37766997705317,
-    "dist_high_pct": 1.1037906269905426,
-    "ext_ema20": 3.8198119767824057,
-    "atr_pct": 2.18913911219435,
-    "day_chg": 0.8655156307190381,
-    "ret5": 1.2454434993924623,
-    "rs20": 2.4498202896679366,
-    "bias_score": 25.0,
-    "news_sent": 0.019,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.3344114603054647,
-   "r2_a": 0.6688229206109356,
-   "news": [
-    {
-     "title": "ICICI Bank Limited (IBN) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yYTd5anN5bjFIWTZrZU1LQmFCbHZ6MlNOeWl6SUwycGFLOVF2N0RldWNDd0tra1JyTHljSTAwdnl1cE9YY3lhN25nUGVtcnpf?oc=5",
-     "published": "Tue, 08 Dec 2026 09:42:11 GMT",
-     "sentiment": -0.226
-    },
-    {
-     "title": "Not SBI, Not ICICI Bank: YES Securities Picks 4 Bank Stocks With Up To 37% Upside",
-     "source": "NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmdvbXlCTGxrQWw4cDhNRXpTN1JVNXhFLVRHci1lYTg3N1dZOUpkSEt5OThuQ3VHcy1OaFMzZXZNZ0U0M29KYndxTWM4MlYyTjYtdGdhN2k5cFM2WEZiSDNpY2YxdENrcVoxSXBnUlJuaExxdGFEbGZQQjJ2WWMyc1AwM29KekFQRUVXelJ4RXdoeTZDeGNJWjRVZlR2dmppZDFtZ25jTWVDSk15c0R1MVpjWGlIYzFDS3BYTzEwb9IBxwFBVV95cUxPa2R4NFdjdjJuSmF3TlVMc05SN2xNVktTLUsxTlZKZVpoeUR0UnlzcUhTLTliTlh6bkdTcjE1RTlfYS1ROXR3OGpXV29oYWY3T0xJM0RPeEZmcVpuaDVVOE90ZTV2a0JBVkhFeTFidDA5WkozdnBZNGc0R3BWNjR3XzJGMkxQM2ZXUHMwWk41U19IcFFNNTZFeEZHNVlGYlo3WEYtNF9lNjhMOWpIY2NZYUt2ejNQdmJjUXVsMHdBM0o4R3BZOXlr?oc=5",
-     "published": "Wed, 09 Dec 2026 01:11:17 GMT",
-     "sentiment": -0.153
-    },
-    {
-     "title": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs",
-     "source": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5",
-     "published": "Tue, 08 Dec 2026 05:22:02 GMT",
-     "sentiment": 0.0
-    },
-    {
-     "title": "ICICI Bank Share Price - Live NSE: ICICIBANK Stock Price & Chart",
-     "source": "Upstox",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41ZWlLb1o0emplRlRyWWY3MnhuaG1TMzVobHB2ZVk4NGc5aTFkb3FrX2Q4ZjZaanV6V2oySlFPTlZZa05qUnNicW9pNktGdnlxU1BvalA3VjJVUlBqaUtSSmdaMA?oc=5",
-     "published": "Sun, 06 Dec 2026 16:07:18 GMT",
-     "sentiment": 0.296
-    },
-    {
-     "title": "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank",
-     "source": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE9EVEFiNHFjNmY0S3UzWFFVYzFxSms3U3c3a0hGNHFtY09BQ0ZIb2M3bVRySUY1cDhUWTlvUXZfRDdPTWxOSUJvTjhKdGhNNEFveE8yMUNmZkV0dmJDWHh6LXVZOUszcl9xd2lPQWh4V2lReHEwUkZyZXVJSFB4aFNkQjlRQmxNQ3Z4UzRHOHBoQ1RCMjRYaFVuTkZodjZTczd1b192eHFHR3Bxd1pRTC11TDFzZmllZGNkRFA0TTdBV0M3ZWtiU1IybEJtb0Q3eVlyUTNB?oc=5",
-     "published": "Mon, 07 Dec 2026 09:57:14 GMT",
-     "sentiment": 0.459
-    }
-   ],
-   "news_sentiment": {
-    "score": 0.019,
-    "count": 8,
-    "label": "NEUTRAL"
-   },
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY ICICIBANK near \u20b91,666.50 (skip if it opens above \u20b91,721.22) \u00b7 SL \u20b91,620.90 \u00b7 T1 \u20b91,721.22 \u00b7 T2 \u20b91,775.95 \u00b7 Qty 2 for \u20b910k @1% risk"
-  },
-  {
-   "symbol": "INDIGO",
-   "name": "InterGlobe Aviation",
-   "bar_date": "2026-12-08",
-   "cmp": 5675.0,
-   "day_chg": 1.7,
-   "vol_ratio": 0.85,
-   "vol_badge": "0.9x Vol Surge",
-   "volume_projected": false,
-   "rsi": 62.5,
-   "ema20": 5500.41,
-   "ema50": 5291.55,
-   "high20": 5765.0,
-   "dist_high_pct": 1.56,
-   "atr": 137.03,
-   "checks": {
-    "volume": false,
-    "momentum": true,
-    "trend": true,
-    "breakout": true
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 5675.0,
-   "stop": 5503.71,
-   "t1": 5880.54,
-   "t2": 6086.09,
-   "pivots": {
-    "P": 5656.0,
-    "R1": 5714.0,
-    "S1": 5617.0,
-    "R2": 5753.0,
-    "S2": 5559.0
-   },
-   "risk_per_share": 171.29,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": -0.16226253351651151,
-    "rsi": 62.4647386277422,
-    "dist_high_pct": 1.5611448395490026,
-    "ext_ema20": 3.1741706102182743,
-    "atr_pct": 2.414616839424749,
-    "day_chg": 1.7025089605734678,
-    "ret5": 0.5492558469170739,
-    "rs20": 0.018428739752329726,
-    "bias_score": 25.0,
-    "news_sent": 0.166,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.28461023644945943,
-   "r2_a": 0.5692204728989189,
-   "news": [
-    {
-     "title": "Interglobe Aviation Share Price - Live NSE: INDIGO Stock Price & Chart",
-     "source": "Upstox",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjamxKNHRzV3pMT2NjN2IxVlE3SmI1Rk56SEczNl92RXJ2Z1JQSVZuVzMwdW93MjJUU1JSbHVsUG1oeVBOMFUzOEdRdVQyYU9YV2Q5UFVVYjhIUTlVWGJVUFR6MmNZR3dnLUNRb0JXNA?oc=5",
-     "published": "Tue, 08 Dec 2026 06:05:47 GMT",
-     "sentiment": 0.296
-    },
-    {
-     "title": "INDIGO 52 Week High Streak: Price, Sector And Valuation",
+     "title": "JSW Steel Ltd. 52 Week High Streak: What Investors Watch",
      "source": "Univest",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVBpcFdLa2JLTVJfMkVqSXkyU1Ata1o1TmN5N1FLZURyUVN4aW0zRVBUN1hIZ1FjUFdOM1ltbGNRREliLUFuQjRLaUZHVGtTblp2WU1rRmtsY21BZzVTQnpGVjJMOV9iWnJEcFJuNU9KZHdReFlHSW5BdTRmeGdtUDdrV2NZbjdJa2R1WUwtdFNNZEZXVkF6Qw?oc=5",
-     "published": "Tue, 08 Dec 2026 04:59:00 GMT",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRml2bkNzSFFkQmJsY2s1dWZZMTVpbDlOeURWLUFOeWlsVy1fQ2FjOUEzZHF0b2g0MnVMak9raEF0ZWxFOTFzMC1BMTVfYVNTMFhuUG51Z2xFQTk5bktfazdJSlY0TVc3QVF5MDNQZnAwZGwwRDBZblNySW5xQ01CamVteEh5WHU0MEtB?oc=5",
+     "published": "Tue, 08 Dec 2026 04:44:00 GMT",
      "sentiment": 0.0
     },
     {
-     "title": "Raja Venkatraman recommends three stocks for 9 December",
-     "source": "Livemint",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlhUdFJJN2NtYVFiQWpRNFFrNm4yMGV1RWsxX05faVhobnZZY0JtdXFPTndROTBPS09Md0pQMFMtdnYzdjJvYXV2QzloSEFkZjVtY29IZndwakZJMS12TnJjV2RwSDBBNklsc1lrTjJRd052NGY2YXlKY3ZFcW1QUDItYzg2XzRtWEZsS0RGTDdIbF9NV1dNLUlpZ1hXQVMyT0RlZGx5U2lQZm4yZmd4ZkUzSUVPZmRPY1hVb3NpczF3MFXSAcgBQVVfeXFMUGY1VVNPRmVNRl8zajlYSTBXUjFNYVp4ZE9VTXBTYld6ZGVrXzJra3A3TWZoWGRiWWtjbDhJNXZ0ZnFYZ1YwdkZXYjVZYVZBd1I3a2JWUmtUMjVBOHJ0T0tYdWhFNXdXenBOQ29LNmdBd250TFcyU0pEM0FuTU9LR1NDTnd0bk9KWnYxODdtSzVXSzU4NHlNWm5XS25EbVRrQ2tWb1U0RXVTRHlhOWwtM3RReGl6ZzVETXJGZTlqR0tuS3lNQnYtejE?oc=5",
-     "published": "Wed, 09 Dec 2026 01:08:51 GMT",
-     "sentiment": 0.226
-    },
-    {
-     "title": "Weekly Recap: Sell downgrade and market share rises to 66.2%",
-     "source": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ19yNDZBeFctZUx5QjFscWZjcTBEU2pXR1JVZngtQzc1SDZaejR5allkNFAtRWR1ZV8tTFVMSm5BbXczU01PYmwzYThVeV9zUzVDS1BtX2gxd3c2a1kwRktDOXFUZ0ZsTXQ4SkQzUVk3Y1lvQUZJb3FORDE0dEtSYmFQc05BSHRtMDNMLWpvSWZ1ME5QYmo0LWRUbGowQlNxQ09vanZHMlhETEVlcUV6b2RPa3hRSlJwTjNEMg?oc=5",
-     "published": "Mon, 07 Dec 2026 01:00:00 GMT",
-     "sentiment": -0.202
-    },
-    {
-     "title": "Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
-     "source": "Daily Excelsior",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3JtY2ZJVGx1Z0pRMEFFSmUwNG1yak9KdHhlUHFVZVMxWjNWenFPYXNFTHR0QWFWS2VPc1J0REFCNmMtX3p1bTBsUUllN1lLWmd2cmRjNzZEYzNYZndhc2ZpZEZIQl8zdUVObUNzV2NrVWZyRjgxc1VZOGxrbDRJcUVkRWdHOF9TTzczRUJwX1NURDRqNlE0amN1dkVYZTBtZTJfZjVqNVZDSVlFclZoYTdMYjJNb1MzMXI3OW9R0gG-AUFVX3lxTFBTcm1jZklUbHVnSlEwQUVKZTA0bXJqT0p0eGVQcVVlUzFaM1Z6cU9hc0VMdHRBYVZLZU9zUnREQUI2Yy1fenVtMGxRSWU3WUtaZ3ZyZGM3NkRjM1hmd2FzZmlkRkhCXzN1RU5tQ3NXY2tVZnJGODFzVVk4bGtsNElxRWRFZ0c4X1NPNzNFQnBfU1RENGo2UTRqY3V2RVhlMG1lMl9mNWo1VkNJWUVyVmhhN0xiMk1vUzMxcjc5b1E?oc=5",
-     "published": "Tue, 08 Dec 2026 22:53:09 GMT",
-     "sentiment": 0.494
+     "title": "Nomura stays bullish on steel stocks despite falling domestic prices, retains \u2018Buy\u2019 on Tata Steel, JSW...",
+     "source": "Moneycontrol.com",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMmtRMWFPWWQ4UUtKX19rMlRsYnRUX254cHM4Rkt3VWZ1MTFLcHliTVVVaGN6cnhfTldfRHY4azVnTlJRTHp3U092STBrSDdnYnpkQ2ZNTzFUOUNQMThoalY2bHRGakpZbzhGeGMwUEJZRWtDSTRINUtmc2V3VDVvMEtlZjlWVlJ5WXROUzU5RjkzZllWVm5wQ0Z0WXNZTjQ1NXhiVFh2VjFhODVqUGxBLXRLakZQa3NJVWFDZjNBRmQ4N284RW1CdzAxYmNpMzZ4bzgtb2JmRGpWNEhhbHE2NlVBVFp5RU9kZFdJZXhLMjdRTXl2Yll3dXVmNlhkaVdnbkp0a2hSb0xRaHJsWGg2Qms4VHhmeGp50gGYAkFVX3lxTE4ya1ExYU9ZZDhRS0pfX2syVGxidFRfbnhwczhGS3dVZnUxMUtweWJNVVVoY3pyeF9OV19EdjhrNWdOUlFMendTT3ZJMGtIN2diemRDZk1PMVQ5Q1AxOGhqVjZsdEZqSllvOEZ4YzBQQllFa0NJNEg1S2ZzZXdUNW8wS2VmOVZWUnlZdE5TNTlGOTNmWVZWbnBDRnRZc1lONDU1eGJUWHZWMWE4NWpQbEEtdEtqRlBrc0lVYUNmM0FGZDg3bzhFbUJ3MDFiY2kzNnhvOC1vYmZEalY0SGFscTY2VUFUWnlFT2RkV0lleEsyN1FNeXZiWXd1dWY2WGRpV2duSnRraFJvTFFocmxYaDZCazhUeGZ4ank?oc=5",
+     "published": "Mon, 07 Dec 2026 05:16:36 GMT",
+     "sentiment": 0.501
     }
    ],
    "news_sentiment": {
-    "score": 0.166,
+    "score": 0.228,
     "count": 8,
     "label": "POSITIVE"
    },
-   "win_prob": 52.1,
+   "win_prob": 54.4,
    "expected_r": 0.12,
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY INDIGO near \u20b95,675.00 (skip if it opens above \u20b95,880.54) \u00b7 SL \u20b95,503.71 \u00b7 T1 \u20b95,880.54 \u00b7 T2 \u20b96,086.09"
+   "action": "BUY JSWSTEEL near \u20b91,358.60 (skip if it opens above \u20b91,400.57) \u00b7 SL \u20b91,323.63 \u00b7 T1 \u20b91,400.57 \u00b7 T2 \u20b91,442.53 \u00b7 Qty 2 for \u20b910k @1% risk"
   },
   {
    "symbol": "PERSISTENT",
    "name": "Persistent Systems",
-   "bar_date": "2026-12-08",
+   "bar_date": "2026-12-09",
    "cmp": 6425.0,
-   "day_chg": 0.37,
-   "vol_ratio": 0.82,
-   "vol_badge": "0.8x Vol Surge",
+   "day_chg": 0.0,
+   "vol_ratio": 0.89,
+   "vol_badge": "0.9x Vol Surge",
    "volume_projected": false,
    "rsi": 63.5,
-   "ema20": 6166.58,
-   "ema50": 5953.35,
-   "high20": 6470.0,
-   "dist_high_pct": 0.7,
-   "atr": 183.45,
+   "ema20": 6191.19,
+   "ema50": 5971.84,
+   "high20": 6505.0,
+   "dist_high_pct": 1.23,
+   "atr": 179.59,
    "checks": {
     "volume": false,
     "momentum": true,
@@ -983,37 +364,51 @@
    "checks_passed": 3,
    "passed": false,
    "entry": 6425.0,
-   "stop": 6195.69,
-   "t1": 6700.17,
-   "t2": 6975.34,
+   "stop": 6200.51,
+   "t1": 6694.39,
+   "t2": 6963.78,
    "pivots": {
-    "P": 6398.33,
-    "R1": 6496.67,
-    "S1": 6326.67,
-    "R2": 6568.33,
-    "S2": 6228.33
+    "P": 6435.17,
+    "R1": 6494.83,
+    "S1": 6365.33,
+    "R2": 6564.67,
+    "S2": 6305.67
    },
-   "risk_per_share": 229.31,
+   "risk_per_share": 224.49,
    "rr_t1": 1.2,
    "rr_t2": 2.4,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": -0.19865118100719484,
-    "rsi": 63.4727114588394,
-    "dist_high_pct": 0.6955177743431221,
-    "ext_ema20": 4.190729386471692,
-    "atr_pct": 2.8551831365693383,
-    "day_chg": 0.37494141540383996,
-    "ret5": 2.1462639109697923,
-    "rs20": 2.521334863581348,
-    "bias_score": 25.0,
-    "news_sent": 0.259,
+    "log_vol_ratio": -0.12114464494749429,
+    "rsi": 63.472709421963245,
+    "dist_high_pct": 1.2298232129131437,
+    "ext_ema20": 3.7765394877638636,
+    "atr_pct": 2.7952103380230624,
+    "day_chg": 0.0,
+    "ret5": 3.9139576257480213,
+    "rs20": 2.705926853908891,
+    "bias_score": 49.0,
+    "news_sent": 0.407,
     "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
+    "mkt_ret20": 3.668245331521569
    },
-   "r1_a": 0.39067003666488304,
-   "r2_a": 0.781340073329771,
+   "r1_a": 0.3888437714030549,
+   "r2_a": 0.7776875428061049,
    "news": [
+    {
+     "title": "Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNnRMNDJvdHozNHlhMDdUSWRFN1JxeDJ0UGJneGJIRU5Hd3RJYWdLejBKd3cxWXlBQkMwWGdoSFJ1eUpZMkdXTFpsa2RtUkdLdzQ5UGZwbTRESTFkczFWWmJlSnlnc1d0WjF5UnFobWRBcy1tcHEzV183RlljNDFGV2RicVlqZEx0SkdQV2F3dkNCbG9qNmEtemEyOW1Icmw0R29ZR3l2VE9aZkliSHdSR2FudEl3Z2hTN3dNMWtVM3ZXb0llQ1ZET2hOR0hsVHVhekpN0gHYAUFVX3lxTE9zZWpoUUxoQmd0TXM0eTdqcDBVSHJvSVh0dHB0VUZXUGtLejJwbzlrVjk1Y2xPNUFMNExCR2JCa25DYjhVWTlQOHRGd2xaN2d3SVdpNHVXMTI5NHZWakxKalk3VV9OV1dma1pmcFpJR2tLaXlDaU1QUThRUE9iWHpqV3o3alBUUmE3cXlJcXpxVmh6YVBObkxPUWc5aWJHU09YQmwtVzc2dXBRR3pIckNYQ1RVWDJZN0cxNnVFZmUwT05tV0F1d3dQRFhJN3YxMk5LWFJrY1lFUA?oc=5",
+     "published": "Wed, 09 Dec 2026 09:15:27 GMT",
+     "sentiment": 0.649
+    },
+    {
+     "title": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
+     "source": "Bloomberg.com",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGpGUlRScFBZSzJXX0huTE40YTgyUmUwWGN3Z1hGbmlUYkJMZWtNdjBFQ3l6ZUVPYUxBbkZrcHhNYXBLWVZuNTV0em1pa2xjTy1PREVqX1BaZVVGczdlX3hoRUxlbUtjUk4wTlhKVV9RX2Z2VFZMQUltYWN3QW1lbDN1elJMS0ZvS3pTOUtiWWRiRThfenpieXRUX1E5M1JvNGNaa2trQW9lM3pjYzZrZjRuU24xX3pHTURjU1lYV0Y?oc=5",
+     "published": "Wed, 09 Dec 2026 02:33:00 GMT",
+     "sentiment": 0.459
+    },
     {
      "title": "Persistent Systems PERSISTENT Investor Meet December 2026",
      "source": "Kalkine India",
@@ -1022,11 +417,11 @@
      "sentiment": 0.0
     },
     {
-     "title": "Information Services Group, Inc. (III) Stock Price, News, Quote & History",
-     "source": "Yahoo! Finance Canada",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zYnJZUTNlOFYyRnU2UVBoNnFmdUlpZi1XRmFOaG1oTUkxSllfX1gwUjc4UnlPOHUwelZjbXV5dHctTFBxTlM1NDBWLVRqMmVv?oc=5",
-     "published": "Tue, 08 Dec 2026 13:49:31 GMT",
-     "sentiment": 0.0
+     "title": "TCS Share Price Today - Tata Consultancy Services on NSE/BSE",
+     "source": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rZ0MxS29EY3VuVEpqempxSjVncnJhVXpVc2l4V0E0OUxWU2xtRHJRWlB0WmJZMmRuTzJidWdNdWJUY1YwSjRZZlV3R0NxTDgwUnZIYmNzd0dBQlAyT2tQQ05RdmRCeVdZb1NFR1lR?oc=5",
+     "published": "Tue, 08 Dec 2026 12:46:39 GMT",
+     "sentiment": 0.296
     },
     {
      "title": "Persistent Systems Reports Outcome of December 8 Investor Session",
@@ -1034,159 +429,630 @@
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTN6S1k5cnhDNWVyZ09Md05hcVRSbVhCMjRRLUd3SXhtcW9UNjJtSkNyWTVSYWZzUXVZMjJnYmIyT2JucUcxS1RZdWRYQ1dlX1kyX1ZZSklNRVI0N25Ebk9WQWJGV3RHenVTYk1nTTdLN1c3TWdmeUpJRlp0cklCdFFZV05IaHBnQ0NLZDRseTlOd2Q4anJvWW9NM2FXRk1tTWdteGN1ZTZGR3M1UURjalNBcWRRSXJv?oc=5",
      "published": "Tue, 08 Dec 2026 14:05:51 GMT",
      "sentiment": 0.0
-    },
-    {
-     "title": "LTM, Mphasis, TCS, Infosys shares rally up to 6% intraday, NIFTY IT index up over 4%; what\u2019s powering IT stocks today?",
-     "source": "Upstox",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaENXRFh0Zl9CRGUwd0pOdElJV0VHSlJydmZiS1kzelNOd09OMG1JczNSWUZJZkxldDlWN2tGQS1lcmgxZ3ZhRkFPRHItS012SUxTQzNiNDF6WDJUREFaR2J3RUtNSjRlekRxX1RaLXU2ekZQeHEwWWJFclNocEZxWTBDekVMNVRmbi1XUGRNMUxqZndYY1Eyb2lHMVhWMUhRV19zV1FOVWhwVG9PV2wtZ3lBN1lsMWQwVm15Wk9JenBRMFlhZDhGa1VZYmRTMFhUV3NyOWkxZTlSelRCSTlucEZaRi1DREZ1T2prLVU0QXNBQ0NLelQ3dzBwaGFIQQ?oc=5",
-     "published": "Mon, 07 Dec 2026 04:39:12 GMT",
-     "sentiment": 0.804
-    },
-    {
-     "title": "Top 10 IT Stocks In India December 2026: A Comprehensive Guide For Investors",
-     "source": "Samco",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdUY1ZWplU3pLTWVtVEYxTTFocDZXZU12bkdvXzk0UWJrMUtYLWFZUTh0Y2VpRmFNMXRaXzNxQ1NjU3VUTVd6ZDJWQUtMTHAyUUs4d0hmVXIyTnpWdWZ4VkZrNzJUeE1jWVJPLXdvVHlQNGxCclFtai1LOVRTTTNrYkFTaFU?oc=5",
-     "published": "Sun, 06 Dec 2026 06:51:25 GMT",
-     "sentiment": 0.421
     }
    ],
    "news_sentiment": {
-    "score": 0.259,
+    "score": 0.407,
     "count": 8,
     "label": "POSITIVE"
    },
-   "win_prob": 52.1,
+   "win_prob": 54.4,
    "expected_r": 0.12,
    "model_used": false,
    "grade": "B",
    "skip_reason": null,
-   "action": "BUY PERSISTENT near \u20b96,425.00 (skip if it opens above \u20b96,700.17) \u00b7 SL \u20b96,195.69 \u00b7 T1 \u20b96,700.17 \u00b7 T2 \u20b96,975.34"
+   "action": "BUY PERSISTENT near \u20b96,425.00 (skip if it opens above \u20b96,694.39) \u00b7 SL \u20b96,200.51 \u00b7 T1 \u20b96,694.39 \u00b7 T2 \u20b96,963.78"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "name": "ICICI Bank",
+   "bar_date": "2026-12-09",
+   "cmp": 1665.3,
+   "day_chg": -0.07,
+   "vol_ratio": 0.86,
+   "vol_badge": "0.9x Vol Surge",
+   "volume_projected": false,
+   "rsi": 64.1,
+   "ema20": 1610.91,
+   "ema50": 1526.48,
+   "high20": 1685.1,
+   "dist_high_pct": 1.18,
+   "atr": 35.74,
+   "checks": {
+    "volume": false,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 3,
+   "passed": false,
+   "entry": 1665.3,
+   "stop": 1620.62,
+   "t1": 1718.91,
+   "t2": 1772.52,
+   "pivots": {
+    "P": 1667.07,
+    "R1": 1679.23,
+    "S1": 1653.13,
+    "R2": 1693.17,
+    "S2": 1640.97
+   },
+   "risk_per_share": 44.68,
+   "rr_t1": 1.2,
+   "rr_t2": 2.4,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": -0.15555882561767106,
+    "rsi": 64.12257928862876,
+    "dist_high_pct": 1.1750001213386603,
+    "ext_ema20": 3.3763426834743315,
+    "atr_pct": 2.146185505113635,
+    "day_chg": -0.07200427073957849,
+    "ret5": 0.9272756865530196,
+    "rs20": 1.1335198558997561,
+    "bias_score": 49.0,
+    "news_sent": 0.026,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 3.668245331521569
+   },
+   "r1_a": 0.3898472848763195,
+   "r2_a": 0.7796945697526326,
+   "news": [
+    {
+     "title": "ICICI Bank Limited (IBN) Stock Price, News, Quote & History",
+     "source": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yYTd5anN5bjFIWTZrZU1LQmFCbHZ6MlNOeWl6SUwycGFLOVF2N0RldWNDd0tra1JyTHljSTAwdnl1cE9YY3lhN25nUGVtcnpf?oc=5",
+     "published": "Tue, 08 Dec 2026 23:20:23 GMT",
+     "sentiment": -0.226
+    },
+    {
+     "title": "ICICI Bank Shares Rank Among Top 10 MSCI Emerging Markets Index Constituents Alongside HDFC Bank",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOE9EVEFiNHFjNmY0S3UzWFFVYzFxSms3U3c3a0hGNHFtY09BQ0ZIb2M3bVRySUY1cDhUWTlvUXZfRDdPTWxOSUJvTjhKdGhNNEFveE8yMUNmZkV0dmJDWHh6LXVZOUszcl9xd2lPQWh4V2lReHEwUkZyZXVJSFB4aFNkQjlRQmxNQ3Z4UzRHOHBoQ1RCMjRYaFVuTkZodjZTczd1b192eHFHR3Bxd1pRTC11TDFzZmllZGNkRFA0TTdBV0M3ZWtiU1IybEJtb0Q3eVlyUTNB?oc=5",
+     "published": "Mon, 07 Dec 2026 09:57:14 GMT",
+     "sentiment": 0.459
+    },
+    {
+     "title": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5",
+     "published": "Tue, 08 Dec 2026 05:22:02 GMT",
+     "sentiment": 0.0
+    },
+    {
+     "title": "ICICI Bank Limited (IBN) stock price, news, quote and history",
+     "source": "Yahoo Finance Singapore",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNk1PczRZNVVwTC1Db0R2ckYtMllKMVNKMGhRNEI4Uk9EVlB1Z2hfeHVmVmQzamlSWFNTcVJEMV9Cb1A2dnFwSHh1ZnJMYUND?oc=5",
+     "published": "Mon, 07 Dec 2026 23:59:44 GMT",
+     "sentiment": -0.226
+    },
+    {
+     "title": "ICICI Bank Allots Shares Under Employee Stock Option Scheme",
+     "source": "marketscreener.com",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd092NmdZWWRaRTROcjlpdWNMNjlkaFJ2V1pHeGlZV01TR3QxZjU4elBEOUFCY3Y2Y01MS1ltYmxtWXVZcWRSbXFSMzFDMW1UTmpKWFA3d2lRUDBRejVxQTBvTHNxNmViQ1hmcFhiYy1XbWN6dUowc3RVM0Z2QjAtN0Zjd0lXZkR3ZFVMRXZzZXQ3YlhkcHVJMW01WXVxNW12ZFU5bEZHcDRGOXJxdVJCSFZn?oc=5",
+     "published": "Tue, 08 Dec 2026 06:26:14 GMT",
+     "sentiment": 0.296
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.026,
+    "count": 8,
+    "label": "NEUTRAL"
+   },
+   "win_prob": 54.4,
+   "expected_r": 0.12,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY ICICIBANK near \u20b91,665.30 (skip if it opens above \u20b91,718.91) \u00b7 SL \u20b91,620.62 \u00b7 T1 \u20b91,718.91 \u00b7 T2 \u20b91,772.52 \u00b7 Qty 2 for \u20b910k @1% risk"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharma",
+   "bar_date": "2026-12-09",
+   "cmp": 1937.1,
+   "day_chg": 0.89,
+   "vol_ratio": 0.8,
+   "vol_badge": "0.8x Vol Surge",
+   "volume_projected": false,
+   "rsi": 60.0,
+   "ema20": 1890.85,
+   "ema50": 1863.36,
+   "high20": 1970.0,
+   "dist_high_pct": 1.67,
+   "atr": 41.81,
+   "checks": {
+    "volume": false,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 3,
+   "passed": false,
+   "entry": 1937.1,
+   "stop": 1884.84,
+   "t1": 1999.81,
+   "t2": 2062.52,
+   "pivots": {
+    "P": 1930.43,
+    "R1": 1949.07,
+    "S1": 1918.47,
+    "R2": 1961.03,
+    "S2": 1899.83
+   },
+   "risk_per_share": 52.26,
+   "rr_t1": 1.2,
+   "rr_t2": 2.4,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": -0.22741243637601016,
+    "rsi": 60.02714650311198,
+    "dist_high_pct": 1.6700520007138324,
+    "ext_ema20": 2.4461067885039656,
+    "atr_pct": 2.15814096801594,
+    "day_chg": 0.8906237284342478,
+    "ret5": 2.1946703026081593,
+    "rs20": -1.9565112498236115,
+    "bias_score": 49.0,
+    "news_sent": 0.262,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 3.668245331521569
+   },
+   "r1_a": 0.28624746186986344,
+   "r2_a": 0.5724949237397269,
+   "news": [
+    {
+     "title": "Cipla vs Sun Pharma Share: P/E, ROE, Growth and Q2 FY27 Compared",
+     "source": "Univest",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xUmV0bWJ1Nkd3TFFWclFPSkdrcW1DRVluQ1JqaXFZcEdJQWo3N04zYjhTVnpRY1hZUVlGZUNsSk9EQmllWHUzeFU3OHZtSGpMbnR5aWUwUXZDYXdFRTZv?oc=5",
+     "published": "Wed, 09 Dec 2026 05:06:00 GMT",
+     "sentiment": 0.586
+    },
+    {
+     "title": "Stock to watch: Coal India, Sun Pharma, Zydus Lifesciences, SpiceJet",
+     "source": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0RYVE1VaDR5eGxPd2hCaWstYUFaaEE2emlNWUV6RVZyVV96Mm8ybEFWdnZqVm9nTGhNQnBiOUpiemFtX21QdUd4c3ZvdUUtN1N3YWhYRUt4VGs0U2s0OUM3RFYtMTBxZUVIc0NVbzdhMnl3c2E5RDMySEFYYm82X0EtaDd1cWxlaFZHbWJLVW5mUWRPVEU3RnRaaGpRSF9TVDdYeGVkb0tFWTBQTVBtMzQ5RGhhTEpUQ0NwQVZpWFdKWjQyeDVXUGJLMNIB0AFBVV95cUxQVUl0djUyRkZIcTBnZUtHNGJqVVdPR0hkaHMzMEdoQm10RHdmNkhKR0R2S0plYUtWQzBJRFN3UUR0YzdwR0hrczNaQk5GcFdzcjZMWmlmZUZROXBiWjhIcVRRWlk3RFFPQXdldTUwUkdGaWtaYlY3aVVMeHR6YUYyX004SWxWSXlZY2hXQVk5VUs3M2pkQzFWSVp6N3ZnLWIwb0lPRU1zMUNCLU9BT2FyMVZvbUxIaDBFM0dLcWJ5by1ULVdTOUJoc0ZNS09mMkFV?oc=5",
+     "published": "Mon, 07 Dec 2026 02:51:00 GMT",
+     "sentiment": 0.0
+    },
+    {
+     "title": "Top 14 Pharma Stocks To Buy In India December 2026",
+     "source": "Samco",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+     "published": "Tue, 08 Dec 2026 06:50:52 GMT",
+     "sentiment": 0.202
+    },
+    {
+     "title": "Laurus Labs, Sai Life, Wockhardt, Dr Reddy\u2019s shares surge up to 8% \u2013 what\u2019s powering pharma stocks on Dec 7?",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVUlfWjQzRUZ3WVlQMkVZZ3EtdjVSSWx2dHE1WGRWMnFJTFNEb3BSQ1hvZWpWRl9aYTF6MVF5TXhtNS1aVW9ZYzNvYVJFc19jOXV2LUpDY3hDMzJZVll5YU50LWFUY0YtSlhSTlY3dGJwa3lQUE9HTzMyeXFLR1N1SURfbnBvc3NCMG5aNnpJQnNKVnJQc2txRFNwTkg0TlJSbmxhNlkyblgxUkZPdHpsZ0U5VmNaMGxpYkxqOUpkbVF0SWxsNkpYSmpSa2xpcWtkVFhGOWRPV2g3NlBFV19iaDJzLVpLaUprblY3bXZKQ0oydw?oc=5",
+     "published": "Mon, 07 Dec 2026 09:15:38 GMT",
+     "sentiment": 0.612
+    },
+    {
+     "title": "Sun Pharma readies January rollout of aflibercept biosimilar Aflisite",
+     "source": "ETPharma",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZy1sRk5OTnNXX3RuZ2FQVVRVTkx3ZFpfMVJYcmJiaENNN0wwN0RtcGpOM2NSTGZsbUU1cEtJeXRnd05XOVY5YVJPZjJTOHJscnZEZDlLZGVOQ1Z1WXdkSW9ibG9HZmRZSThJTHlLV0RiS2FvZ3MxendydVBZZmlJRmJpRXU4UkdZbUEzd1BWZlR6c2lxMWEtQXNNWEEtVmZVa2gwSVh1YXU0RldhSGlfUlJDajhZYURsZkF5M05PYXFyX2xCcFZnY3ZfcTU1TUJuTDhyOTM3cEZpUGs1TmZtd3hVc1hNM19lSnZYRHpRWkV2UdIB8gFBVV95cUxQZy1sRk5OTnNXX3RuZ2FQVVRVTkx3ZFpfMVJYcmJiaENNN0wwN0RtcGpOM2NSTGZsbUU1cEtJeXRnd05XOVY5YVJPZjJTOHJscnZEZDlLZGVOQ1Z1WXdkSW9ibG9HZmRZSThJTHlLV0RiS2FvZ3MxendydVBZZmlJRmJpRXU4UkdZbUEzd1BWZlR6c2lxMWEtQXNNWEEtVmZVa2gwSVh1YXU0RldhSGlfUlJDajhZYURsZkF5M05PYXFyX2xCcFZnY3ZfcTU1TUJuTDhyOTM3cEZpUGs1TmZtd3hVc1hNM19lSnZYRHpRWkV2UQ?oc=5",
+     "published": "Tue, 08 Dec 2026 03:00:58 GMT",
+     "sentiment": 0.0
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.262,
+    "count": 8,
+    "label": "POSITIVE"
+   },
+   "win_prob": 54.4,
+   "expected_r": 0.12,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY SUNPHARMA near \u20b91,937.10 (skip if it opens above \u20b91,999.81) \u00b7 SL \u20b91,884.84 \u00b7 T1 \u20b91,999.81 \u00b7 T2 \u20b92,062.52 \u00b7 Qty 1 for \u20b910k @1% risk"
+  },
+  {
+   "symbol": "INDIGO",
+   "name": "InterGlobe Aviation",
+   "bar_date": "2026-12-09",
+   "cmp": 5655.0,
+   "day_chg": -0.35,
+   "vol_ratio": 0.64,
+   "vol_badge": "0.6x Vol Surge",
+   "volume_projected": false,
+   "rsi": 61.2,
+   "ema20": 5515.13,
+   "ema50": 5305.8,
+   "high20": 5765.0,
+   "dist_high_pct": 1.91,
+   "atr": 132.03,
+   "checks": {
+    "volume": false,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 3,
+   "passed": false,
+   "entry": 5655.0,
+   "stop": 5489.97,
+   "t1": 5853.04,
+   "t2": 6051.08,
+   "pivots": {
+    "P": 5646.0,
+    "R1": 5684.0,
+    "S1": 5617.0,
+    "R2": 5713.0,
+    "S2": 5579.0
+   },
+   "risk_per_share": 165.03,
+   "rr_t1": 1.2,
+   "rr_t2": 2.4,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": -0.43948520430417326,
+    "rsi": 61.18968184578855,
+    "dist_high_pct": 1.9080659150043366,
+    "ext_ema20": 2.53610026043265,
+    "atr_pct": 2.334701968081606,
+    "day_chg": -0.35242290748899174,
+    "ret5": 3.3820840950639752,
+    "rs20": 0.4754010773182049,
+    "bias_score": 49.0,
+    "news_sent": 0.154,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 3.668245331521569
+   },
+   "r1_a": 0.21965138156023,
+   "r2_a": 0.43930276312046,
+   "news": [
+    {
+     "title": "Interglobe Aviation Share Price - Live NSE: INDIGO Stock Price & Chart",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjamxKNHRzV3pMT2NjN2IxVlE3SmI1Rk56SEczNl92RXJ2Z1JQSVZuVzMwdW93MjJUU1JSbHVsUG1oeVBOMFUzOEdRdVQyYU9YV2Q5UFVVYjhIUTlVWGJVUFR6MmNZR3dnLUNRb0JXNA?oc=5",
+     "published": "Tue, 08 Dec 2026 06:05:47 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "Weekly Recap: Sell downgrade and market share rises to 66.2%",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ19yNDZBeFctZUx5QjFscWZjcTBEU2pXR1JVZngtQzc1SDZaejR5allkNFAtRWR1ZV8tTFVMSm5BbXczU01PYmwzYThVeV9zUzVDS1BtX2gxd3c2a1kwRktDOXFUZ0ZsTXQ4SkQzUVk3Y1lvQUZJb3FORDE0dEtSYmFQc05BSHRtMDNMLWpvSWZ1ME5QYmo0LWRUbGowQlNxQ09vanZHMlhETEVlcUV6b2RPa3hRSlJwTjNEMg?oc=5",
+     "published": "Mon, 07 Dec 2026 01:00:00 GMT",
+     "sentiment": -0.202
+    },
+    {
+     "title": "INDIGO Share Price near 52-week high: price and valuation",
+     "source": "Univest",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFhHSzNKTHZRbUJXRkpqNEVuMDdaREYxR25EcGZpekwzVTROSWM0R1hTU1kxUHRhdHNjZzNvTkszdUVfOFBNV3g0cnhEWTVYNDRiME0tQ3BYc3JtNGt0R0F0ZFFHLWZzTzgxV3d1dVgyMnR0amJJaTNWbWRVUWZ0YjR4cV8wS1ZhemFGWmZJY0xKcUJfSzdmdg?oc=5",
+     "published": "Mon, 07 Dec 2026 10:08:00 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "Sensex drops 71 pts on profit taking in banking, pharma shares ahead of US Fed decision",
+     "source": "Daily Excelsior",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3JtY2ZJVGx1Z0pRMEFFSmUwNG1yak9KdHhlUHFVZVMxWjNWenFPYXNFTHR0QWFWS2VPc1J0REFCNmMtX3p1bTBsUUllN1lLWmd2cmRjNzZEYzNYZndhc2ZpZEZIQl8zdUVObUNzV2NrVWZyRjgxc1VZOGxrbDRJcUVkRWdHOF9TTzczRUJwX1NURDRqNlE0amN1dkVYZTBtZTJfZjVqNVZDSVlFclZoYTdMYjJNb1MzMXI3OW9R0gG-AUFVX3lxTFBTcm1jZklUbHVnSlEwQUVKZTA0bXJqT0p0eGVQcVVlUzFaM1Z6cU9hc0VMdHRBYVZLZU9zUnREQUI2Yy1fenVtMGxRSWU3WUtaZ3ZyZGM3NkRjM1hmd2FzZmlkRkhCXzN1RU5tQ3NXY2tVZnJGODFzVVk4bGtsNElxRWRFZ0c4X1NPNzNFQnBfU1RENGo2UTRqY3V2RVhlMG1lMl9mNWo1VkNJWUVyVmhhN0xiMk1vUzMxcjc5b1E?oc=5",
+     "published": "Tue, 08 Dec 2026 22:53:09 GMT",
+     "sentiment": 0.494
+    },
+    {
+     "title": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision",
+     "source": "The Hindu",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd2hady12RlphWnpWRWFwWmg0bThaM3dvWWw3RHhoWnY1YURaakNBNFRmQS0zSy1MXzhkeWdXU3RDUjVNZnBGdGNxamRXRmh5aDA0ZFA4X2xVdVZpN2lXbWpKdGFOQ1VfRWtIeWxNckpfU0NrM1ByN3JIX3BxVEpRd1dxbXJqZUQ3NkdwUTh3T1preHlldjQ1Q2FrX0RGaEFULXNFOFBpSHVuUUhNX2RGTnNMU0NZbzNxWmNqaV9MU3BzMjNsa2tmOWV5SmhoVk94SUJNWW1NMXdDUC04ajJ2TlZZa0VIdENKaWs2etIB7AFBVV95cUxNd2hady12RlphWnpWRWFwWmg0bThaM3dvWWw3RHhoWnY1YURaakNBNFRmQS0zSy1MXzhkeWdXU3RDUjVNZnBGdGNxamRXRmh5aDA0ZFA4X2xVdVZpN2lXbWpKdGFOQ1VfRWtIeWxNckpfU0NrM1ByN3JIX3BxVEpRd1dxbXJqZUQ3NkdwUTh3T1preHlldjQ1Q2FrX0RGaEFULXNFOFBpSHVuUUhNX2RGTnNMU0NZbzNxWmNqaV9MU3BzMjNsa2tmOWV5SmhoVk94SUJNWW1NMXdDUC04ajJ2TlZZa0VIdENKaWs2eg?oc=5",
+     "published": "Tue, 08 Dec 2026 11:14:16 GMT",
+     "sentiment": 0.494
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.154,
+    "count": 8,
+    "label": "POSITIVE"
+   },
+   "win_prob": 54.4,
+   "expected_r": 0.12,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY INDIGO near \u20b95,655.00 (skip if it opens above \u20b95,853.04) \u00b7 SL \u20b95,489.97 \u00b7 T1 \u20b95,853.04 \u00b7 T2 \u20b96,051.08"
+  },
+  {
+   "symbol": "LUPIN",
+   "name": "Lupin",
+   "bar_date": "2026-12-09",
+   "cmp": 2124.0,
+   "day_chg": 0.88,
+   "vol_ratio": 0.64,
+   "vol_badge": "0.6x Vol Surge",
+   "volume_projected": false,
+   "rsi": 62.6,
+   "ema20": 2061.2,
+   "ema50": 2053.33,
+   "high20": 2164.9,
+   "dist_high_pct": 1.89,
+   "atr": 42.62,
+   "checks": {
+    "volume": false,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 3,
+   "passed": false,
+   "entry": 2124.0,
+   "stop": 2070.73,
+   "t1": 2187.93,
+   "t2": 2251.86,
+   "pivots": {
+    "P": 2113.1,
+    "R1": 2134.9,
+    "S1": 2102.2,
+    "R2": 2145.8,
+    "S2": 2080.4
+   },
+   "risk_per_share": 53.27,
+   "rr_t1": 1.2,
+   "rr_t2": 2.4,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": -0.45188352200895354,
+    "rsi": 62.592256600717526,
+    "dist_high_pct": 1.8892283333502493,
+    "ext_ema20": 3.0469682599610026,
+    "atr_pct": 2.006567588129629,
+    "day_chg": 0.8834472555804718,
+    "ret5": -0.5897265318892231,
+    "rs20": 1.220643557367329,
+    "bias_score": 49.0,
+    "news_sent": 0.17,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 3.668245331521569
+   },
+   "r1_a": 0.25575111994407224,
+   "r2_a": 0.5115022398881551,
+   "news": [
+    {
+     "title": "SYMBIOTEC PHARMALAB LTD Share Price",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqcnJaSEFvclY0cGdWNDE1NW1CakpFMS1FM2NfaUVxTExGZFUzeEVVTzZhZ2FJcFhLSTRreGlNWmd3dVNzQkJJazMzUkwxQmNjaTVLczN2SDMtWm1xalhzRE84VXg1ZVlpODJNYlUxdw?oc=5",
+     "published": "Wed, 09 Dec 2026 00:19:11 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "Wockhardt Share Price - Live NSE: WOCKPHARMA Stock Price & Chart",
+     "source": "Upstox",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSUpYSjBrOENLa0YxcTduZDFxN2lqa0lGQ1kxN1hzX1lzbXBGYzdKRGVnZ3J1RVlINDlpc3V4NUY0bmlBR0RJVU8wZUtIVi13MVljdGNSeWtKVW81clU4eTRfeFh4cFE?oc=5",
+     "published": "Tue, 08 Dec 2026 14:55:02 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "Dr. Reddy's Laboratories rallies Monday, outperforms competitors",
+     "source": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzQzcXpHZVZQQ1MxZHd5ZWthaEtJMThIM1g4SFhtbktDOE41WmI0WklFbDY2X21kdVVnYU9pRzM5UEIyNGUtNFZ0c3drNDVLZVh3bVc1MG5YUWZYc1c0V1BoR0hROHRERU1GQXhua3BxS3ZSamg2dkJhT2RfS0tHeGxKMXhOVnNfcFRIUjdCMFBpc2VMVGtBb3Y0eWowcnJKc3JLUmJnZFBIaFBKMGYxNjJXYnhNTS02NFE?oc=5",
+     "published": "Mon, 07 Dec 2026 10:30:00 GMT",
+     "sentiment": 0.382
+    },
+    {
+     "title": "NDTV Indian Of The Year 2026: NSE's Ashishkumar Chauhan Named Business Leader Of The Year",
+     "source": "NDTV Profit",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTEMzTm9xX29kck1vbm1ueTR3OFlic0VPQUxCenpzTlBRdTdHTXpwNEpjUlFfTkNoSDlqejk5RkxTVkhic1FhTnhqWTVza29BRnc3aWJjRW9uZmNtWTNpbmxFUDhzRDdrUE1mQjlIemF6OHFhUDQ3aVVoR0lmZncyUlpYdDFNay1tajhZRWJpYXJLQmlybzJuLUhWOWpNb184em5Ld2hZLVZ2NnQzYVdSSDJFYktic2ZXMkdnRUVqZUI5Vy1KZjgwMDlKcUTSAdQBQVVfeXFMUE1JQVRUVVhfYXJ0U1p2bXRManlOWE4yTnVfWFpEMl9IcExRdERWNHJOOHZzdndvZjlya2lIQ2x4UHlrVEFjVmtGR3hoRGtOZVVRVWk0bllESnk4aFl3cEVPR2t4dWt5OG1NSzBheF9QRENnZVNtd3Z0ZnhQOTFPWlNjQ2doRkdiWjVvalNWUE84UnBDdUVNa0dPdWpINVJRMkpnM21LMU1mNUplck1pZ29BTEFXZWxSR1JGTklTSWdQNTBVSzJwMS1qcm51aVh1TjdRUUI?oc=5",
+     "published": "Mon, 07 Dec 2026 16:37:33 GMT",
+     "sentiment": 0.0
+    },
+    {
+     "title": "Top 14 Pharma Stocks To Buy In India December 2026",
+     "source": "Samco",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSmxaNUxpT2wtdzdBOEMwZ18tbzhmM3NVOXN1RXlaTy1wR1N2SmZRb0RKSlZPSUpvRnhxaTlHQnBpYXV5X2RhNHNlYnEtYjctblphSkpUbWJHRDRoRWZwY3ZXMmMwRlBYZWR2TFhMcUhHU0lOd19VVmY4a0pxYUF2djNyOWp0TE9Rc0E?oc=5",
+     "published": "Tue, 08 Dec 2026 06:50:52 GMT",
+     "sentiment": 0.202
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.17,
+    "count": 8,
+    "label": "POSITIVE"
+   },
+   "win_prob": 54.4,
+   "expected_r": 0.12,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY LUPIN near \u20b92,124.00 (skip if it opens above \u20b92,187.93) \u00b7 SL \u20b92,070.73 \u00b7 T1 \u20b92,187.93 \u00b7 T2 \u20b92,251.86 \u00b7 Qty 1 for \u20b910k @1% risk"
+  },
+  {
+   "symbol": "EICHERMOT",
+   "name": "Eicher Motors",
+   "bar_date": "2026-12-09",
+   "cmp": 8229.0,
+   "day_chg": -0.21,
+   "vol_ratio": 0.61,
+   "vol_badge": "0.6x Vol Surge",
+   "volume_projected": false,
+   "rsi": 64.3,
+   "ema20": 7986.96,
+   "ema50": 7741.62,
+   "high20": 8360.0,
+   "dist_high_pct": 1.57,
+   "atr": 188.55,
+   "checks": {
+    "volume": false,
+    "momentum": true,
+    "trend": true,
+    "breakout": true
+   },
+   "checks_passed": 3,
+   "passed": false,
+   "entry": 8229.0,
+   "stop": 7993.31,
+   "t1": 8511.82,
+   "t2": 8794.65,
+   "pivots": {
+    "P": 8194.33,
+    "R1": 8278.67,
+    "S1": 8144.67,
+    "R2": 8328.33,
+    "S2": 8060.33
+   },
+   "risk_per_share": 235.69,
+   "rr_t1": 1.2,
+   "rr_t2": 2.4,
+   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
+   "features": {
+    "log_vol_ratio": -0.4912660536772849,
+    "rsi": 64.27751121138328,
+    "dist_high_pct": 1.5669856459330143,
+    "ext_ema20": 3.030486010358091,
+    "atr_pct": 2.291282719247088,
+    "day_chg": -0.2061605626970664,
+    "ret5": 1.59259259259259,
+    "rs20": 4.196481369225591,
+    "bias_score": 49.0,
+    "news_sent": 0.294,
+    "mkt_above50": 1.0,
+    "mkt_ret20": 3.668245331521569
+   },
+   "r1_a": 0.2634142537964439,
+   "r2_a": 0.5268285075928781,
+   "news": [
+    {
+     "title": "Ashok Leyland vs Eicher Motors Share: P/E, ROE and Q2 FY27",
+     "source": "Univest",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rVEVnWlZLSU00Tm9WX1I3Rm42NzREcHhHWHdoMllMbnM5UDR6Q1ZOMjU2bGVtc1ZzR1FQTWhaUGdXX203ZTdwLUswc1NIbDBtdDZJT1Z6ZmNVTnk3aWh4MWZOSFllX01UMjczbHVB?oc=5",
+     "published": "Wed, 09 Dec 2026 05:10:00 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "JPMorgan spots two key triggers for Eicher Motors\u2019 next growth phase; shares rise",
+     "source": "CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBPRDN4ak1BSmxSTXh2dTdWU1R6NnZEbzk2RWpDN0hZYjNad3V1Z3dBcXFkdUhXVEJkNjdMeUJGX29Cc0JZSk9JNDdYMVJ3dXhGYmxLOS16QW40cmZKOXo5eWhWR3RiR2YtY2JSazJtenUtUlZ5azU4Z3BaUkRVYjR0LUREMFZobGNySjltWVpLX1BJdk1UeEktX0tuaVh3REdlNlk1RE1yT0Y2MW1SU2NBZ3dHQk9hbnUtaGpiTlozZmh5T3BrRmt5R3VaLWVkZHpfbVdEY2VkRU52Vk41Tk9xeXE4clZhbW5UT3N30gHzAUFVX3lxTE14ckxzOHkwb3VKbEZfUEhJcE9kX3RObHREY2c5R3BoZVo0RERra2RBUEpfcElUMjZYV0o0cG9MY3dIX2NsWDFGcGdfS3hvZmVYeHNQLWpsWDZKUDc2RlFGWnVhOVFxWWs1TlpZZllDSDU4cTh6bkVlTXVQYXY1dVRjX3VzTzNWcG95NWpLSmxsZHEzU1dxd3dyMTJnaTk3ZUFGTkd4TWhzbExwVE4tMExaSUFFY213MVZObFpVMnZseUN1TDNqT2VJOHAzNEpnZ1pyVE5rbGNUc2E3bFZ5SkhBTW5PQXQxVkpvSmwyZDhGR2N1OA?oc=5",
+     "published": "Tue, 08 Dec 2026 07:02:20 GMT",
+     "sentiment": 0.586
+    },
+    {
+     "title": "Wipro, HSCL, Astra Microwave, Nilkamal, Eternal, Eicher Motors, ITC Hotels Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?",
+     "source": "YouTube",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyRUpQMFJqWTN5U2JCLUpyd2VMOFRtWEZpaUpQRG56QmZUdGxFSWJndVJSQWNvUWFrS0NVaGVtY1RQdw?oc=5",
+     "published": "Tue, 08 Dec 2026 12:30:22 GMT",
+     "sentiment": 0.296
+    },
+    {
+     "title": "JPMorgan spots two key triggers for Eicher Motors\u2019 next growth phase; shares rise - CNBC TV18",
+     "source": "LinkedIn",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlduMGFWYmF4M3N2YXB2cUZhNlhXb0xhWHI1UHZfYjZWeVhzTVVPSTZwVHMwQVJoLVlVT1ZxRGVsXzZjYmp3VlF3ZHhoMGVOanYwNGFCemJGbHRUSnNreHdHb1FZVlpZN3hOTXVuZjVXdlU2cE5tZ28xOEdsNE90SkpBQXpZTGJ5SUVyUHE1bXduUEpZazlZUDd0cFlROFlGZGR2bjdORFFNLURId3V5bERUeHZuUUdf?oc=5",
+     "published": "Tue, 08 Dec 2026 07:12:02 GMT",
+     "sentiment": 0.586
+    },
+    {
+     "title": "VECV Eyes 10% Share of Multi-Axle and Tractor-Trailer Market with Pro 7000",
+     "source": "Autocar Professional",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUw1SFdvamdYVHVVZUJyeFlwOGZuWmI4MHVXb1hnaFg3ZEczemNpV1l6QVJlZDcwNm9kVFZrcXZOYmYwX2JCYWdiczZxMGRTQ0ZHdDA4QTRyM2RfRTVjU2Q5NXNCNnVNU0NnckJjdmRCWjBfNHFSa1VaNUVQaTltUFU3MVpQX0JuU2FSZktPNFNYZlltQ2pQVGJvcUd0QmlzTDBIRjN2eGdPMW1Pc3FENXdlWE82eXlGWklB0gHDAUFVX3lxTE5IYW0wQ1Y1TVZWTWFLaVpqUlZsX0swclZvbW03NXNXU19wSnVHTVM0ZVVNcUFTTmV3Vkw1TmxfMGxLVVBNc0tfbDRZUEdIVmZDQXpWOEJnTWdGVVhScEhKOHBRWDViSnBRMS0tcTlpSlZob0ZKR1RWNHNSWWlreFFqcXE2NlZ0OU9VV1MyUUVObVdNN2VMajlTVnRpWGZHM3BBRDBfNE1kSXlBd05YcVd0TDlTLWZKTnhBQzlDaFRWYUtHQQ?oc=5",
+     "published": "Wed, 09 Dec 2026 06:30:56 GMT",
+     "sentiment": 0.296
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.294,
+    "count": 8,
+    "label": "POSITIVE"
+   },
+   "win_prob": 54.4,
+   "expected_r": 0.12,
+   "model_used": false,
+   "grade": "B",
+   "skip_reason": null,
+   "action": "BUY EICHERMOT near \u20b98,229.00 (skip if it opens above \u20b98,511.82) \u00b7 SL \u20b97,993.31 \u00b7 T1 \u20b98,511.82 \u00b7 T2 \u20b98,794.65"
   },
   {
    "symbol": "ETERNAL",
    "name": "Eternal Zomato",
-   "bar_date": "2026-12-08",
-   "cmp": 379.4,
-   "day_chg": 0.11,
-   "vol_ratio": 0.68,
-   "vol_badge": "0.7x Vol Surge",
+   "bar_date": "2026-12-09",
+   "cmp": 402.35,
+   "day_chg": 6.05,
+   "vol_ratio": 3.9,
+   "vol_badge": "3.9x Vol Surge",
    "volume_projected": false,
-   "rsi": 62.4,
-   "ema20": 367.38,
-   "ema50": 350.78,
-   "high20": 383.35,
-   "dist_high_pct": 1.03,
-   "atr": 9.63,
+   "rsi": 72.1,
+   "ema20": 370.71,
+   "ema50": 352.8,
+   "high20": 405.65,
+   "dist_high_pct": 0.81,
+   "atr": 10.82,
    "checks": {
-    "volume": false,
-    "momentum": true,
+    "volume": true,
+    "momentum": false,
     "trend": true,
     "breakout": true
    },
    "checks_passed": 3,
    "passed": false,
-   "entry": 379.4,
-   "stop": 367.36,
-   "t1": 393.84,
-   "t2": 408.29,
+   "entry": 402.35,
+   "stop": 388.83,
+   "t1": 418.57,
+   "t2": 434.8,
    "pivots": {
-    "P": 379.47,
-    "R1": 383.28,
-    "S1": 375.58,
-    "R2": 387.17,
-    "S2": 371.77
+    "P": 396.5,
+    "R1": 411.5,
+    "S1": 387.35,
+    "R2": 420.65,
+    "S2": 372.35
    },
-   "risk_per_share": 12.04,
+   "risk_per_share": 13.52,
    "rr_t1": 1.2,
    "rr_t2": 2.4,
    "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
    "features": {
-    "log_vol_ratio": -0.387488035736381,
-    "rsi": 62.39627597365443,
-    "dist_high_pct": 1.0303899830442271,
-    "ext_ema20": 3.2729441432757467,
-    "atr_pct": 2.537993317649275,
-    "day_chg": 0.10554089709762238,
-    "ret5": 1.5524608677006668,
-    "rs20": 0.8591260088307129,
-    "bias_score": 25.0,
-    "news_sent": 0.0,
+    "log_vol_ratio": 1.3607039035989037,
+    "rsi": 72.0521212677354,
+    "dist_high_pct": 0.8135061857811481,
+    "ext_ema20": 8.535898112634687,
+    "atr_pct": 2.688294044888869,
+    "day_chg": 6.049028090731312,
+    "ret5": 7.695396019890333,
+    "rs20": 7.034737909630695,
+    "bias_score": 49.0,
+    "news_sent": 0.42,
     "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
+    "mkt_ret20": 3.668245331521569
    },
-   "r1_a": 0.4032894581035628,
-   "r2_a": 0.8065789162071139,
-   "news": [],
-   "news_sentiment": null,
-   "win_prob": 52.1,
+   "r1_a": 0.8459408983562887,
+   "r2_a": 1.6918817967125774,
+   "news": [
+    {
+     "title": "Eternal shares jump over 7% to a record high - Here is what is aiding the upmove",
+     "source": "CNBC TV18",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlU0ZWJ4Y2hBbVhrYzFaa3BaZmt5RThvTHYySkJWNnBwMGdVZUlTeTNiV0ZOd0FSMU1Ed19QcGRxaHZObHFCMWpoODduZEFaNG11bllXZ3ZDTUN3T3otRXZUeFpVc25tdlJMUWFvVGNpaUlid1lGZ1E0OFg1aGswU3RnTmFMb1NyQlYtQ2VPVTF1cWhnRG9CYVhzQzhaZWRnOHkzc0RwRGx4Yy1CZzFSRW11QkJ6RGdQdTZJZ2dkRGlDdjFjNHFXQ1V30gHPAUFVX3lxTE1zQ1ZqN2FTV205T2RMRTdvb1JENG9VUXVEMHpZemtaVFNVZzRYRWtzTy1zcHJxbVM5dmp2XzJpMFBSQldCbFJKSWxtSWMwNUVZakxDM3ZDLWN5bnB5dTFTLVotZ1NpblhGRmR6RmhmTTNSdkFFNVpYTzhTeEUwRzZSOFF5X2hwd2pWVHR6R092cDZ0aW9rQ3l4VlBuUDRCRDZpaklMRjdUSjJVcy1pWlhKNno4WDljblFrSTBPTlBIaUtibWxrdzEwZ3hIY1ZaTQ?oc=5",
+     "published": "Wed, 09 Dec 2026 07:35:42 GMT",
+     "sentiment": 0.494
+    },
+    {
+     "title": "Swiggy, Eternal can both win from Instamart scaleback: Elara analyst explains how",
+     "source": "The Economic Times",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONEJWaGU0dG9vaENxZUtjLW4zZUpVZXAtWklQdm1ubmpNYXE2azVOTENJTHA3Z0tJQW9xaVN3cXVzVkdfdVdkOFk2dkZobUFheW1YZFpBSVNET3dVNWJrNF9yNWI3R05EZ0gxWTNPSXRHbDVCTlZhMFh1RXZxNFhYQi0wbmNwWEZ3Z0g0bDBuMlhUVjcwTVFheENwNWNSN1hXTEJ2THhSbVA1UndsdWNUbVBXUTktRzMtcTdvYlhkN2JVSE9ZdDlPd1pkUGZpd19WcThJWG4yeS1kT1Mzc0xGU3IxSTdOZGdD0gHuAUFVX3lxTE51emNjcTI5SVNLSkQ3ZWU5eHl3RzItQnJYRDE5ZFFoMHNVWXNyaEJKMFFzQWJybm9YVDMwei1Jdm1rQnUwRzZONHowREdWOThvajd2VHJDMDhxQnhiVzA0Rk1mWVVVTTlaT3FGT0V0R2lWeE1MSGtmNHc3clhOVS1VSGs5alVuX2FkWk1fMTl4cmoxUE5IX05LdXd1ZEpyUmVLMDF3SXdFcnl0UjBLQnpPMHVYTFB6eXZsYVhhcm9Ta1d5WVBpSmJqLS1LUmhDMjlNUTc4YkFKTTRjNXI0UDBzaVVhQm5Bak5SZWFrTmc?oc=5",
+     "published": "Wed, 09 Dec 2026 07:56:27 GMT",
+     "sentiment": 0.586
+    },
+    {
+     "title": "Stock Market Update 9 December 2026: Sensex Gains Over 300 Points; Nifty 50 Below 25,950 in Early Trading",
+     "source": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZWNjaEs0c3ZaVjd5TUhTb2F5dG1DUVhyM1ZTVzI5Q0R6dFlLUjZCSmNVTDJMejFraWN0cGhhZER3Vk5lSEc5NkRUZ2dEOWJxa0ZQWHk1ZXRRajFib2tSa1VsM2VzY3lPdlRkOXpQaHZUTUZHb0dqdkwxUlQ0S0JvSEtkRF9KVXBhR1VhMUZ5cV9YZjg1eWdPTG03bkticUViZWQtTkdvUHI4RUZlNnd4ZzhzMHJZWlRmVmRDWmJvVElrM3gydmVhUGVodXBYV0lvV1dPU2JwMHJnYy1rd1E?oc=5",
+     "published": "Wed, 09 Dec 2026 04:59:55 GMT",
+     "sentiment": 0.599
+    },
+    {
+     "title": "Zee Business. . Swiggy \u0915\u093e 10 \u0936\u0939\u0930\u094b\u0902 \u092e\u0947\u0902 \u092c\u0902\u0926 \u0939\u094b\u0917\u093e Instamart\n\nSwiggy \u0915\u094d\u092f\u094b\u0902 \u092c\u0902\u0926 \u0915\u0930\u0947\u0917\u0940 Instamart?\n\nSwiggy \u0915\u093e \u0917\u094d\u0930\u094b\u0925 \u0915\u0947 \u0932\u093f\u090f \u0915\u094d\u092f\u093e \u0939\u0948 \u092a\u094d\u0932\u093e\u0928?\n\n#Swiggy #Instamart #SwiggyInstamart #QuickCommerce #SwiggyShare #GrowthStrategy #BusinessUpdate #Blinkit #Eternal #StockMarket #StockInAction #BusinessNews",
+     "source": "Facebook",
+     "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQaVBGTEc5Q0g0TzBDNmZ0S18zRmZnR0s4OTNJS05qOHBhZHJTNHRqVW5rd2xfSmJvWnVwc29MZGdRdTNNSmhYUHpSYU9kenlCWUZuRXFCQm1QNHFLNGp2NkxEY21CYWdOeTFXR2lyM3l0QmxnQ2ZGUnJZVlhLNjByakJGLS1IU0R5eTdtSmVTd3hQcVYwRXExbTY5VTd5bDhGUDNSWWF4TnpqNGFZQU1OTm1rWndVSWhnRGlGRFNuLUFSZ1h4cUYyUHBoVlNsX0I1OXpoeTZMZkNTMFUxV2g0Q0tEOEdwOUEtRkVraTVnZmNwNWROVXVvQWJEZVk2Vi1pN0ZybTVrdWhQWDZXaUhQdVRHckpGa0ZsX3REQktfLUVDUjl5eXJIc1AzUUFXRktDSk02X2lGVm9oVjhXMjJ3aXpKNXZ2cnJNTHdiLVFGaWhPa2N1dkhZaThBTGg3TlAwWGtGYlRIZURJUkVscmZJSW1IaEg3UF9LZGdLN3V2N3VZM0xMd011bUFSRUZSS24tQTgxYU1mU0RYTU1nbFh5RzJuT3ZjcFNSb3ZiX1ViU25ydi1xdi1UN1BVTzkxV0dDZGRtaXdpZFVnVGthLUs3VnNXaFNVVkhIX1dTSURIX3owb0NpTGhLVE9MWU5vS2w3NTZzMzRuN2ZVbTNSQTg1NGdxekRYUHBoRWJOMV9vZlpYb3B0MFRmTFlkRXRCNktLenc?oc=5",
+     "published": "Wed, 09 Dec 2026 09:24:12 GMT",
+     "sentiment": 0.0
+    }
+   ],
+   "news_sentiment": {
+    "score": 0.42,
+    "count": 4,
+    "label": "POSITIVE"
+   },
+   "win_prob": 54.4,
    "expected_r": 0.12,
    "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY ETERNAL near \u20b9379.40 (skip if it opens above \u20b9393.84) \u00b7 SL \u20b9367.36 \u00b7 T1 \u20b9393.84 \u00b7 T2 \u20b9408.29 \u00b7 Qty 8 for \u20b910k @1% risk"
-  },
-  {
-   "symbol": "JSWSTEEL",
-   "name": "JSW Steel",
-   "bar_date": "2026-12-08",
-   "cmp": 1353.3,
-   "day_chg": 0.48,
-   "vol_ratio": 0.66,
-   "vol_badge": "0.7x Vol Surge",
-   "volume_projected": false,
-   "rsi": 60.7,
-   "ema20": 1321.49,
-   "ema50": 1299.78,
-   "high20": 1366.7,
-   "dist_high_pct": 0.98,
-   "atr": 28.82,
-   "checks": {
-    "volume": false,
-    "momentum": true,
-    "trend": true,
-    "breakout": true
-   },
-   "checks_passed": 3,
-   "passed": false,
-   "entry": 1353.3,
-   "stop": 1317.27,
-   "t1": 1396.53,
-   "t2": 1439.77,
-   "pivots": {
-    "P": 1349.67,
-    "R1": 1358.63,
-    "S1": 1344.33,
-    "R2": 1363.97,
-    "S2": 1335.37
-   },
-   "risk_per_share": 36.03,
-   "rr_t1": 1.2,
-   "rr_t2": 2.4,
-   "trail_rule": "After T1: book half, move SL to entry, trail 0.5\u00d7ATR below highest close.",
-   "features": {
-    "log_vol_ratio": -0.4183370076031253,
-    "rsi": 60.68377539893763,
-    "dist_high_pct": 0.9804603534510465,
-    "ext_ema20": 2.4070310435406084,
-    "atr_pct": 2.1297724896136607,
-    "day_chg": 0.4751633729253024,
-    "ret5": 1.4924235204421876,
-    "rs20": -3.895617753531988,
-    "bias_score": 25.0,
-    "news_sent": 0.0,
-    "mkt_above50": 1.0,
-    "mkt_ret20": 3.615610705097927
-   },
-   "r1_a": 0.1850424769449487,
-   "r2_a": 0.37008495388988943,
-   "news": [],
-   "news_sentiment": null,
-   "win_prob": 52.1,
-   "expected_r": 0.12,
-   "model_used": false,
-   "grade": "B",
-   "skip_reason": null,
-   "action": "BUY JSWSTEEL near \u20b91,353.30 (skip if it opens above \u20b91,396.53) \u00b7 SL \u20b91,317.27 \u00b7 T1 \u20b91,396.53 \u00b7 T2 \u20b91,439.77 \u00b7 Qty 2 for \u20b910k @1% risk"
+   "grade": "C",
+   "skip_reason": "Already up 6.05% today: reversal risk",
+   "action": "BUY ETERNAL near \u20b9402.35 (skip if it opens above \u20b9418.57) \u00b7 SL \u20b9388.83 \u00b7 T1 \u20b9418.57 \u00b7 T2 \u20b9434.80 \u00b7 Qty 7 for \u20b910k @1% risk"
   }
  ],
  "scanned": 82,
