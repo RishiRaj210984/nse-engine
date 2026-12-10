@@ -1,54 +1,46 @@
 {
- "generated_at": "2026-12-10T21:28:10.109870+05:30",
+ "generated_at": "2026-12-11T00:07:31.801612+05:30",
  "target_session": "2026-12-11",
  "reference_date": "2026-12-10",
  "us_session_used": "2026-12-10",
  "tickers": [
   {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "last": 7139.44,
-   "change": -1.634,
-   "change_unit": "%",
-   "as_of": "2026-12-10"
-  },
-  {
    "name": "Nasdaq",
    "symbol": "^IXIC",
-   "last": 23694.32,
-   "change": -1.534,
+   "last": 23396.69,
+   "change": -2.771,
    "change_unit": "%",
    "as_of": "2026-12-10"
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "last": 49686.86,
-   "change": -2.066,
+   "last": 49309.65,
+   "change": -2.81,
    "change_unit": "%",
    "as_of": "2026-12-10"
   },
   {
    "name": "US 10Y Yield",
    "symbol": "^TNX",
-   "last": 4.95,
-   "change": 0.01,
+   "last": 4.91,
+   "change": -0.022,
    "change_unit": "pts",
    "as_of": "2026-12-10"
   },
   {
    "name": "Crude Oil",
    "symbol": "CL=F",
-   "last": 81.7,
-   "change": -0.378,
+   "last": 81.78,
+   "change": -0.28,
    "change_unit": "%",
    "as_of": "2026-12-10"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 105.45,
-   "change": 0.764,
+   "last": 105.47,
+   "change": 0.785,
    "change_unit": "%",
    "as_of": "2026-12-10"
   },
@@ -57,6 +49,14 @@
    "symbol": "^N225",
    "last": 59354.99,
    "change": -1.095,
+   "change_unit": "%",
+   "as_of": "2026-12-09"
+  },
+  {
+   "name": "Hang Seng",
+   "symbol": "^HSI",
+   "last": 22443.29,
+   "change": -0.485,
    "change_unit": "%",
    "as_of": "2026-12-09"
   },
@@ -86,61 +86,82 @@
   }
  ],
  "bias": {
-  "label": "RANGEBOUND",
-  "score": 1,
-  "z": 0.012,
-  "model_z": -0.307,
-  "predicted_nifty_move_pct": -0.24,
-  "typical_daily_move_pct": 0.771,
+  "label": "BEARISH",
+  "score": -44,
+  "z": -0.475,
+  "model_z": -0.754,
+  "predicted_nifty_move_pct": -0.56,
+  "typical_daily_move_pct": 0.749,
   "source": "pre-open global snapshot",
   "india_vix": 14.52,
   "components": [
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.67,
-    "contribution_pct": -0.225
-   },
-   {
     "feature": "es",
     "label": "S&P 500 futures",
-    "value": -0.6,
-    "contribution_pct": -0.203
-   },
-   {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": -0.99,
-    "contribution_pct": 0.096
-   },
-   {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": -0.94,
-    "contribution_pct": 0.039
+    "value": -2.05,
+    "contribution_pct": -0.736
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.21,
-    "contribution_pct": 0.036
+    "value": -1.37,
+    "contribution_pct": 0.245
    },
    {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -0.44,
-    "contribution_pct": 0.036
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.69,
+    "contribution_pct": -0.238
+   },
+   {
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 0.91,
+    "contribution_pct": 0.186
+   },
+   {
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": -2.38,
+    "contribution_pct": 0.141
+   },
+   {
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": -1.26,
+    "contribution_pct": -0.139
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.161,
+   "score": 0.141,
    "count": 40,
    "label": "POSITIVE"
   },
   "weight": 0.297,
   "headlines": [
+   {
+    "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
+    "published": "Thu, 10 Dec 2026 23:06:57 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "SAT asks Sebi to share additional data sought by Jane Street",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms",
+    "published": "Thu, 10 Dec 2026 22:56:45 +0530",
+    "sentiment": 0.296
+   },
+   {
+    "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
+    "published": "Thu, 10 Dec 2026 21:32:56 +0530",
+    "sentiment": 0.402
+   },
    {
     "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
     "source": "ET Markets",
@@ -170,11 +191,11 @@
     "sentiment": 0.818
    },
    {
-    "title": "Dow plunges 850 pts, S&amp;P falls 1% after Fed signals more aggressive stance on rates: Stock Market Live Update",
+    "title": "S&amp;P 500 tumbles 2%, Dow drops 1,200 points in a near wipeout on Wall St: Stock Market Live Updates",
     "source": "ET Markets",
     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
     "published": "Thu, 10 Dec 2026 18:49:09 +0530",
-    "sentiment": -0.743
+    "sentiment": -0.459
    },
    {
     "title": "Ashiana Housing inks pact to build senior living homes with Rs 1k cr revenue potential in Bengaluru",
@@ -203,37 +224,16 @@
     "link": "https://economictimes.indiatimes.com/markets/stocks/news/inox-wind-among-6-stocks-hitting-52-week-low-slipped-up-to-24-in-a-month/slideshow/136623282.cms",
     "published": "Thu, 10 Dec 2026 17:33:08 +0530",
     "sentiment": -0.273
-   },
-   {
-    "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms",
-    "published": "Thu, 10 Dec 2026 15:53:12 +0530",
-    "sentiment": 0.077
-   },
-   {
-    "title": "Eurozone bond yields edge lower after US Treasury yields decline",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/eurozone-bond-yields-edge-lower-after-us-treasury-yields-decline/articleshow/136618400.cms",
-    "published": "Thu, 10 Dec 2026 15:33:31 +0530",
-    "sentiment": -0.103
-   },
-   {
-    "title": "Kitex, Gokaldas Exports, Trident among textile stocks that gained up to 33% in one month. Do you own any?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/kitex-gokaldas-exports-trident-among-textile-stocks-that-gained-up-to-33-in-one-month-do-you-own-any/slideshow/136617159.cms",
-    "published": "Thu, 10 Dec 2026 14:20:07 +0530",
-    "sentiment": 0.382
    }
   ]
  },
  "model": {
   "oos_days": 300,
-  "directional_calls": 88,
-  "directional_accuracy": 72.7,
-  "sign_accuracy_all_days": 63.3,
-  "gap_corr": 0.43,
-  "gap_sign_pct": 67.3,
+  "directional_calls": 95,
+  "directional_accuracy": 74.7,
+  "sign_accuracy_all_days": 66.7,
+  "gap_corr": 0.53,
+  "gap_sign_pct": 71.0,
   "trained_rows": 750,
   "version": 63,
   "bias_threshold": 0.3
@@ -264,7 +264,49 @@
    },
    "strategies": [
     {
-     "name": "Iron Condor",
+     "name": "Bear Put Spread",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 25700,
+       "type": "PE",
+       "est_premium": 150.0
+      },
+      {
+       "action": "SELL",
+       "strike": 25500,
+       "type": "PE",
+       "est_premium": 75.3
+      }
+     ],
+     "net_premium": -74.7,
+     "max_loss": 4856,
+     "max_reward": 8144,
+     "reward_risk": 1.68,
+     "entry": "Enter on pullbacks that fail below 25,917 (EMA20 / R1 resistance zone)",
+     "target": "Exit spread near \u20b9149.9 or NIFTY at 25,500",
+     "stop_loss": "Spread falls to \u20b937.4, or NIFTY closes above 26,115",
+     "breakeven": [
+      25625
+     ],
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 4,
+      "stats": {
+       "trades": 88,
+       "win_pct": 43.2,
+       "avg_pnl": 196,
+       "worst": -5937,
+       "best": 12182,
+       "total": 17249,
+       "sample": "days the model called BEARISH"
+      },
+      "reason": "On days the model called BEARISH, this spread averaged \u20b9196 per lot over 88 trades, but \u20b9-262 over the last 13 (120 days): the edge has faded, so it is skipped."
+     }
+    },
+    {
+     "name": "Bear Call Spread",
      "legs": [
       {
        "action": "SELL",
@@ -277,187 +319,77 @@
        "strike": 26300,
        "type": "CE",
        "est_premium": 19.8
-      },
-      {
-       "action": "SELL",
-       "strike": 25350,
-       "type": "PE",
-       "est_premium": 40.6
-      },
-      {
-       "action": "BUY",
-       "strike": 25150,
-       "type": "PE",
-       "est_premium": 15.3
       }
      ],
-     "net_premium": 53.9,
-     "max_loss": 9496,
-     "max_reward": 3504,
-     "reward_risk": 0.37,
-     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,350 and 26,100",
-     "target": "Buy back at \u20b924.3 (keep ~55% of credit), else hold to expiry Tue 15 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b93,504 per lot)",
+     "net_premium": 28.6,
+     "max_loss": 11141,
+     "max_reward": 1859,
+     "reward_risk": 0.17,
+     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is below 26,100",
+     "target": "Buy back at \u20b912.9 (keep ~55% of credit), else hold to expiry Tue 15 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,859 per lot)",
      "breakeven": [
-      25296,
-      26154
+      26129
      ],
-     "notes": "Hedged premium selling. Check SPAN margin with your broker.",
-     "test": {
-      "wing": 150,
-      "legs": [
-       {
-        "action": "SELL",
-        "strike": 26100,
-        "type": "CE",
-        "est_premium": 48.4
-       },
-       {
-        "action": "BUY",
-        "strike": 26250,
-        "type": "CE",
-        "est_premium": 25.1
-       },
-       {
-        "action": "SELL",
-        "strike": 25350,
-        "type": "PE",
-        "est_premium": 40.6
-       },
-       {
-        "action": "BUY",
-        "strike": 25200,
-        "type": "PE",
-        "est_premium": 19.9
-       }
-      ],
-      "net_premium": 44.0,
-      "max_loss": 6890,
-      "max_reward": 2860
-     },
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
-      "decision": "TRADE",
+      "decision": "SKIP",
       "dte": 4,
       "stats": {
-       "trades": 30,
-       "win_pct": 86.7,
-       "avg_pnl": 914,
-       "worst": -5977,
-       "best": 4352,
-       "total": 27426,
-       "sample": "days the model called SIDEWAYS, current expiry schedule",
-       "allowed": true,
-       "halves": [
-        551,
-        1276
-       ],
-       "unsteady": false,
-       "marginal": false,
-       "quiet_first_hour": {
-        "trades": 16,
-        "win_pct": 81.2,
-        "avg_pnl": 170,
-        "worst": -5977,
-        "best": 3926,
-        "total": 2720
-       },
-       "trending_first_hour": {
-        "trades": 14,
-        "win_pct": 92.9,
-        "avg_pnl": 1764,
-        "worst": -894,
-        "best": 4352,
-        "total": 24706
-       }
+       "trades": 84,
+       "win_pct": 65.5,
+       "avg_pnl": -96,
+       "worst": -6285,
+       "best": 2630,
+       "total": -8119,
+       "sample": "days the model called BEARISH"
       },
-      "reason": "4 days before: this setup won 86.7% of 30 trades, avg \u20b9914 per lot after costs (worst \u20b9-5,977)."
+      "reason": "On days the model called BEARISH, this spread lost on average: 65.5% wins, avg \u20b9-96 per lot over 84 trades."
      }
     },
     {
-     "name": "Iron Fly (hedged short straddle)",
+     "name": "ATM Put Buy",
      "legs": [
       {
-       "action": "SELL",
-       "strike": 25700,
-       "type": "CE",
-       "est_premium": 191.2
-      },
-      {
-       "action": "SELL",
+       "action": "BUY",
        "strike": 25700,
        "type": "PE",
        "est_premium": 150.0
-      },
-      {
-       "action": "BUY",
-       "strike": 26100,
-       "type": "CE",
-       "est_premium": 48.4
-      },
-      {
-       "action": "BUY",
-       "strike": 25300,
-       "type": "PE",
-       "est_premium": 32.4
       }
      ],
-     "net_premium": 260.4,
-     "max_loss": 9074,
-     "max_reward": 16926,
-     "reward_risk": 1.87,
-     "entry": "Enter only if NIFTY opens within \u00b150 of 25,700",
-     "target": "Buy back at \u20b9182.3 (keep ~30% of credit)",
-     "stop_loss": "NIFTY moves beyond 25,500 / 25,900",
+     "net_premium": -150.0,
+     "max_loss": 9750,
+     "max_reward": 3166,
+     "reward_risk": 0.32,
+     "entry": "Enter on pullbacks that fail below 25,917 (EMA20 / R1 resistance zone)",
+     "target": "Premium \u2248 \u20b9198.7 (NIFTY near 25,613)",
+     "stop_loss": "Premium \u20b9105.0 (-30%), or NIFTY closes above 26,115",
      "breakeven": [
-      25440,
-      25960
+      25550
      ],
-     "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
       "dte": 4,
-      "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+      "reason": "ATM Put Buy is not tested by the options lab.",
       "stats": null
      }
     }
    ],
    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
    "setup": {
-    "decision": "TRADE",
+    "decision": "SKIP",
     "dte": 4,
     "stats": {
-     "trades": 30,
-     "win_pct": 86.7,
-     "avg_pnl": 914,
-     "worst": -5977,
-     "best": 4352,
-     "total": 27426,
-     "sample": "days the model called SIDEWAYS, current expiry schedule",
-     "allowed": true,
-     "halves": [
-      551,
-      1276
-     ],
-     "unsteady": false,
-     "marginal": false,
-     "quiet_first_hour": {
-      "trades": 16,
-      "win_pct": 81.2,
-      "avg_pnl": 170,
-      "worst": -5977,
-      "best": 3926,
-      "total": 2720
-     },
-     "trending_first_hour": {
-      "trades": 14,
-      "win_pct": 92.9,
-      "avg_pnl": 1764,
-      "worst": -894,
-      "best": 4352,
-      "total": 24706
-     }
+     "trades": 88,
+     "win_pct": 43.2,
+     "avg_pnl": 196,
+     "worst": -5937,
+     "best": 12182,
+     "total": 17249,
+     "sample": "days the model called BEARISH"
     },
-    "reason": "4 days before: this setup won 86.7% of 30 trades, avg \u20b9914 per lot after costs (worst \u20b9-5,977)."
+    "reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread averaged \u20b9196 per lot over 88 trades, but \u20b9-262 over the last 13 (120 days): the edge has faded, so it is skipped."
    }
   },
   "BANKNIFTY": {
@@ -485,7 +417,49 @@
    },
    "strategies": [
     {
-     "name": "Iron Condor",
+     "name": "Bear Put Spread",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 63900,
+       "type": "PE",
+       "est_premium": 1083.1
+      },
+      {
+       "action": "SELL",
+       "strike": 62400,
+       "type": "PE",
+       "est_premium": 507.7
+      }
+     ],
+     "net_premium": -575.4,
+     "max_loss": 17262,
+     "max_reward": 27738,
+     "reward_risk": 1.61,
+     "entry": "Enter on pullbacks that fail below 64,297 (EMA20 / R1 resistance zone)",
+     "target": "Exit spread near \u20b91130.2 or BANKNIFTY at 62,400",
+     "stop_loss": "Spread falls to \u20b9287.7, or BANKNIFTY closes above 64,724",
+     "breakeven": [
+      63325
+     ],
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 18,
+      "stats": {
+       "trades": 103,
+       "win_pct": 43.7,
+       "avg_pnl": 31,
+       "worst": -9826,
+       "best": 14810,
+       "total": 3226,
+       "sample": "days the model called BEARISH"
+      },
+      "reason": "On days the model called BEARISH, this spread lost overall (43.7% wins, avg \u20b931 per lot over 103 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "Bear Call Spread",
      "legs": [
       {
        "action": "SELL",
@@ -498,289 +472,211 @@
        "strike": 68000,
        "type": "CE",
        "est_premium": 141.6
-      },
-      {
-       "action": "SELL",
-       "strike": 61200,
-       "type": "PE",
-       "est_premium": 239.9
-      },
-      {
-       "action": "BUY",
-       "strike": 59700,
-       "type": "PE",
-       "est_premium": 76.3
       }
      ],
-     "net_premium": 380.0,
-     "max_loss": 33600,
-     "max_reward": 11400,
-     "reward_risk": 0.34,
-     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 61,200 and 66,500",
-     "target": "Buy back at \u20b9171.0 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b911,400 per lot)",
+     "net_premium": 216.4,
+     "max_loss": 38508,
+     "max_reward": 6492,
+     "reward_risk": 0.17,
+     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is below 66,500",
+     "target": "Buy back at \u20b997.4 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b96,492 per lot)",
      "breakeven": [
-      60820,
-      66880
+      66716
      ],
-     "notes": "Hedged premium selling. Check SPAN margin with your broker.",
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
-      "decision": "TRADE",
+      "decision": "SKIP",
       "dte": 18,
       "stats": {
-       "trades": 72,
-       "win_pct": 72.2,
-       "avg_pnl": 155,
-       "worst": -15557,
-       "best": 8275,
-       "total": 11192,
-       "sample": "days the model called SIDEWAYS, current expiry schedule",
-       "allowed": true,
-       "halves": [
-        175,
-        135
-       ],
-       "unsteady": false,
-       "marginal": false,
-       "quiet_first_hour": {
-        "trades": 38,
-        "win_pct": 68.4,
-        "avg_pnl": -337,
-        "worst": -15557,
-        "best": 6368,
-        "total": -12830
-       },
-       "trending_first_hour": {
-        "trades": 31,
-        "win_pct": 74.2,
-        "avg_pnl": 453,
-        "worst": -14571,
-        "best": 8275,
-        "total": 14053
-       }
+       "trades": 97,
+       "win_pct": 61.9,
+       "avg_pnl": -1190,
+       "worst": -16208,
+       "best": 3874,
+       "total": -115458,
+       "sample": "days the model called BEARISH"
       },
-      "reason": "2+ weeks before: this setup won 72.2% of 72 trades, avg \u20b9155 per lot after costs (worst \u20b9-15,557)."
+      "reason": "On days the model called BEARISH, this spread lost overall (61.9% wins, avg \u20b9-1,190 per lot over 97 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
-     "name": "Iron Fly (hedged short straddle)",
+     "name": "ATM Put Buy",
      "legs": [
       {
-       "action": "SELL",
-       "strike": 63900,
-       "type": "CE",
-       "est_premium": 1265.7
-      },
-      {
-       "action": "SELL",
+       "action": "BUY",
        "strike": 63900,
        "type": "PE",
        "est_premium": 1083.1
-      },
-      {
-       "action": "BUY",
-       "strike": 66900,
-       "type": "CE",
-       "est_premium": 283.7
-      },
-      {
-       "action": "BUY",
-       "strike": 60900,
-       "type": "PE",
-       "est_premium": 194.5
       }
      ],
-     "net_premium": 1870.6,
-     "max_loss": 33882,
-     "max_reward": 56118,
-     "reward_risk": 1.66,
-     "entry": "Enter only if BANKNIFTY opens within \u00b1100 of 63,900",
-     "target": "Buy back at \u20b91309.4 (keep ~30% of credit)",
-     "stop_loss": "BANKNIFTY moves beyond 62,400 / 65,400",
+     "net_premium": -1083.1,
+     "max_loss": 32493,
+     "max_reward": 3239,
+     "reward_risk": 0.1,
+     "entry": "Enter on pullbacks that fail below 64,297 (EMA20 / R1 resistance zone)",
+     "target": "Premium \u2248 \u20b91191.1 (BANKNIFTY near 63,638)",
+     "stop_loss": "Premium \u20b9758.2 (-30%), or BANKNIFTY closes above 64,724",
      "breakeven": [
-      62029,
-      65771
+      62817
      ],
-     "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
       "dte": 18,
-      "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+      "reason": "ATM Put Buy is not tested by the options lab.",
       "stats": null
      }
     }
    ],
    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
    "setup": {
-    "decision": "TRADE",
+    "decision": "SKIP",
     "dte": 18,
     "stats": {
-     "trades": 72,
-     "win_pct": 72.2,
-     "avg_pnl": 155,
-     "worst": -15557,
-     "best": 8275,
-     "total": 11192,
-     "sample": "days the model called SIDEWAYS, current expiry schedule",
-     "allowed": true,
-     "halves": [
-      175,
-      135
-     ],
-     "unsteady": false,
-     "marginal": false,
-     "quiet_first_hour": {
-      "trades": 38,
-      "win_pct": 68.4,
-      "avg_pnl": -337,
-      "worst": -15557,
-      "best": 6368,
-      "total": -12830
-     },
-     "trending_first_hour": {
-      "trades": 31,
-      "win_pct": 74.2,
-      "avg_pnl": 453,
-      "worst": -14571,
-      "best": 8275,
-      "total": 14053
-     }
+     "trades": 103,
+     "win_pct": 43.7,
+     "avg_pnl": 31,
+     "worst": -9826,
+     "best": 14810,
+     "total": 3226,
+     "sample": "days the model called BEARISH"
     },
-    "reason": "2+ weeks before: this setup won 72.2% of 72 trades, avg \u20b9155 per lot after costs (worst \u20b9-15,557)."
+    "reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost overall (43.7% wins, avg \u20b931 per lot over 103 trades). A good-looking slice is not trusted on its own."
    }
   }
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Thu 10 Dec 21:28 IST",
+  "snapshot_ist": "Fri 11 Dec 00:07 IST",
   "stage": "preview",
-  "expected_gap_pct": -0.22,
-  "gap_typical_error_pct": 0.34,
-  "expected_day_pct": -0.24,
-  "z": -0.307,
-  "typical_daily_move_pct": 0.771,
+  "expected_gap_pct": -0.65,
+  "gap_typical_error_pct": 0.33,
+  "expected_day_pct": -0.56,
+  "z": -0.754,
+  "typical_daily_move_pct": 0.749,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": -0.6
+    "move_pct": -2.05
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": -0.21
+    "move_pct": -1.37
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": -0.99
+    "move_pct": -2.38
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": -0.31
+    "move_pct": -1.26
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": -0.28
+    "move_pct": -1.07
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": -0.33
+    "move_pct": -1.15
    },
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": 0.0
+    "move_pct": 0.91
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": -0.44
+    "move_pct": -0.37
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": -0.75
+    "move_pct": -1.59
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.67
+    "move_pct": 0.69
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": -0.02
+    "move_pct": 0.15
    }
   ],
   "drivers": [
    {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.67,
-    "contribution_pct": -0.225
-   },
-   {
     "feature": "es",
     "label": "S&P 500 futures",
-    "value": -0.6,
-    "contribution_pct": -0.203
-   },
-   {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": -0.99,
-    "contribution_pct": 0.096
-   },
-   {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": -0.94,
-    "contribution_pct": 0.039
+    "value": -2.05,
+    "contribution_pct": -0.736
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": -0.21,
-    "contribution_pct": 0.036
+    "value": -1.37,
+    "contribution_pct": 0.245
    },
    {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": -0.44,
-    "contribution_pct": 0.036
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.69,
+    "contribution_pct": -0.238
+   },
+   {
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 0.91,
+    "contribution_pct": 0.186
+   },
+   {
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": -2.38,
+    "contribution_pct": 0.141
+   },
+   {
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": -1.26,
+    "contribution_pct": -0.139
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.43,
-   "gap_sign_pct": 67.3,
-   "directional_calls": 102,
-   "directional_accuracy": 70.6
+   "gap_corr": 0.53,
+   "gap_sign_pct": 71.0,
+   "directional_calls": 107,
+   "directional_accuracy": 73.8
   },
-  "vix": 14.52
+  "vix": 14.45
  },
  "global_table": {
-  "updated": "2026-12-10T21:28:22.043832+05:30",
+  "updated": "2026-12-11T00:07:51.256494+05:30",
   "rows": [
    {
     "group": "US, last close",
-    "move": "S&P 500 -1.6%, Nasdaq -1.5%, Dow -2.0%",
+    "move": "S&P 500 -2.6%, Nasdaq -2.8%, Dow -2.8%",
     "effect": "red",
     "note": "Negative lead for India"
    },
    {
     "group": "US futures now",
-    "move": "S&P -0.60%, Nasdaq -0.21%, Dow -0.99% (since Nifty's close)",
+    "move": "S&P -2.05%, Nasdaq -1.37%, Dow -2.38% (since Nifty's close)",
     "effect": "red",
     "note": "Futures point to a softer open"
    },
    {
     "group": "Europe, last close",
-    "move": "DAX -0.8%, FTSE -0.6%, Euro Stoxx -0.9%",
+    "move": "DAX -1.4%, FTSE -0.9%, Euro Stoxx -1.4%",
     "effect": "red",
     "note": "Weak"
    },
@@ -792,19 +688,19 @@
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$82, Brent ~$90 (-0.2%)",
+    "move": "WTI ~$82, Brent ~$90 (-0.1%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "US 10-year yield",
-    "move": "4.95% (+1 bp)",
+    "move": "4.92% (-2 bp)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Dollar index",
-    "move": "105.45 (+0.76%)",
+    "move": "105.47 (+0.78%)",
     "effect": "red",
     "note": "Strong dollar weighs on India"
    },
@@ -822,7 +718,7 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "-0.22% (\u00b10.34%)",
+    "move": "-0.65% (\u00b10.33%)",
     "effect": "red",
     "note": "Combined forecast from all markets (preview)",
     "model": true
