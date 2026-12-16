@@ -1,53 +1,53 @@
 {
  "bias": {
-  "generated_at": "2026-12-16T16:18:06.620056+05:30",
+  "generated_at": "2026-12-16T18:23:12.722363+05:30",
   "target_session": "2026-12-17",
   "reference_date": "2026-12-16",
   "bias": {
    "label": "RANGEBOUND",
-   "score": 28,
-   "z": 0.284,
-   "model_z": 0.123,
-   "predicted_nifty_move_pct": 0.1,
-   "typical_daily_move_pct": 0.777,
+   "score": 4,
+   "z": 0.04,
+   "model_z": 0.001,
+   "predicted_nifty_move_pct": 0.0,
+   "typical_daily_move_pct": 0.775,
    "source": "pre-open global snapshot",
    "india_vix": 14.58,
    "components": [
     {
-     "feature": "nprev",
-     "label": "Nifty previous day",
-     "value": -1.02,
-     "contribution_pct": 0.056
-    },
-    {
-     "feature": "vix",
-     "label": "India VIX level",
-     "value": 14.58,
-     "contribution_pct": 0.017
+     "feature": "es",
+     "label": "S&P 500 futures",
+     "value": 0.23,
+     "contribution_pct": 0.234
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
-     "value": 0.0,
-     "contribution_pct": -0.007
-    },
-    {
-     "feature": "ym",
-     "label": "Dow futures",
-     "value": 0.0,
-     "contribution_pct": 0.007
-    },
-    {
-     "feature": "es",
-     "label": "S&P 500 futures",
-     "value": 0.0,
-     "contribution_pct": 0.006
+     "value": 0.58,
+     "contribution_pct": -0.22
     },
     {
      "feature": "cl",
      "label": "Crude oil",
-     "value": 0.0,
-     "contribution_pct": 0.005
+     "value": 0.66,
+     "contribution_pct": -0.046
+    },
+    {
+     "feature": "nprev",
+     "label": "Nifty previous day",
+     "value": -1.02,
+     "contribution_pct": 0.036
+    },
+    {
+     "feature": "ftse",
+     "label": "FTSE 100 (UK)",
+     "value": 0.14,
+     "contribution_pct": 0.031
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.09,
+     "contribution_pct": -0.023
     }
    ]
   },
@@ -465,57 +465,57 @@
   },
   "model": {
    "oos_days": 300,
-   "directional_calls": 36,
-   "directional_accuracy": 80.6,
-   "sign_accuracy_all_days": 53.7,
-   "gap_corr": 0.24,
-   "gap_sign_pct": 56.7,
+   "directional_calls": 44,
+   "directional_accuracy": 75.0,
+   "sign_accuracy_all_days": 54.0,
+   "gap_corr": 0.32,
+   "gap_sign_pct": 61.3,
    "trained_rows": 750,
    "version": 67,
    "bias_threshold": 0.3
   }
  },
  "plan": {
-  "generated_at": "2026-12-16T16:18:24.482280+05:30",
+  "generated_at": "2026-12-16T18:23:30.167255+05:30",
   "session": "2026-12-17",
   "stage": "preview",
   "expected_open": {
-   "gap_pct": 0.04,
-   "error_pct": 0.39,
-   "day_pct": 0.1,
-   "snapshot": "Wed 16 Dec 16:18 IST",
+   "gap_pct": -0.05,
+   "error_pct": 0.38,
+   "day_pct": 0.0,
+   "snapshot": "Wed 16 Dec 18:23 IST",
    "stage": "preview",
    "tip": "Flat open expected. Normal entry windows apply.",
    "markets": [
     {
      "key": "es",
      "name": "S&P 500 futures",
-     "move_pct": 0.0
+     "move_pct": 0.23
     },
     {
      "key": "nq",
      "name": "Nasdaq futures",
-     "move_pct": 0.0
+     "move_pct": 0.58
     },
     {
      "key": "ym",
      "name": "Dow futures",
-     "move_pct": 0.0
+     "move_pct": 0.09
     },
     {
      "key": "dax",
      "name": "DAX (Germany)",
-     "move_pct": 0.0
+     "move_pct": 0.24
     },
     {
      "key": "ftse",
      "name": "FTSE 100 (UK)",
-     "move_pct": 0.0
+     "move_pct": 0.14
     },
     {
      "key": "stoxx",
      "name": "Euro Stoxx 50",
-     "move_pct": 0.0
+     "move_pct": 0.3
     },
     {
      "key": "n225",
@@ -525,17 +525,17 @@
     {
      "key": "cl",
      "name": "Crude oil",
-     "move_pct": 0.0
+     "move_pct": 0.66
     },
     {
      "key": "gold",
      "name": "Gold",
-     "move_pct": 0.0
+     "move_pct": 0.22
     },
     {
      "key": "dxy",
      "name": "Dollar index",
-     "move_pct": 0.0
+     "move_pct": 0.02
     },
     {
      "key": "inr",
@@ -545,54 +545,54 @@
    ],
    "drivers": [
     {
-     "feature": "nprev",
-     "label": "Nifty previous day",
-     "value": -1.02,
-     "contribution_pct": 0.056
-    },
-    {
-     "feature": "vix",
-     "label": "India VIX level",
-     "value": 14.58,
-     "contribution_pct": 0.017
+     "feature": "es",
+     "label": "S&P 500 futures",
+     "value": 0.23,
+     "contribution_pct": 0.234
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
-     "value": 0.0,
-     "contribution_pct": -0.007
-    },
-    {
-     "feature": "ym",
-     "label": "Dow futures",
-     "value": 0.0,
-     "contribution_pct": 0.007
-    },
-    {
-     "feature": "es",
-     "label": "S&P 500 futures",
-     "value": 0.0,
-     "contribution_pct": 0.006
+     "value": 0.58,
+     "contribution_pct": -0.22
     },
     {
      "feature": "cl",
      "label": "Crude oil",
-     "value": 0.0,
-     "contribution_pct": 0.005
+     "value": 0.66,
+     "contribution_pct": -0.046
+    },
+    {
+     "feature": "nprev",
+     "label": "Nifty previous day",
+     "value": -1.02,
+     "contribution_pct": 0.036
+    },
+    {
+     "feature": "ftse",
+     "label": "FTSE 100 (UK)",
+     "value": 0.14,
+     "contribution_pct": 0.031
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.09,
+     "contribution_pct": -0.023
     }
    ],
    "wf": {
     "oos_days": 300,
-    "gap_corr": 0.24,
-    "gap_sign_pct": 56.7,
-    "directional_calls": 43,
-    "directional_accuracy": 81.4
+    "gap_corr": 0.32,
+    "gap_sign_pct": 61.3,
+    "directional_calls": 59,
+    "directional_accuracy": 71.2
    }
   },
   "headline": "Market bias SIDEWAYS \u2014 favour hedged premium selling",
   "bias": "RANGEBOUND",
-  "score": 28,
-  "bias_track_record_pct": 80.6,
+  "score": 4,
+  "bias_track_record_pct": 75.0,
   "options": [
    {
     "index": "NIFTY",
