@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:18:13.786817+05:30",
+ "generated_at": "2026-12-17T22:27:51.543162+05:30",
  "live_stocks": {
   "trades": 73,
   "win_rate": 32.9,
@@ -615,8 +615,8 @@
  ],
  "open_signals": 23,
  "model": {
-  "version": 68,
-  "updated": "2026-12-17T16:17:52.851427+05:30",
+  "version": 69,
+  "updated": "2026-12-17T22:27:24.572633+05:30",
   "ranker_on": false,
   "samples": 2822,
   "live_samples": 701,
@@ -641,6 +641,45 @@
   "cost_pct": 0.25
  },
  "history": [
+  {
+   "version": 69,
+   "created_at": "2026-12-17T22:27:24.572633+05:30",
+   "params": {
+    "vol_mult": 2.0,
+    "rsi_lo": 55,
+    "rsi_hi": 65,
+    "near_high_pct": 2.0,
+    "sl_atr": 1.0,
+    "t1_atr": 1.0,
+    "t2_atr": 2.5,
+    "bias_threshold": 0.3,
+    "vix_high": 18.0,
+    "news_weight": 0.262,
+    "max_day_chg": 4.0,
+    "regime_gate": 1,
+    "cost_pct": 0.25
+   },
+   "metrics": {
+    "samples": 2822,
+    "live_samples": 701,
+    "rule_trades": 141,
+    "base_win_rate": 0.5535,
+    "avg_win_r": 0.938,
+    "avg_loss_r": 0.615,
+    "expectancy_r": 0.244,
+    "holdout_logloss": 0.7245,
+    "baseline_logloss": 0.6916,
+    "holdout_auc": 0.489,
+    "holdout_n": 565,
+    "bias_wf": {
+     "oos_days": 500,
+     "directional_calls": 135,
+     "directional_accuracy": 63.0,
+     "sign_accuracy_all_days": 55.0
+    }
+   },
+   "note": "news_weight 0.268\u21920.262; ranker OFF: no out-of-sample edge, using rule stats only"
+  },
   {
    "version": 68,
    "created_at": "2026-12-17T16:17:52.851427+05:30",
@@ -1186,49 +1225,10 @@
     }
    },
    "note": "t2_atr 2.5\u21923.0; news_weight 0.365\u21920.351; ranker OFF: no out-of-sample edge, using rule stats only"
-  },
-  {
-   "version": 54,
-   "created_at": "2026-11-30T16:17:49.147734+05:30",
-   "params": {
-    "vol_mult": 1.5,
-    "rsi_lo": 55,
-    "rsi_hi": 65,
-    "near_high_pct": 2.0,
-    "sl_atr": 1.0,
-    "t1_atr": 1.5,
-    "t2_atr": 2.5,
-    "bias_threshold": 0.2,
-    "vix_high": 18.0,
-    "news_weight": 0.365,
-    "max_day_chg": 7.0,
-    "regime_gate": 1,
-    "cost_pct": 0.25
-   },
-   "metrics": {
-    "samples": 2653,
-    "live_samples": 532,
-    "rule_trades": 437,
-    "base_win_rate": 0.5026,
-    "avg_win_r": 1.006,
-    "avg_loss_r": 0.723,
-    "expectancy_r": 0.146,
-    "holdout_logloss": 1.0548,
-    "baseline_logloss": 0.6946,
-    "holdout_auc": 0.462,
-    "holdout_n": 531,
-    "bias_wf": {
-     "oos_days": 500,
-     "directional_calls": 228,
-     "directional_accuracy": 61.8,
-     "sign_accuracy_all_days": 57.6
-    }
-   },
-   "note": "rsi_hi 70\u219265; sl_atr 1.25\u21921.0; news_weight 0.359\u21920.365; ranker OFF: no out-of-sample edge, using rule stats only"
   }
  ],
  "options_lab": {
-  "generated_at": "2026-12-17T16:17:54.997849+05:30",
+  "generated_at": "2026-12-17T22:27:27.551146+05:30",
   "costs_per_lot": {
    "NIFTY condor": 400,
    "NIFTY spread": 240,
@@ -1255,34 +1255,34 @@
   },
   "prices": "real",
   "price_days": {
-   "days": 544,
+   "days": 546,
    "from": "2024-10-01",
-   "to": "2026-12-15"
+   "to": "2026-12-17"
   },
   "NIFTY": {
    "condor": {
     "basis": "days the model called SIDEWAYS",
     "overall": {
-     "trades": 209,
-     "win_pct": 79.4,
-     "avg_pnl": 194,
+     "trades": 207,
+     "win_pct": 79.2,
+     "avg_pnl": 185,
      "worst": -11814,
      "best": 5424,
-     "total": 40628
+     "total": 38314
     },
     "by_bucket": {
      "1": {
-      "trades": 28,
-      "win_pct": 85.7,
-      "avg_pnl": 535,
+      "trades": 27,
+      "win_pct": 85.2,
+      "avg_pnl": 522,
       "worst": -4921,
       "best": 2350,
-      "total": 14991,
+      "total": 14120,
       "sample": "current expiry schedule",
       "allowed": true,
       "halves": [
-       830,
-       240
+       819,
+       247
       ],
       "unsteady": false,
       "marginal": false,
@@ -1432,17 +1432,17 @@
       }
      },
      "6": {
-      "trades": 33,
-      "win_pct": 72.7,
-      "avg_pnl": -485,
+      "trades": 32,
+      "win_pct": 71.9,
+      "avg_pnl": -545,
       "worst": -9903,
       "best": 2678,
-      "total": -16010,
+      "total": -17453,
       "sample": "current expiry schedule",
       "allowed": false,
       "halves": [
        116,
-       -1051
+       -1207
       ],
       "unsteady": false,
       "marginal": false,
@@ -1470,12 +1470,12 @@
    "bull_spread": {
     "basis": "days the model called BULLISH",
     "overall": {
-     "trades": 113,
-     "win_pct": 38.9,
-     "avg_pnl": -567,
+     "trades": 114,
+     "win_pct": 38.6,
+     "avg_pnl": -563,
      "worst": -8128,
      "best": 10202,
-     "total": -64090
+     "total": -64265
     },
     "by_bucket": {
      "1": {
@@ -1534,12 +1534,12 @@
       "marginal": false
      },
      "6": {
-      "trades": 28,
-      "win_pct": 42.9,
-      "avg_pnl": -587,
+      "trades": 29,
+      "win_pct": 41.4,
+      "avg_pnl": -573,
       "worst": -6951,
       "best": 10202,
-      "total": -16461,
+      "total": -16636,
       "sample": "full 2 years",
       "allowed": false,
       "marginal": false
@@ -1558,21 +1558,21 @@
    "bear_spread": {
     "basis": "days the model called BEARISH",
     "overall": {
-     "trades": 87,
-     "win_pct": 44.8,
-     "avg_pnl": 341,
+     "trades": 88,
+     "win_pct": 45.5,
+     "avg_pnl": 384,
      "worst": -5937,
      "best": 12182,
-     "total": 29710
+     "total": 33861
     },
     "by_bucket": {
      "1": {
-      "trades": 18,
-      "win_pct": 66.7,
-      "avg_pnl": 1012,
+      "trades": 19,
+      "win_pct": 68.4,
+      "avg_pnl": 1177,
       "worst": -5196,
       "best": 4382,
-      "total": 18219,
+      "total": 22370,
       "sample": "full 2 years",
       "allowed": false,
       "marginal": false
@@ -1646,12 +1646,12 @@
    "bull_put": {
     "basis": "days the model called BULLISH",
     "overall": {
-     "trades": 112,
-     "win_pct": 57.1,
-     "avg_pnl": -306,
+     "trades": 113,
+     "win_pct": 57.5,
+     "avg_pnl": -296,
      "worst": -9210,
      "best": 3650,
-     "total": -34327
+     "total": -33504
     },
     "by_bucket": {
      "1": {
@@ -1710,12 +1710,12 @@
       "marginal": false
      },
      "6": {
-      "trades": 28,
-      "win_pct": 64.3,
-      "avg_pnl": -944,
+      "trades": 29,
+      "win_pct": 65.5,
+      "avg_pnl": -883,
       "worst": -9210,
       "best": 3650,
-      "total": -26457,
+      "total": -25634,
       "sample": "full 2 years",
       "allowed": false,
       "marginal": false
@@ -1734,21 +1734,21 @@
    "bear_call": {
     "basis": "days the model called BEARISH",
     "overall": {
-     "trades": 83,
-     "win_pct": 65.1,
-     "avg_pnl": -269,
+     "trades": 84,
+     "win_pct": 65.5,
+     "avg_pnl": -262,
      "worst": -8804,
      "best": 2630,
-     "total": -22372
+     "total": -22020
     },
     "by_bucket": {
      "1": {
-      "trades": 16,
-      "win_pct": 81.2,
-      "avg_pnl": -372,
+      "trades": 17,
+      "win_pct": 82.4,
+      "avg_pnl": -330,
       "worst": -8804,
       "best": 693,
-      "total": -5967,
+      "total": -5615,
       "sample": "full 2 years",
       "allowed": false,
       "marginal": false
@@ -2161,12 +2161,12 @@
    "condor": {
     "basis": "days the model called SIDEWAYS",
     "overall": {
-     "trades": 240,
-     "win_pct": 72.9,
-     "avg_pnl": 56,
+     "trades": 237,
+     "win_pct": 72.6,
+     "avg_pnl": 15,
      "worst": -16019,
      "best": 8275,
-     "total": 13523
+     "total": 3688
     },
     "by_bucket": {
      "1-2": {
@@ -2234,52 +2234,52 @@
       }
      },
      "7-13": {
-      "trades": 46,
-      "win_pct": 76.1,
-      "avg_pnl": 352,
+      "trades": 45,
+      "win_pct": 75.6,
+      "avg_pnl": 297,
       "worst": -12185,
       "best": 5242,
-      "total": 16225,
+      "total": 13391,
       "sample": "current expiry schedule",
       "allowed": false,
       "halves": [
-       1272,
-       -566
+       1156,
+       -524
       ],
       "unsteady": true,
       "marginal": false,
       "quiet_first_hour": {
-       "trades": 26,
-       "win_pct": 80.8,
-       "avg_pnl": 587,
+       "trades": 25,
+       "win_pct": 80.0,
+       "avg_pnl": 523,
        "worst": -12185,
        "best": 3962,
-       "total": 15281
+       "total": 13084
       },
       "trending_first_hour": {
-       "trades": 19,
-       "win_pct": 68.4,
-       "avg_pnl": -99,
+       "trades": 20,
+       "win_pct": 70.0,
+       "avg_pnl": 15,
        "worst": -9479,
        "best": 5242,
-       "total": -1890
+       "total": 307
       }
      },
      "14+": {
-      "trades": 72,
-      "win_pct": 72.2,
-      "avg_pnl": 60,
+      "trades": 70,
+      "win_pct": 71.4,
+      "avg_pnl": -38,
       "worst": -15557,
       "best": 8275,
-      "total": 4334,
+      "total": -2667,
       "sample": "current expiry schedule",
       "allowed": false,
       "halves": [
-       -15,
-       135
+       -75,
+       0
       ],
       "unsteady": false,
-      "marginal": true,
+      "marginal": false,
       "quiet_first_hour": {
        "trades": 37,
        "win_pct": 70.3,
@@ -2304,12 +2304,12 @@
    "bull_spread": {
     "basis": "days the model called BULLISH",
     "overall": {
-     "trades": 135,
-     "win_pct": 45.2,
-     "avg_pnl": -533,
+     "trades": 136,
+     "win_pct": 44.9,
+     "avg_pnl": -535,
      "worst": -11570,
      "best": 11404,
-     "total": -72009
+     "total": -72762
     },
     "by_bucket": {
      "1-2": {
@@ -2335,12 +2335,12 @@
       "marginal": false
      },
      "7-13": {
-      "trades": 32,
-      "win_pct": 59.4,
-      "avg_pnl": 335,
+      "trades": 33,
+      "win_pct": 57.6,
+      "avg_pnl": 302,
       "worst": -11570,
       "best": 8416,
-      "total": 10735,
+      "total": 9982,
       "sample": "full 2 years",
       "allowed": true,
       "marginal": false
@@ -2370,12 +2370,12 @@
    "bear_spread": {
     "basis": "days the model called BEARISH",
     "overall": {
-     "trades": 100,
-     "win_pct": 47.0,
-     "avg_pnl": 297,
+     "trades": 102,
+     "win_pct": 47.1,
+     "avg_pnl": 309,
      "worst": -9826,
      "best": 14810,
-     "total": 29752
+     "total": 31584
     },
     "by_bucket": {
      "1-2": {
@@ -2412,12 +2412,12 @@
       "marginal": false
      },
      "14+": {
-      "trades": 34,
+      "trades": 36,
       "win_pct": 50.0,
-      "avg_pnl": 107,
+      "avg_pnl": 152,
       "worst": -9826,
       "best": 8877,
-      "total": 3649,
+      "total": 5481,
       "sample": "current expiry schedule",
       "allowed": true,
       "marginal": false
@@ -2436,12 +2436,12 @@
    "bull_put": {
     "basis": "days the model called BULLISH",
     "overall": {
-     "trades": 126,
-     "win_pct": 67.5,
-     "avg_pnl": -140,
+     "trades": 127,
+     "win_pct": 67.7,
+     "avg_pnl": -130,
      "worst": -14563,
      "best": 4611,
-     "total": -17693
+     "total": -16560
     },
     "by_bucket": {
      "1-2": {
@@ -2467,12 +2467,12 @@
       "marginal": false
      },
      "7-13": {
-      "trades": 30,
-      "win_pct": 83.3,
-      "avg_pnl": 404,
+      "trades": 31,
+      "win_pct": 83.9,
+      "avg_pnl": 428,
       "worst": -5766,
       "best": 3013,
-      "total": 12140,
+      "total": 13273,
       "sample": "full 2 years",
       "allowed": true,
       "marginal": false
@@ -2502,12 +2502,12 @@
    "bear_call": {
     "basis": "days the model called BEARISH",
     "overall": {
-     "trades": 94,
-     "win_pct": 64.9,
-     "avg_pnl": -1029,
+     "trades": 96,
+     "win_pct": 64.6,
+     "avg_pnl": -1009,
      "worst": -15131,
      "best": 3828,
-     "total": -96766
+     "total": -96871
     },
     "by_bucket": {
      "1-2": {
@@ -2544,12 +2544,12 @@
       "marginal": false
      },
      "14+": {
-      "trades": 31,
-      "win_pct": 61.3,
-      "avg_pnl": -2098,
+      "trades": 33,
+      "win_pct": 60.6,
+      "avg_pnl": -1974,
       "worst": -15131,
       "best": 3593,
-      "total": -65046,
+      "total": -65151,
       "sample": "current expiry schedule",
       "allowed": false,
       "marginal": false

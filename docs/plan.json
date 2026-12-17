@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-12-17T16:18:13.792887+05:30",
+ "generated_at": "2026-12-17T22:27:51.548976+05:30",
  "session": "2026-12-18",
  "stage": "preview",
  "expected_open": {
-  "gap_pct": 0.01,
-  "error_pct": 0.39,
-  "day_pct": 0.03,
-  "snapshot": "Thu 17 Dec 16:18 IST",
+  "gap_pct": -0.07,
+  "error_pct": 0.34,
+  "day_pct": -0.04,
+  "snapshot": "Thu 17 Dec 22:27 IST",
   "stage": "preview",
   "tip": "Flat open expected. Normal entry windows apply.",
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.0
+    "move_pct": 1.51
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.0
+    "move_pct": 1.84
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.0
+    "move_pct": 1.23
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": 0.0
+    "move_pct": 0.24
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": 0.0
+    "move_pct": 0.57
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": 0.0
+    "move_pct": 0.46
    },
    {
     "key": "n225",
@@ -48,74 +48,74 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 0.0
+    "move_pct": 2.41
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 0.0
+    "move_pct": -0.03
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.0
+    "move_pct": -0.08
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": 0.0
+    "move_pct": 0.21
    }
   ],
   "drivers": [
    {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.0,
-    "contribution_pct": 0.008
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 1.51,
+    "contribution_pct": 0.505
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": 0.0,
-    "contribution_pct": -0.007
+    "value": 1.84,
+    "contribution_pct": -0.348
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 0.0,
-    "contribution_pct": 0.006
+    "value": 2.41,
+    "contribution_pct": -0.16
    },
    {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 14.16,
-    "contribution_pct": 0.006
-   },
-   {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": 0.0,
-    "contribution_pct": 0.004
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 1.23,
+    "contribution_pct": -0.102
    },
    {
     "feature": "inr",
     "label": "USD/INR",
-    "value": 0.0,
-    "contribution_pct": -0.004
+    "value": 0.21,
+    "contribution_pct": -0.056
+   },
+   {
+    "feature": "ftse",
+    "label": "FTSE 100 (UK)",
+    "value": 0.57,
+    "contribution_pct": 0.049
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.24,
-   "gap_sign_pct": 56.3,
-   "directional_calls": 41,
-   "directional_accuracy": 80.5
+   "gap_corr": 0.46,
+   "gap_sign_pct": 68.3,
+   "directional_calls": 99,
+   "directional_accuracy": 71.7
   }
  },
  "headline": "Market bias SIDEWAYS \u2014 favour hedged premium selling",
  "bias": "RANGEBOUND",
- "score": 27,
- "bias_track_record_pct": 80.6,
+ "score": 28,
+ "bias_track_record_pct": 73.0,
  "options": [
   {
    "index": "NIFTY",
@@ -213,39 +213,39 @@
    "max_reward": 8667,
    "reward_risk": 0.36,
    "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. 1-2 weeks before: positive on average (avg \u20b9352 per lot over 46 trades) but not steady: the older half of its history averaged \u20b91,272, the newer half \u20b9-566. Only setups that made money in both halves are traded.",
+   "decision_reason": "No tested structure qualifies for today. 1-2 weeks before: positive on average (avg \u20b9297 per lot over 45 trades) but not steady: the older half of its history averaged \u20b91,156, the newer half \u20b9-524. Only setups that made money in both halves are traded.",
    "enter_at": "10:15 IST, after the first hour",
    "exit_by": "target / stop, else expiry 2026-12-29",
    "setup_stats": {
-    "trades": 46,
-    "win_pct": 76.1,
-    "avg_pnl": 352,
+    "trades": 45,
+    "win_pct": 75.6,
+    "avg_pnl": 297,
     "worst": -12185,
     "best": 5242,
-    "total": 16225,
+    "total": 13391,
     "sample": "days the model called SIDEWAYS, current expiry schedule",
     "allowed": false,
     "halves": [
-     1272,
-     -566
+     1156,
+     -524
     ],
     "unsteady": true,
     "marginal": false,
     "quiet_first_hour": {
-     "trades": 26,
-     "win_pct": 80.8,
-     "avg_pnl": 587,
+     "trades": 25,
+     "win_pct": 80.0,
+     "avg_pnl": 523,
      "worst": -12185,
      "best": 3962,
-     "total": 15281
+     "total": 13084
     },
     "trending_first_hour": {
-     "trades": 19,
-     "win_pct": 68.4,
-     "avg_pnl": -99,
+     "trades": 20,
+     "win_pct": 70.0,
+     "avg_pnl": 15,
      "worst": -9479,
      "best": 5242,
-     "total": -1890
+     "total": 307
     }
    },
    "test": null,
