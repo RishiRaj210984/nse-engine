@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:18:29.009361+05:30",
+ "generated_at": "2026-12-18T22:01:08.681090+05:30",
  "live_stocks": {
   "trades": 74,
   "win_rate": 33.8,
@@ -619,8 +619,8 @@
  ],
  "open_signals": 22,
  "model": {
-  "version": 70,
-  "updated": "2026-12-18T16:17:56.187748+05:30",
+  "version": 71,
+  "updated": "2026-12-18T22:00:28.882427+05:30",
   "ranker_on": false,
   "samples": 2833,
   "live_samples": 712,
@@ -645,6 +645,45 @@
   "cost_pct": 0.25
  },
  "history": [
+  {
+   "version": 71,
+   "created_at": "2026-12-18T22:00:28.882427+05:30",
+   "params": {
+    "vol_mult": 2.0,
+    "rsi_lo": 55,
+    "rsi_hi": 65,
+    "near_high_pct": 2.0,
+    "sl_atr": 1.0,
+    "t1_atr": 1.5,
+    "t2_atr": 3.0,
+    "bias_threshold": 0.3,
+    "vix_high": 18.0,
+    "news_weight": 0.257,
+    "max_day_chg": 4.0,
+    "regime_gate": 1,
+    "cost_pct": 0.25
+   },
+   "metrics": {
+    "samples": 2833,
+    "live_samples": 712,
+    "rule_trades": 142,
+    "base_win_rate": 0.5558,
+    "avg_win_r": 1.131,
+    "avg_loss_r": 0.682,
+    "expectancy_r": 0.326,
+    "holdout_logloss": 0.738,
+    "baseline_logloss": 0.6923,
+    "holdout_auc": 0.487,
+    "holdout_n": 567,
+    "bias_wf": {
+     "oos_days": 500,
+     "directional_calls": 136,
+     "directional_accuracy": 63.2,
+     "sign_accuracy_all_days": 55.8
+    }
+   },
+   "note": "t1_atr 1.0\u21921.5; t2_atr 2.5\u21923.0; news_weight 0.262\u21920.257; ranker OFF: no out-of-sample edge, using rule stats only"
+  },
   {
    "version": 70,
    "created_at": "2026-12-18T16:17:56.187748+05:30",
@@ -1190,49 +1229,10 @@
     }
    },
    "note": "bias_threshold 0.2\u21920.3; news_weight 0.339\u21920.332; ranker OFF: no out-of-sample edge, using rule stats only"
-  },
-  {
-   "version": 56,
-   "created_at": "2026-12-02T16:17:55.306491+05:30",
-   "params": {
-    "vol_mult": 1.5,
-    "rsi_lo": 55,
-    "rsi_hi": 65,
-    "near_high_pct": 2.0,
-    "sl_atr": 1.0,
-    "t1_atr": 1.5,
-    "t2_atr": 3.0,
-    "bias_threshold": 0.2,
-    "vix_high": 18.0,
-    "news_weight": 0.339,
-    "max_day_chg": 7.0,
-    "regime_gate": 1,
-    "cost_pct": 0.25
-   },
-   "metrics": {
-    "samples": 2710,
-    "live_samples": 589,
-    "rule_trades": 445,
-    "base_win_rate": 0.5023,
-    "avg_win_r": 0.991,
-    "avg_loss_r": 0.715,
-    "expectancy_r": 0.142,
-    "holdout_logloss": 0.7861,
-    "baseline_logloss": 0.6951,
-    "holdout_auc": 0.43,
-    "holdout_n": 542,
-    "bias_wf": {
-     "oos_days": 500,
-     "directional_calls": 226,
-     "directional_accuracy": 61.1,
-     "sign_accuracy_all_days": 57.0
-    }
-   },
-   "note": "news_weight 0.351\u21920.339; ranker OFF: no out-of-sample edge, using rule stats only"
   }
  ],
  "options_lab": {
-  "generated_at": "2026-12-18T16:17:58.425510+05:30",
+  "generated_at": "2026-12-18T22:00:31.542168+05:30",
   "costs_per_lot": {
    "NIFTY condor": 400,
    "NIFTY spread": 240,
@@ -1259,9 +1259,9 @@
   },
   "prices": "real",
   "price_days": {
-   "days": 546,
+   "days": 547,
    "from": "2024-10-01",
-   "to": "2026-12-17"
+   "to": "2026-12-18"
   },
   "NIFTY": {
    "condor": {
