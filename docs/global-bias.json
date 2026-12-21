@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:18:02.550612+05:30",
+ "generated_at": "2026-12-22T00:07:31.815842+05:30",
  "target_session": "2026-12-22",
  "reference_date": "2026-12-21",
  "us_session_used": "2026-12-21",
@@ -7,72 +7,72 @@
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "last": 7301.33,
-   "change": 1.455,
+   "last": 7334.42,
+   "change": 0.453,
    "change_unit": "%",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
   },
   {
    "name": "Nasdaq",
    "symbol": "^IXIC",
-   "last": 24888.18,
-   "change": 1.916,
+   "last": 24955.64,
+   "change": 0.271,
    "change_unit": "%",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "last": 49574.63,
-   "change": 1.227,
+   "last": 49712.51,
+   "change": 0.278,
    "change_unit": "%",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
   },
   {
    "name": "US 10Y Yield",
    "symbol": "^TNX",
-   "last": 4.98,
-   "change": 0.008,
+   "last": 5.02,
+   "change": 0.039,
    "change_unit": "pts",
-   "as_of": "2026-12-18"
+   "as_of": "2026-12-21"
   },
   {
    "name": "Crude Oil",
    "symbol": "CL=F",
-   "last": 80.68,
-   "change": -0.702,
+   "last": 81.32,
+   "change": 0.086,
    "change_unit": "%",
    "as_of": "2026-12-21"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 106.19,
-   "change": -0.098,
+   "last": 106.18,
+   "change": -0.099,
    "change_unit": "%",
    "as_of": "2026-12-21"
   },
   {
    "name": "Nikkei 225",
    "symbol": "^N225",
-   "last": 61438.76,
-   "change": 1.581,
+   "last": 60482.35,
+   "change": 1.199,
    "change_unit": "%",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-18"
   },
   {
    "name": "Hang Seng",
    "symbol": "^HSI",
-   "last": 22214.8,
-   "change": 0.946,
+   "last": 22006.64,
+   "change": 0.613,
    "change_unit": "%",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-18"
   },
   {
    "name": "India VIX",
    "symbol": "^INDIAVIX",
-   "last": 13.61,
-   "change": 1.68,
+   "last": 13.62,
+   "change": 1.718,
    "change_unit": "%",
    "as_of": "2026-12-21"
   },
@@ -94,61 +94,96 @@
   }
  ],
  "bias": {
-  "label": "RANGEBOUND",
-  "score": 27,
-  "z": 0.278,
-  "model_z": 0.065,
-  "predicted_nifty_move_pct": 0.05,
-  "typical_daily_move_pct": 0.776,
+  "label": "BULLISH",
+  "score": 75,
+  "z": 0.975,
+  "model_z": 0.913,
+  "predicted_nifty_move_pct": 0.69,
+  "typical_daily_move_pct": 0.752,
   "source": "pre-open global snapshot",
-  "india_vix": 13.61,
+  "india_vix": 13.62,
   "components": [
    {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": -0.65,
-    "contribution_pct": 0.036
-   },
-   {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 13.61,
-    "contribution_pct": -0.01
-   },
-   {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.0,
-    "contribution_pct": 0.009
-   },
-   {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": 0.0,
-    "contribution_pct": 0.006
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 2.27,
+    "contribution_pct": 0.798
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": 0.0,
-    "contribution_pct": -0.005
+    "value": 2.16,
+    "contribution_pct": -0.383
    },
    {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": 0.0,
-    "contribution_pct": -0.004
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 1.7,
+    "contribution_pct": 0.36
+   },
+   {
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": 1.95,
+    "contribution_pct": 0.192
+   },
+   {
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": 1.64,
+    "contribution_pct": -0.136
+   },
+   {
+    "feature": "stoxx",
+    "label": "Euro Stoxx 50",
+    "value": 1.44,
+    "contribution_pct": -0.12
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.131,
-   "count": 40,
-   "label": "POSITIVE"
+   "score": 0.038,
+   "count": 39,
+   "label": "NEUTRAL"
   },
   "weight": 0.244,
   "headlines": [
+   {
+    "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+    "published": "Mon, 21 Dec 2026 21:34:48 +0530",
+    "sentiment": -0.421
+   },
+   {
+    "title": "US Stock Market Live: US stocks rise as megacap rally offsets chip weakness",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+    "published": "Mon, 21 Dec 2026 18:03:58 +0530",
+    "sentiment": -0.052
+   },
+   {
+    "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+    "published": "Mon, 21 Dec 2026 17:47:48 +0530",
+    "sentiment": 0.0
+   },
+   {
+    "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+    "published": "Mon, 21 Dec 2026 17:10:56 +0530",
+    "sentiment": -0.273
+   },
+   {
+    "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+    "published": "Mon, 21 Dec 2026 16:56:35 +0530",
+    "sentiment": -0.296
+   },
    {
     "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
     "source": "ET Markets",
@@ -197,51 +232,16 @@
     "link": "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
     "published": "Mon, 21 Dec 2026 10:12:55 +0530",
     "sentiment": 0.0
-   },
-   {
-    "title": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
-    "published": "Mon, 21 Dec 2026 09:54:42 +0530",
-    "sentiment": 0.402
-   },
-   {
-    "title": "Gold, silver pare gains, slip up to 0.5%; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
-    "published": "Mon, 21 Dec 2026 09:46:17 +0530",
-    "sentiment": 0.296
-   },
-   {
-    "title": "Rajiv Jain\u2019s GQG faces test of conviction after $41 billion exodus",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms",
-    "published": "Mon, 21 Dec 2026 09:45:38 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Groww among 5 stocks showing White Marubozu Pattern",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
-    "published": "Mon, 21 Dec 2026 09:39:55 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Positive Trend: BSE among 6 stocks that closed above VWAP",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/slideshow/136909608.cms",
-    "published": "Mon, 21 Dec 2026 08:51:30 +0530",
-    "sentiment": 0.557
    }
   ]
  },
  "model": {
   "oos_days": 300,
-  "directional_calls": 36,
-  "directional_accuracy": 77.8,
-  "sign_accuracy_all_days": 51.7,
-  "gap_corr": 0.26,
-  "gap_sign_pct": 56.3,
+  "directional_calls": 96,
+  "directional_accuracy": 72.9,
+  "sign_accuracy_all_days": 65.7,
+  "gap_corr": 0.53,
+  "gap_sign_pct": 69.7,
   "trained_rows": 750,
   "version": 72,
   "bias_threshold": 0.3
@@ -254,7 +254,7 @@
    "lot_size": 65,
    "expiry": "2026-12-22",
    "days_to_expiry": 0.75,
-   "iv_used_pct": 13.61,
+   "iv_used_pct": 13.62,
    "expected_move": 158,
    "levels": {
     "prev_close": 25562.55,
@@ -272,20 +272,42 @@
    },
    "strategies": [
     {
-     "name": "Iron Condor",
+     "name": "Bull Call Spread",
      "legs": [
       {
-       "action": "SELL",
-       "strike": 25700,
+       "action": "BUY",
+       "strike": 25550,
        "type": "CE",
-       "est_premium": 17.5
+       "est_premium": 71.2
       },
       {
-       "action": "BUY",
-       "strike": 25800,
+       "action": "SELL",
+       "strike": 25650,
        "type": "CE",
-       "est_premium": 4.9
-      },
+       "est_premium": 29.8
+      }
+     ],
+     "net_premium": -41.4,
+     "max_loss": 2691,
+     "max_reward": 3809,
+     "reward_risk": 1.42,
+     "entry": "Enter on dips that hold above 25,477 (EMA20 / S1 support zone)",
+     "target": "Exit spread near \u20b976.6 or NIFTY at 25,650",
+     "stop_loss": "Spread falls to \u20b920.7, or NIFTY closes below 25,391",
+     "breakeven": [
+      25591
+     ],
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 0,
+      "stats": null,
+      "reason": "Expiry day: a trade opened today can't be tested on NSE's closing prices, and the earlier model test lost money on expiry-day entries."
+     }
+    },
+    {
+     "name": "Bull Put Spread",
+     "legs": [
       {
        "action": "SELL",
        "strike": 25400,
@@ -299,50 +321,17 @@
        "est_premium": 2.9
       }
      ],
-     "net_premium": 21.5,
-     "max_loss": 5102,
-     "max_reward": 1398,
-     "reward_risk": 0.27,
-     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,400 and 25,700",
-     "target": "Buy back at \u20b99.7 (keep ~55% of credit), else hold to expiry Tue 22 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,398 per lot)",
+     "net_premium": 8.9,
+     "max_loss": 5922,
+     "max_reward": 578,
+     "reward_risk": 0.1,
+     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,400",
+     "target": "Buy back at \u20b94.0 (keep ~55% of credit), else hold to expiry Tue 22 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b9578 per lot)",
      "breakeven": [
-      25378,
-      25722
+      25391
      ],
-     "notes": "Hedged premium selling. Check SPAN margin with your broker.",
-     "test": {
-      "wing": 150,
-      "legs": [
-       {
-        "action": "SELL",
-        "strike": 25700,
-        "type": "CE",
-        "est_premium": 17.5
-       },
-       {
-        "action": "BUY",
-        "strike": 25850,
-        "type": "CE",
-        "est_premium": 2.3
-       },
-       {
-        "action": "SELL",
-        "strike": 25400,
-        "type": "PE",
-        "est_premium": 11.8
-       },
-       {
-        "action": "BUY",
-        "strike": 25250,
-        "type": "PE",
-        "est_premium": 1.3
-       }
-      ],
-      "net_premium": 25.7,
-      "max_loss": 8080,
-      "max_reward": 1670
-     },
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
       "decision": "SKIP",
       "dte": 0,
@@ -351,49 +340,30 @@
      }
     },
     {
-     "name": "Iron Fly (hedged short straddle)",
+     "name": "ATM Call Buy",
      "legs": [
       {
-       "action": "SELL",
+       "action": "BUY",
        "strike": 25550,
        "type": "CE",
        "est_premium": 71.2
-      },
-      {
-       "action": "SELL",
-       "strike": 25550,
-       "type": "PE",
-       "est_premium": 55.3
-      },
-      {
-       "action": "BUY",
-       "strike": 25750,
-       "type": "CE",
-       "est_premium": 9.6
-      },
-      {
-       "action": "BUY",
-       "strike": 25350,
-       "type": "PE",
-       "est_premium": 6.1
       }
      ],
-     "net_premium": 110.8,
-     "max_loss": 5798,
-     "max_reward": 7202,
-     "reward_risk": 1.24,
-     "entry": "Enter only if NIFTY opens within \u00b150 of 25,550",
-     "target": "Buy back at \u20b977.6 (keep ~30% of credit)",
-     "stop_loss": "NIFTY moves beyond 25,450 / 25,650",
+     "net_premium": -71.2,
+     "max_loss": 4628,
+     "max_reward": 5009,
+     "reward_risk": 1.08,
+     "entry": "Enter on dips that hold above 25,477 (EMA20 / S1 support zone)",
+     "target": "Premium \u2248 \u20b9148.3 (NIFTY near 25,705)",
+     "stop_loss": "Premium \u20b949.8 (-30%), or NIFTY closes below 25,391",
      "breakeven": [
-      25439,
-      25661
+      25621
      ],
-     "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
       "dte": 0,
-      "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+      "reason": "ATM Call Buy is not tested by the options lab.",
       "stats": null
      }
     }
@@ -414,7 +384,7 @@
    "expiry": "2026-12-29",
    "days_to_expiry": 7.75,
    "iv_used_pct": 18.31,
-   "expected_move": 1678,
+   "expected_move": 1679,
    "levels": {
     "prev_close": 62906.95,
     "ema20": 63226.76,
@@ -431,127 +401,114 @@
    },
    "strategies": [
     {
-     "name": "Iron Condor",
+     "name": "Bull Put Spread",
      "legs": [
-      {
-       "action": "SELL",
-       "strike": 64400,
-       "type": "CE",
-       "est_premium": 194.2
-      },
-      {
-       "action": "BUY",
-       "strike": 65200,
-       "type": "CE",
-       "est_premium": 79.3
-      },
       {
        "action": "SELL",
        "strike": 61400,
        "type": "PE",
-       "est_premium": 148.6
+       "est_premium": 148.8
       },
       {
        "action": "BUY",
        "strike": 60600,
        "type": "PE",
-       "est_premium": 53.7
+       "est_premium": 53.8
       }
      ],
-     "net_premium": 209.8,
-     "max_loss": 17706,
-     "max_reward": 6294,
-     "reward_risk": 0.36,
-     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 61,400 and 64,400",
-     "target": "Buy back at \u20b994.4 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b96,294 per lot)",
+     "net_premium": 95.0,
+     "max_loss": 21150,
+     "max_reward": 2850,
+     "reward_risk": 0.13,
+     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,400",
+     "target": "Buy back at \u20b942.8 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,850 per lot)",
      "breakeven": [
-      61190,
-      64610
+      61305
      ],
-     "notes": "Hedged premium selling. Check SPAN margin with your broker.",
+     "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
      "verdict": {
       "decision": "SKIP",
       "dte": 7,
       "stats": {
-       "trades": 47,
-       "win_pct": 74.5,
-       "avg_pnl": 220,
-       "worst": -12185,
-       "best": 5242,
-       "total": 10375,
-       "sample": "days the model called SIDEWAYS, current expiry schedule",
-       "allowed": false,
-       "halves": [
-        851,
-        -384
-       ],
-       "unsteady": true,
-       "marginal": false,
-       "quiet_first_hour": {
-        "trades": 26,
-        "win_pct": 80.8,
-        "avg_pnl": 564,
-        "worst": -12185,
-        "best": 3962,
-        "total": 14682
-       },
-       "trending_first_hour": {
-        "trades": 20,
-        "win_pct": 65.0,
-        "avg_pnl": -357,
-        "worst": -9479,
-        "best": 5242,
-        "total": -7141
-       }
+       "trades": 121,
+       "win_pct": 71.1,
+       "avg_pnl": -1,
+       "worst": -14563,
+       "best": 4611,
+       "total": -216,
+       "sample": "days the model called BULLISH"
       },
-      "reason": "1-2 weeks before: positive on average (avg \u20b9220 per lot over 47 trades) but not steady: the older half of its history averaged \u20b9851, the newer half \u20b9-384. Only setups that made money in both halves are traded."
+      "reason": "On days the model called BULLISH, this spread lost overall (71.1% wins, avg \u20b9-1 per lot over 121 trades). A good-looking slice is not trusted on its own."
      }
     },
     {
-     "name": "Iron Fly (hedged short straddle)",
+     "name": "Bull Call Spread",
      "legs": [
       {
-       "action": "SELL",
+       "action": "BUY",
        "strike": 62900,
        "type": "CE",
-       "est_premium": 716.8
+       "est_premium": 717.0
       },
       {
        "action": "SELL",
-       "strike": 62900,
-       "type": "PE",
-       "est_premium": 623.1
-      },
-      {
-       "action": "BUY",
-       "strike": 64500,
+       "strike": 63700,
        "type": "CE",
-       "est_premium": 175.0
-      },
-      {
-       "action": "BUY",
-       "strike": 61300,
-       "type": "PE",
-       "est_premium": 132.2
+       "est_premium": 378.7
       }
      ],
-     "net_premium": 1032.7,
-     "max_loss": 17019,
-     "max_reward": 30981,
-     "reward_risk": 1.82,
-     "entry": "Enter only if BANKNIFTY opens within \u00b1100 of 62,900",
-     "target": "Buy back at \u20b9722.9 (keep ~30% of credit)",
-     "stop_loss": "BANKNIFTY moves beyond 62,100 / 63,700",
+     "net_premium": -338.3,
+     "max_loss": 10149,
+     "max_reward": 13851,
+     "reward_risk": 1.36,
+     "entry": "Enter on dips that hold above 62,549 (EMA20 / S1 support zone)",
+     "target": "Exit spread near \u20b9615.3 or BANKNIFTY at 63,700",
+     "stop_loss": "Spread falls to \u20b9169.2, or BANKNIFTY closes below 62,192",
      "breakeven": [
-      61867,
-      63933
+      63238
      ],
-     "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+     "notes": "Defined risk. Preferred structure.",
+     "verdict": {
+      "decision": "SKIP",
+      "dte": 7,
+      "stats": {
+       "trades": 130,
+       "win_pct": 46.2,
+       "avg_pnl": -497,
+       "worst": -11570,
+       "best": 11404,
+       "total": -64676,
+       "sample": "days the model called BULLISH"
+      },
+      "reason": "On days the model called BULLISH, this spread lost overall (46.2% wins, avg \u20b9-497 per lot over 130 trades). A good-looking slice is not trusted on its own."
+     }
+    },
+    {
+     "name": "ATM Call Buy",
+     "legs": [
+      {
+       "action": "BUY",
+       "strike": 62900,
+       "type": "CE",
+       "est_premium": 717.0
+      }
+     ],
+     "net_premium": -717.0,
+     "max_loss": 21510,
+     "max_reward": 10834,
+     "reward_risk": 0.5,
+     "entry": "Enter on dips that hold above 62,549 (EMA20 / S1 support zone)",
+     "target": "Premium \u2248 \u20b91078.1 (BANKNIFTY near 63,591)",
+     "stop_loss": "Premium \u20b9501.9 (-30%), or BANKNIFTY closes below 62,192",
+     "breakeven": [
+      63617
+     ],
+     "notes": "Max loss = full premium. Theta decay hurts if move is late.",
      "verdict": {
       "decision": "CAUTION",
       "dte": 7,
-      "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+      "reason": "ATM Call Buy is not tested by the options lab.",
       "stats": null
      }
     }
@@ -561,172 +518,149 @@
     "decision": "SKIP",
     "dte": 7,
     "stats": {
-     "trades": 47,
-     "win_pct": 74.5,
-     "avg_pnl": 220,
-     "worst": -12185,
-     "best": 5242,
-     "total": 10375,
-     "sample": "days the model called SIDEWAYS, current expiry schedule",
-     "allowed": false,
-     "halves": [
-      851,
-      -384
-     ],
-     "unsteady": true,
-     "marginal": false,
-     "quiet_first_hour": {
-      "trades": 26,
-      "win_pct": 80.8,
-      "avg_pnl": 564,
-      "worst": -12185,
-      "best": 3962,
-      "total": 14682
-     },
-     "trending_first_hour": {
-      "trades": 20,
-      "win_pct": 65.0,
-      "avg_pnl": -357,
-      "worst": -9479,
-      "best": 5242,
-      "total": -7141
-     }
+     "trades": 121,
+     "win_pct": 71.1,
+     "avg_pnl": -1,
+     "worst": -14563,
+     "best": 4611,
+     "total": -216,
+     "sample": "days the model called BULLISH"
     },
-    "reason": "No tested structure qualifies for today. 1-2 weeks before: positive on average (avg \u20b9220 per lot over 47 trades) but not steady: the older half of its history averaged \u20b9851, the newer half \u20b9-384. Only setups that made money in both halves are traded."
+    "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (71.1% wins, avg \u20b9-1 per lot over 121 trades). A good-looking slice is not trusted on its own."
    }
   }
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Mon 21 Dec 16:18 IST",
+  "snapshot_ist": "Tue 22 Dec 00:07 IST",
   "stage": "preview",
-  "expected_gap_pct": 0.03,
-  "gap_typical_error_pct": 0.39,
-  "expected_day_pct": 0.05,
-  "z": 0.065,
-  "typical_daily_move_pct": 0.776,
+  "expected_gap_pct": 0.52,
+  "gap_typical_error_pct": 0.33,
+  "expected_day_pct": 0.69,
+  "z": 0.913,
+  "typical_daily_move_pct": 0.752,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.0
+    "move_pct": 2.27
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.0
+    "move_pct": 2.16
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.0
+    "move_pct": 1.58
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": 0.0
+    "move_pct": 1.95
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": 0.0
+    "move_pct": 1.04
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": 0.0
+    "move_pct": 1.44
    },
    {
     "key": "n225",
     "name": "Nikkei 225",
-    "move_pct": 0.0
+    "move_pct": 1.7
    },
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 0.0
+    "move_pct": 1.64
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 0.0
+    "move_pct": -0.95
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.0
+    "move_pct": 0.09
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": 0.0
+    "move_pct": 0.05
    }
   ],
   "drivers": [
    {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": -0.65,
-    "contribution_pct": 0.036
-   },
-   {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 13.61,
-    "contribution_pct": -0.01
-   },
-   {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.0,
-    "contribution_pct": 0.009
-   },
-   {
-    "feature": "cl",
-    "label": "Crude oil",
-    "value": 0.0,
-    "contribution_pct": 0.006
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 2.27,
+    "contribution_pct": 0.798
    },
    {
     "feature": "nq",
     "label": "Nasdaq futures",
-    "value": 0.0,
-    "contribution_pct": -0.005
+    "value": 2.16,
+    "contribution_pct": -0.383
    },
    {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": 0.0,
-    "contribution_pct": -0.004
+    "feature": "n225",
+    "label": "Nikkei 225",
+    "value": 1.7,
+    "contribution_pct": 0.36
+   },
+   {
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": 1.95,
+    "contribution_pct": 0.192
+   },
+   {
+    "feature": "cl",
+    "label": "Crude oil",
+    "value": 1.64,
+    "contribution_pct": -0.136
+   },
+   {
+    "feature": "stoxx",
+    "label": "Euro Stoxx 50",
+    "value": 1.44,
+    "contribution_pct": -0.12
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.26,
-   "gap_sign_pct": 56.3,
-   "directional_calls": 45,
-   "directional_accuracy": 80.0
+   "gap_corr": 0.53,
+   "gap_sign_pct": 69.7,
+   "directional_calls": 110,
+   "directional_accuracy": 74.5
   },
-  "vix": 13.61
+  "vix": 13.39
  },
  "global_table": {
-  "updated": "2026-12-21T16:18:15.376522+05:30",
+  "updated": "2026-12-22T00:07:53.435750+05:30",
   "rows": [
    {
     "group": "US, last close",
-    "move": "S&P 500 +1.5%, Nasdaq +1.9%, Dow +1.2%",
+    "move": "S&P 500 +0.5%, Nasdaq +0.3%, Dow +0.3%",
     "effect": "green",
     "note": "Positive lead for India"
    },
    {
     "group": "US futures now",
-    "move": "S&P +0.00%, Nasdaq +0.00%, Dow +0.00% (since Nifty's close)",
-    "effect": "flat",
-    "note": "Flat"
+    "move": "S&P +2.27%, Nasdaq +2.16%, Dow +1.58% (since Nifty's close)",
+    "effect": "green",
+    "note": "Futures point to a firmer open"
    },
    {
     "group": "Europe, last close",
-    "move": "DAX +1.0%, FTSE +0.2%, Euro Stoxx +0.7%",
+    "move": "DAX +1.3%, FTSE +0.6%, Euro Stoxx +0.7%",
     "effect": "green",
     "note": "Supportive"
    },
@@ -738,19 +672,19 @@
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$81, Brent ~$88 (-0.0%)",
+    "move": "WTI ~$81, Brent ~$88 (+0.7%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "US 10-year yield",
-    "move": "4.98% (+1 bp)",
-    "effect": "flat",
-    "note": "Steady"
+    "move": "5.02% (+4 bp)",
+    "effect": "red",
+    "note": "High yields pull money from emerging markets"
    },
    {
     "group": "Dollar index",
-    "move": "106.19 (-0.10%)",
+    "move": "106.18 (-0.10%)",
     "effect": "flat",
     "note": "Steady"
    },
@@ -768,8 +702,8 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "+0.03% (\u00b10.39%)",
-    "effect": "flat",
+    "move": "+0.52% (\u00b10.33%)",
+    "effect": "green",
     "note": "Combined forecast from all markets (preview)",
     "model": true
    }
