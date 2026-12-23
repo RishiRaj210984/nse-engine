@@ -1,164 +1,152 @@
 {
  "latest": {
-  "session": "2026-12-22",
-  "as_of": "2026-12-22T23:11:34.384788+05:30",
+  "session": "2026-12-23",
+  "as_of": "2026-12-23T16:17:45.035507+05:30",
   "final": true,
-  "plan_built": "2026-12-22T07:13:27.446639+05:30",
+  "plan_built": "2026-12-23T07:13:42.626313+05:30",
   "bias": {
-   "label": "BULLISH",
-   "predicted_pct": 0.27,
-   "actual_pct": -0.46,
+   "label": "BEARISH",
+   "predicted_pct": -0.32,
+   "actual_pct": -0.02,
    "band_pct": 0.36,
-   "correct": false
+   "correct": true
   },
   "options": [
    {
     "index": "NIFTY",
-    "strategy": "Bull Call Spread",
-    "legs": "BUY 25550 CE + SELL 25650 CE",
+    "strategy": "Bear Put Spread",
+    "legs": "BUY 25450 PE + SELL 25200 PE",
     "lot_size": 65,
-    "planned_max_reward": 3809,
-    "planned_max_loss": 2691,
-    "day_open": 25570.9,
-    "day_high": 25609.05,
-    "day_low": 25247.95,
-    "last": 25445.5,
-    "entry_condition": "NIFTY above support 25,477 at 09:45",
-    "entry_spot": 25430.5,
+    "planned_max_reward": 10400,
+    "planned_max_loss": 5850,
+    "day_open": 25406.2,
+    "day_high": 25517.2,
+    "day_low": 25312.5,
+    "last": 25459.95,
+    "entry_condition": "NIFTY below resistance 25,594 at 09:45",
+    "entry_spot": 25447.45,
     "entry_time": "09:45",
-    "opening_move_pct": -0.55,
-    "status": "NO ENTRY",
-    "pnl_per_lot": 0,
-    "verdict": "Entry condition not met, so no trade. The plan's filter kept you out."
+    "opening_move_pct": 0.16,
+    "status": "TIME",
+    "exit_reason": "TIME: marked at 15:15",
+    "exit_time": "15:15",
+    "exit_spot": 25445.3,
+    "entry_value": 92.5,
+    "exit_value": 92.1,
+    "pnl_per_lot": -26,
+    "capture_pct": -0.2,
+    "verdict": "TIME: marked at 15:15. Est. \u20b9-26 per lot."
    },
    {
     "index": "BANKNIFTY",
-    "strategy": "Bull Put Spread",
-    "legs": "SELL 61400 PE + BUY 60600 PE",
+    "strategy": "Bear Put Spread",
+    "legs": "BUY 62700 PE + SELL 62000 PE",
     "lot_size": 30,
-    "planned_max_reward": 2850,
-    "planned_max_loss": 21150,
-    "day_open": 62898.05,
-    "day_high": 63051.6,
-    "day_low": 61823.25,
-    "last": 62697.05,
-    "entry_condition": "plan said SKIP: No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (71.1% wins, avg \u20b9-1 per lot over 121 trades). A good-looking slice is not trusted on its own.",
-    "entry_spot": 62421.75,
-    "entry_time": "10:15",
-    "opening_move_pct": -0.76,
-    "status": "NO ENTRY",
-    "pnl_per_lot": 0,
-    "verdict": "Entry condition not met, so no trade. The plan's filter kept you out."
+    "planned_max_reward": 13140,
+    "planned_max_loss": 7860,
+    "day_open": 62603.55,
+    "day_high": 63027.6,
+    "day_low": 62251.75,
+    "last": 62863.6,
+    "entry_condition": "BANKNIFTY below resistance 63,180 at 09:45",
+    "entry_spot": 62707.4,
+    "entry_time": "09:45",
+    "opening_move_pct": 0.17,
+    "status": "TIME",
+    "exit_reason": "TIME: marked at 15:15",
+    "exit_time": "15:15",
+    "exit_spot": 62830.0,
+    "entry_value": 264.9,
+    "exit_value": 237.9,
+    "pnl_per_lot": -810,
+    "capture_pct": -6.2,
+    "verdict": "TIME: marked at 15:15. Est. \u20b9-810 per lot."
    }
   ],
   "stocks": [
    {
-    "symbol": "AUROPHARMA",
-    "grade": "C",
-    "entry": 1939.2,
-    "stop": 1894.5,
-    "t1": 2006.25,
-    "open": 1947.0,
-    "high": 1967.7,
-    "low": 1936.1,
-    "last": 1958.2,
-    "tradeable": false,
+    "symbol": "BEL",
+    "grade": "B",
+    "entry": 426.0,
+    "stop": 417.39,
+    "t1": 438.91,
+    "open": 425.1,
+    "high": 426.2,
+    "low": 418.6,
+    "last": 422.0,
+    "tradeable": true,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "M&M",
+    "grade": "B",
+    "entry": 3478.2,
+    "stop": 3399.48,
+    "t1": 3596.28,
+    "open": 3470.0,
+    "high": 3498.0,
+    "low": 3450.2,
+    "last": 3487.5,
+    "tradeable": true,
     "status": "OPEN (day 1 of 2)",
-    "entry_fill": 1952.0,
-    "entry_time": "09:30",
-    "r": 0.11,
-    "pnl_10k": 6,
+    "entry_fill": 3483.8,
+    "entry_time": "09:40",
+    "r": 0.04,
+    "pnl_10k": 4,
     "qty_10k": 1
    },
    {
-    "symbol": "INDUSINDBK",
-    "grade": "C",
-    "entry": 995.65,
-    "stop": 966.61,
-    "t1": 1039.21,
-    "open": 995.0,
-    "high": 1002.45,
-    "low": 962.2,
-    "last": 986.15,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "BEL",
-    "grade": "C",
-    "entry": 426.15,
-    "stop": 417.51,
-    "t1": 439.11,
-    "open": 426.4,
-    "high": 426.9,
-    "low": 419.35,
-    "last": 425.4,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
     "symbol": "EICHERMOT",
-    "grade": "C",
-    "entry": 8363.0,
-    "stop": 8185.37,
-    "t1": 8629.45,
-    "open": 8371.5,
-    "high": 8409.0,
-    "low": 8296.0,
-    "last": 8382.0,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "LT",
-    "grade": "C",
-    "entry": 4290.0,
-    "stop": 4216.07,
-    "t1": 4400.89,
-    "open": 4297.1,
-    "high": 4305.9,
-    "low": 4233.0,
-    "last": 4258.3,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "BHEL",
-    "grade": "C",
-    "entry": 452.4,
-    "stop": 440.0,
-    "t1": 470.99,
-    "open": 450.5,
-    "high": 450.5,
-    "low": 438.85,
-    "last": 447.2,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
+    "grade": "B",
+    "entry": 8362.5,
+    "stop": 8189.41,
+    "t1": 8622.13,
+    "open": 8340.0,
+    "high": 8385.0,
+    "low": 8319.0,
+    "last": 8350.5,
+    "tradeable": true,
+    "status": "OPEN (day 1 of 2)",
+    "entry_fill": 8365.0,
+    "entry_time": "09:45",
+    "r": -0.08,
+    "pnl_10k": 0,
+    "qty_10k": 0
    }
   ],
   "summary": {
-   "options_pnl_per_lot": 0,
-   "planned_max_reward": 0,
-   "gap": 0,
-   "trades": 0,
-   "stocks_pnl_10k": 0,
-   "stock_trades": 0,
-   "plan_pnl": 0
+   "options_pnl_per_lot": -836,
+   "planned_max_reward": 23540,
+   "gap": -24376,
+   "trades": 2,
+   "stocks_pnl_10k": 4,
+   "stock_trades": 2,
+   "plan_pnl": -832
   },
   "lessons": [
-   "Bias BULLISH: Nifty -0.46% vs prev close. Call was wrong (direction missed).",
-   "NIFTY: Entry condition not met, so no trade. The plan's filter kept you out.",
-   "BANKNIFTY: Entry condition not met, so no trade. The plan's filter kept you out.",
-   "No A/B stocks: watchlist shown for learning only (market gate closed)."
+   "Bias BEARISH: Nifty -0.02% vs prev close. Call was right.",
+   "NIFTY: TIME: marked at 15:15. Est. \u20b9-26 per lot.",
+   "BANKNIFTY: TIME: marked at 15:15. Est. \u20b9-810 per lot."
   ],
   "note": "Option P&L is a Black-Scholes estimate repriced with India VIX, per 1 lot, before costs. Stock results use a \u20b910,000 / 1% risk example."
  },
  "history": [
+  {
+   "session": "2026-12-23",
+   "final": true,
+   "bias": "BEARISH",
+   "bias_correct": true,
+   "actual_pct": -0.02,
+   "options_pnl": -836,
+   "trades": 2,
+   "stocks_pnl": 4,
+   "plan_pnl": -832,
+   "detail": [
+    "NIFTY Bear Put Spread: TIME -26",
+    "BANKNIFTY Bear Put Spread: TIME -810"
+   ]
+  },
   {
    "session": "2026-12-22",
    "final": true,
@@ -823,6 +811,14 @@
  "paper": {
   "days": [
    {
+    "session": "2026-12-23",
+    "pnl": 0,
+    "detail": [
+     "BANKNIFTY: no premium to collect at 10:15, no trade"
+    ],
+    "total": -16209
+   },
+   {
     "session": "2026-12-22",
     "pnl": 0,
     "detail": [],
@@ -1190,6 +1186,14 @@
   "with_adjustment": {
    "days": [
     {
+     "session": "2026-12-23",
+     "pnl": 0,
+     "detail": [
+      "BANKNIFTY: no premium to collect at 10:15, no trade"
+     ],
+     "total": -18473
+    },
+    {
      "session": "2026-12-22",
      "pnl": 0,
      "detail": [],
@@ -1554,6 +1558,14 @@
   },
   "with_protect": {
    "days": [
+    {
+     "session": "2026-12-23",
+     "pnl": 0,
+     "detail": [
+      "BANKNIFTY: no premium to collect at 10:15, no trade"
+     ],
+     "total": -18357
+    },
     {
      "session": "2026-12-22",
      "pnl": 0,
@@ -1922,10 +1934,10 @@
   },
   "momentum": {
    "today": {
-    "date": "2026-12-22",
-    "first_hour_pct": -0.58,
-    "status": "NO TRADE",
-    "note": "expiry day"
+    "date": "2026-12-23",
+    "first_hour_pct": -0.14,
+    "status": "NO SIGNAL",
+    "note": "first hour -0.14%, needs \u00b10.5%"
    },
    "trades": 6,
    "wins": 2,
@@ -2012,7 +2024,7 @@
    "rule": "Paper only. If NIFTY moves \u00b10.5% from 09:15 to 10:15, buy 1 lot of the ATM call/put that way at the real NSE price (not on expiry day, premium up to Rs 15,000). Stop -30%, cost after +20%, trail from +40%, book +60%, else close 15:15. Costs Rs 150 per trade."
   },
   "stock_options": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "today": [],
    "trades": 53,
    "wins": 11,
@@ -2140,13 +2152,13 @@
   }
  },
  "totals": {
-  "days": 44,
-  "bias_hit_pct": 45.5,
-  "options_pnl_sum": -19448,
-  "plan_pnl_sum": -18505,
+  "days": 45,
+  "bias_hit_pct": 46.7,
+  "options_pnl_sum": -20284,
+  "plan_pnl_sum": -19337,
   "plan_win_days": 18,
-  "plan_loss_days": 20,
+  "plan_loss_days": 21,
   "options_win_days": 10,
-  "options_trade_days": 22
+  "options_trade_days": 23
  }
 }

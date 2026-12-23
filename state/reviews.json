@@ -8269,5 +8269,137 @@
    "No A/B stocks: watchlist shown for learning only (market gate closed)."
   ],
   "note": "Option P&L is a Black-Scholes estimate repriced with India VIX, per 1 lot, before costs. Stock results use a \u20b910,000 / 1% risk example."
+ },
+ {
+  "session": "2026-12-23",
+  "as_of": "2026-12-23T16:17:45.035507+05:30",
+  "final": true,
+  "plan_built": "2026-12-23T07:13:42.626313+05:30",
+  "bias": {
+   "label": "BEARISH",
+   "predicted_pct": -0.32,
+   "actual_pct": -0.02,
+   "band_pct": 0.36,
+   "correct": true
+  },
+  "options": [
+   {
+    "index": "NIFTY",
+    "strategy": "Bear Put Spread",
+    "legs": "BUY 25450 PE + SELL 25200 PE",
+    "lot_size": 65,
+    "planned_max_reward": 10400,
+    "planned_max_loss": 5850,
+    "day_open": 25406.2,
+    "day_high": 25517.2,
+    "day_low": 25312.5,
+    "last": 25459.95,
+    "entry_condition": "NIFTY below resistance 25,594 at 09:45",
+    "entry_spot": 25447.45,
+    "entry_time": "09:45",
+    "opening_move_pct": 0.16,
+    "status": "TIME",
+    "exit_reason": "TIME: marked at 15:15",
+    "exit_time": "15:15",
+    "exit_spot": 25445.3,
+    "entry_value": 92.5,
+    "exit_value": 92.1,
+    "pnl_per_lot": -26,
+    "capture_pct": -0.2,
+    "verdict": "TIME: marked at 15:15. Est. \u20b9-26 per lot."
+   },
+   {
+    "index": "BANKNIFTY",
+    "strategy": "Bear Put Spread",
+    "legs": "BUY 62700 PE + SELL 62000 PE",
+    "lot_size": 30,
+    "planned_max_reward": 13140,
+    "planned_max_loss": 7860,
+    "day_open": 62603.55,
+    "day_high": 63027.6,
+    "day_low": 62251.75,
+    "last": 62863.6,
+    "entry_condition": "BANKNIFTY below resistance 63,180 at 09:45",
+    "entry_spot": 62707.4,
+    "entry_time": "09:45",
+    "opening_move_pct": 0.17,
+    "status": "TIME",
+    "exit_reason": "TIME: marked at 15:15",
+    "exit_time": "15:15",
+    "exit_spot": 62830.0,
+    "entry_value": 264.9,
+    "exit_value": 237.9,
+    "pnl_per_lot": -810,
+    "capture_pct": -6.2,
+    "verdict": "TIME: marked at 15:15. Est. \u20b9-810 per lot."
+   }
+  ],
+  "stocks": [
+   {
+    "symbol": "BEL",
+    "grade": "B",
+    "entry": 426.0,
+    "stop": 417.39,
+    "t1": 438.91,
+    "open": 425.1,
+    "high": 426.2,
+    "low": 418.6,
+    "last": 422.0,
+    "tradeable": true,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "M&M",
+    "grade": "B",
+    "entry": 3478.2,
+    "stop": 3399.48,
+    "t1": 3596.28,
+    "open": 3470.0,
+    "high": 3498.0,
+    "low": 3450.2,
+    "last": 3487.5,
+    "tradeable": true,
+    "status": "OPEN (day 1 of 2)",
+    "entry_fill": 3483.8,
+    "entry_time": "09:40",
+    "r": 0.04,
+    "pnl_10k": 4,
+    "qty_10k": 1
+   },
+   {
+    "symbol": "EICHERMOT",
+    "grade": "B",
+    "entry": 8362.5,
+    "stop": 8189.41,
+    "t1": 8622.13,
+    "open": 8340.0,
+    "high": 8385.0,
+    "low": 8319.0,
+    "last": 8350.5,
+    "tradeable": true,
+    "status": "OPEN (day 1 of 2)",
+    "entry_fill": 8365.0,
+    "entry_time": "09:45",
+    "r": -0.08,
+    "pnl_10k": 0,
+    "qty_10k": 0
+   }
+  ],
+  "summary": {
+   "options_pnl_per_lot": -836,
+   "planned_max_reward": 23540,
+   "gap": -24376,
+   "trades": 2,
+   "stocks_pnl_10k": 4,
+   "stock_trades": 2,
+   "plan_pnl": -832
+  },
+  "lessons": [
+   "Bias BEARISH: Nifty -0.02% vs prev close. Call was right.",
+   "NIFTY: TIME: marked at 15:15. Est. \u20b9-26 per lot.",
+   "BANKNIFTY: TIME: marked at 15:15. Est. \u20b9-810 per lot."
+  ],
+  "note": "Option P&L is a Black-Scholes estimate repriced with India VIX, per 1 lot, before costs. Stock results use a \u20b910,000 / 1% risk example."
  }
 ]
