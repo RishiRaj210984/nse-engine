@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:18:11.655182+05:30",
+ "generated_at": "2026-12-23T23:05:48.703870+05:30",
  "target_session": "2026-12-24",
  "reference_date": "2026-12-23",
  "us_session_used": "2026-12-23",
@@ -7,66 +7,66 @@
   {
    "name": "S&P 500",
    "symbol": "^GSPC",
-   "last": 7349.16,
-   "change": 0.655,
+   "last": 7338.15,
+   "change": -0.15,
    "change_unit": "%",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-23"
   },
   {
    "name": "Nasdaq",
    "symbol": "^IXIC",
-   "last": 25017.28,
-   "change": 0.519,
+   "last": 24855.12,
+   "change": -0.648,
    "change_unit": "%",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-23"
   },
   {
    "name": "Dow Jones",
    "symbol": "^DJI",
-   "last": 49799.83,
-   "change": 0.454,
+   "last": 49880.2,
+   "change": 0.161,
    "change_unit": "%",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-23"
   },
   {
    "name": "US 10Y Yield",
    "symbol": "^TNX",
-   "last": 5.01,
-   "change": 0.031,
+   "last": 5.03,
+   "change": 0.016,
    "change_unit": "pts",
-   "as_of": "2026-12-21"
+   "as_of": "2026-12-23"
   },
   {
    "name": "Crude Oil",
    "symbol": "CL=F",
-   "last": 81.71,
-   "change": -3.118,
+   "last": 81.36,
+   "change": -3.533,
    "change_unit": "%",
    "as_of": "2026-12-23"
   },
   {
    "name": "Dollar Index",
    "symbol": "DX-Y.NYB",
-   "last": 106.27,
-   "change": 0.101,
+   "last": 106.38,
+   "change": 0.207,
    "change_unit": "%",
    "as_of": "2026-12-23"
   },
   {
    "name": "Nikkei 225",
    "symbol": "^N225",
-   "last": 60196.63,
-   "change": -2.022,
+   "last": 61438.76,
+   "change": 1.581,
    "change_unit": "%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-21"
   },
   {
    "name": "Hang Seng",
    "symbol": "^HSI",
-   "last": 22593.49,
-   "change": 1.705,
+   "last": 22214.8,
+   "change": 0.946,
    "change_unit": "%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-21"
   },
   {
    "name": "India VIX",
@@ -95,60 +95,109 @@
  ],
  "bias": {
   "label": "RANGEBOUND",
-  "score": 7,
-  "z": 0.069,
-  "model_z": -0.001,
-  "predicted_nifty_move_pct": -0.0,
-  "typical_daily_move_pct": 0.756,
+  "score": 24,
+  "z": 0.243,
+  "model_z": -0.035,
+  "predicted_nifty_move_pct": -0.03,
+  "typical_daily_move_pct": 0.743,
   "source": "pre-open global snapshot",
   "india_vix": 13.07,
   "components": [
    {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 13.07,
-    "contribution_pct": -0.021
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": 0.4,
+    "contribution_pct": -0.075
    },
    {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.0,
-    "contribution_pct": 0.01
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.12,
+    "contribution_pct": 0.036
+   },
+   {
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.1,
+    "contribution_pct": -0.036
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 0.0,
-    "contribution_pct": 0.007
+    "value": -0.29,
+    "contribution_pct": 0.02
    },
    {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": -0.14,
-    "contribution_pct": 0.007
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": 0.15,
+    "contribution_pct": 0.018
    },
    {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 0.0,
-    "contribution_pct": -0.005
-   },
-   {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": 0.0,
-    "contribution_pct": -0.004
+    "feature": "ftse",
+    "label": "FTSE 100 (UK)",
+    "value": 0.26,
+    "contribution_pct": 0.017
    }
   ]
  },
  "news": {
   "summary": {
-   "score": 0.046,
+   "score": 0.182,
    "count": 40,
-   "label": "NEUTRAL"
+   "label": "POSITIVE"
   },
   "weight": 0.229,
   "headlines": [
+   {
+    "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+    "published": "Wed, 23 Dec 2026 21:52:09 +0530",
+    "sentiment": 0.153
+   },
+   {
+    "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+    "published": "Wed, 23 Dec 2026 20:52:34 +0530",
+    "sentiment": 0.402
+   },
+   {
+    "title": "US stocks seesaw as megacaps decline, defensive stocks gain; rate-hike bets remain intact",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+    "published": "Wed, 23 Dec 2026 20:07:42 +0530",
+    "sentiment": 0.649
+   },
+   {
+    "title": "India bonds climb as oil slide sparks bargain buying",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+    "published": "Wed, 23 Dec 2026 19:00:46 +0530",
+    "sentiment": 0.202
+   },
+   {
+    "title": "US Market Live Updates: US stocks steady after inflation data reinforces Fed rate hike outlook",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
+    "published": "Wed, 23 Dec 2026 18:51:49 +0530",
+    "sentiment": -0.103
+   },
+   {
+    "title": "Bosch among 4 stocks hitting 52-week highs; stock rallies up to 33% in a month",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+    "published": "Wed, 23 Dec 2026 17:59:14 +0530",
+    "sentiment": 0.382
+   },
+   {
+    "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+    "source": "ET Markets",
+    "link": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
+    "published": "Wed, 23 Dec 2026 17:58:09 +0530",
+    "sentiment": 0.0
+   },
    {
     "title": "Rupee dips as year-end flows, oil worries pinch",
     "source": "ET Markets",
@@ -183,67 +232,18 @@
     "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/mp-materials-stock-surges-13-whats-driving-the-rally/slideshow/136971333.cms",
     "published": "Wed, 23 Dec 2026 10:42:28 +0530",
     "sentiment": 0.66
-   },
-   {
-    "title": "7 solar stocks tumble up to 82% from their peaks amid PM Surya Ghar pause. Time to buy?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/7-solar-stocks-tumble-up-to-82-from-their-peaks-amid-pm-surya-ghar-pause-time-to-buy/slideshow/136970149.cms",
-    "published": "Wed, 23 Dec 2026 10:31:46 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
-    "published": "Wed, 23 Dec 2026 10:26:50 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "India bonds boxed in; oil spike adds to caution",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-boxed-in-oil-spike-adds-to-caution/articleshow/136969738.cms",
-    "published": "Wed, 23 Dec 2026 10:19:15 +0530",
-    "sentiment": 0.0
-   },
-   {
-    "title": "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms",
-    "published": "Wed, 23 Dec 2026 09:58:38 +0530",
-    "sentiment": 0.214
-   },
-   {
-    "title": "Rupee falls 13 paise to 92.95 against US dollar in early trade",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-13-paise-to-92-95-against-us-dollar-in-early-trade/articleshow/136969271.cms",
-    "published": "Wed, 23 Dec 2026 09:54:54 +0530",
-    "sentiment": -0.296
-   },
-   {
-    "title": "Tata Capital eyes dollar debt sale in 2027, bankers say",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/bonds/tata-capital-eyes-dollar-debt-sale-in-2027-bankers-say/articleshow/136969208.cms",
-    "published": "Wed, 23 Dec 2026 09:52:54 +0530",
-    "sentiment": -0.361
-   },
-   {
-    "title": "Brainbees Solutions among 8 stocks that closed below VWAP",
-    "source": "ET Markets",
-    "link": "https://economictimes.indiatimes.com/markets/stocks/news/brainbees-solutions-among-8-stocks-that-closed-below-vwap/slideshow/136968634.cms",
-    "published": "Wed, 23 Dec 2026 09:13:17 +0530",
-    "sentiment": 0.178
    }
   ]
  },
  "model": {
   "oos_days": 300,
-  "directional_calls": 39,
-  "directional_accuracy": 74.4,
-  "sign_accuracy_all_days": 52.0,
-  "gap_corr": 0.23,
-  "gap_sign_pct": 55.3,
+  "directional_calls": 92,
+  "directional_accuracy": 69.6,
+  "sign_accuracy_all_days": 61.7,
+  "gap_corr": 0.46,
+  "gap_sign_pct": 68.7,
   "trained_rows": 750,
-  "version": 75,
+  "version": 76,
   "bias_threshold": 0.3
  },
  "options": {
@@ -660,43 +660,43 @@
  },
  "events": [],
  "preopen": {
-  "snapshot_ist": "Wed 23 Dec 16:18 IST",
+  "snapshot_ist": "Wed 23 Dec 23:05 IST",
   "stage": "preview",
-  "expected_gap_pct": 0.0,
-  "gap_typical_error_pct": 0.4,
-  "expected_day_pct": -0.0,
-  "z": -0.001,
-  "typical_daily_move_pct": 0.756,
+  "expected_gap_pct": 0.02,
+  "gap_typical_error_pct": 0.34,
+  "expected_day_pct": -0.03,
+  "z": -0.035,
+  "typical_daily_move_pct": 0.743,
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": 0.0
+    "move_pct": 0.12
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.0
+    "move_pct": 0.4
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.0
+    "move_pct": -0.11
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": 0.0
+    "move_pct": 0.15
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": 0.0
+    "move_pct": 0.26
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": 0.0
+    "move_pct": 0.11
    },
    {
     "key": "n225",
@@ -706,89 +706,89 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 0.0
+    "move_pct": -0.29
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 0.0
+    "move_pct": -0.1
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.0
+    "move_pct": 0.1
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": 0.0
+    "move_pct": -0.01
    }
   ],
   "drivers": [
    {
-    "feature": "vix",
-    "label": "India VIX level",
-    "value": 13.07,
-    "contribution_pct": -0.021
+    "feature": "nq",
+    "label": "Nasdaq futures",
+    "value": 0.4,
+    "contribution_pct": -0.075
    },
    {
-    "feature": "ym",
-    "label": "Dow futures",
-    "value": 0.0,
-    "contribution_pct": 0.01
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.12,
+    "contribution_pct": 0.036
+   },
+   {
+    "feature": "dxy",
+    "label": "Dollar index",
+    "value": 0.1,
+    "contribution_pct": -0.036
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 0.0,
-    "contribution_pct": 0.007
+    "value": -0.29,
+    "contribution_pct": 0.02
    },
    {
-    "feature": "nprev",
-    "label": "Nifty previous day",
-    "value": -0.14,
-    "contribution_pct": 0.007
+    "feature": "dax",
+    "label": "DAX (Germany)",
+    "value": 0.15,
+    "contribution_pct": 0.018
    },
    {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": 0.0,
-    "contribution_pct": -0.005
-   },
-   {
-    "feature": "inr",
-    "label": "USD/INR",
-    "value": 0.0,
-    "contribution_pct": -0.004
+    "feature": "ftse",
+    "label": "FTSE 100 (UK)",
+    "value": 0.26,
+    "contribution_pct": 0.017
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.23,
-   "gap_sign_pct": 55.3,
-   "directional_calls": 46,
-   "directional_accuracy": 73.9
+   "gap_corr": 0.46,
+   "gap_sign_pct": 68.7,
+   "directional_calls": 110,
+   "directional_accuracy": 70.0
   },
   "vix": 13.07
  },
  "global_table": {
-  "updated": "2026-12-23T16:18:21.685827+05:30",
+  "updated": "2026-12-23T23:06:00.784091+05:30",
   "rows": [
    {
     "group": "US, last close",
-    "move": "S&P 500 +0.2%, Nasdaq -1.1%, Dow +0.4%",
-    "effect": "red",
-    "note": "Negative lead for India"
+    "move": "S&P 500 +0.3%, Nasdaq +0.4%, Dow +0.2%",
+    "effect": "green",
+    "note": "Positive lead for India"
    },
    {
     "group": "US futures now",
-    "move": "S&P +0.00%, Nasdaq +0.00%, Dow +0.00% (since Nifty's close)",
-    "effect": "flat",
-    "note": "Flat"
+    "move": "S&P +0.12%, Nasdaq +0.40%, Dow -0.11% (since Nifty's close)",
+    "effect": "green",
+    "note": "Futures point to a firmer open"
    },
    {
     "group": "Europe, last close",
-    "move": "DAX +1.2%, FTSE +0.6%, Euro Stoxx +0.9%",
+    "move": "DAX +1.4%, FTSE +1.0%, Euro Stoxx +1.1%",
     "effect": "green",
     "note": "Supportive"
    },
@@ -800,25 +800,25 @@
    },
    {
     "group": "Crude oil",
-    "move": "WTI ~$82, Brent ~$89 (-3.1%)",
+    "move": "WTI ~$81, Brent ~$89 (-3.3%)",
     "effect": "green",
     "note": "Falling oil helps India"
    },
    {
     "group": "US 10-year yield",
-    "move": "5.01% (+0 bp)",
+    "move": "5.03% (+2 bp)",
     "effect": "red",
     "note": "High yields pull money from emerging markets"
    },
    {
     "group": "Dollar index",
-    "move": "106.27 (+0.15%)",
+    "move": "106.38 (+0.26%)",
     "effect": "flat",
     "note": "Steady"
    },
    {
     "group": "Rupee",
-    "move": "92.84 per $ (+0.07%)",
+    "move": "92.83 per $ (+0.06%)",
     "effect": "flat",
     "note": "Steady"
    },
@@ -830,14 +830,14 @@
    },
    {
     "group": "Model: Nifty open",
-    "move": "+0.00% (\u00b10.40%)",
+    "move": "+0.02% (\u00b10.34%)",
     "effect": "flat",
     "note": "Combined forecast from all markets (preview)",
     "model": true
    }
   ],
-  "tilt": "mixed",
-  "score": 1
+  "tilt": "positive",
+  "score": 4
  },
  "notes": [
   "GIFT Nifty has no free data feed; the pre-open model reads what drives it (US/Dow futures, Europe, Asia, crude, rupee).",
