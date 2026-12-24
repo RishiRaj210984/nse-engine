@@ -1,53 +1,53 @@
 {
  "bias": {
-  "generated_at": "2026-12-24T22:57:52.611727+05:30",
+  "generated_at": "2026-12-25T00:07:24.206157+05:30",
   "target_session": "2026-12-28",
   "reference_date": "2026-12-24",
   "bias": {
    "label": "BULLISH",
-   "score": 34,
-   "z": 0.355,
-   "model_z": 0.162,
-   "predicted_nifty_move_pct": 0.12,
+   "score": 86,
+   "z": 1.31,
+   "model_z": 1.119,
+   "predicted_nifty_move_pct": 0.84,
    "typical_daily_move_pct": 0.754,
    "source": "pre-open global snapshot",
-   "india_vix": 12.65,
+   "india_vix": 12.66,
    "components": [
     {
      "feature": "es",
      "label": "S&P 500 futures",
-     "value": 0.54,
-     "contribution_pct": 0.496
+     "value": 1.38,
+     "contribution_pct": 1.187
     },
     {
      "feature": "ym",
      "label": "Dow futures",
-     "value": 0.48,
-     "contribution_pct": -0.225
+     "value": 1.09,
+     "contribution_pct": -0.502
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
-     "value": 0.61,
-     "contribution_pct": -0.142
+     "value": 1.57,
+     "contribution_pct": -0.305
     },
     {
-     "feature": "inr",
-     "label": "USD/INR",
-     "value": -0.1,
-     "contribution_pct": 0.065
+     "feature": "ftse",
+     "label": "FTSE 100 (UK)",
+     "value": 0.63,
+     "contribution_pct": 0.235
     },
     {
-     "feature": "stoxx",
-     "label": "Euro Stoxx 50",
-     "value": 0.25,
-     "contribution_pct": -0.062
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": -1.31,
+     "contribution_pct": 0.131
     },
     {
-     "feature": "dxy",
-     "label": "Dollar index",
-     "value": -0.19,
-     "contribution_pct": 0.037
+     "feature": "n225",
+     "label": "Nikkei 225",
+     "value": 0.78,
+     "contribution_pct": 0.095
     }
    ]
   },
@@ -59,7 +59,7 @@
     "lot_size": 65,
     "expiry": "2026-12-29",
     "days_to_expiry": 1.75,
-    "iv_used_pct": 12.65,
+    "iv_used_pct": 12.66,
     "expected_move": 222,
     "levels": {
      "prev_close": 25280.4,
@@ -83,22 +83,22 @@
         "action": "SELL",
         "strike": 25100,
         "type": "PE",
-        "est_premium": 24.1
+        "est_premium": 24.2
        },
        {
         "action": "BUY",
         "strike": 25000,
         "type": "PE",
-        "est_premium": 9.8
+        "est_premium": 9.9
        }
       ],
       "net_premium": 14.3,
       "max_loss": 5570,
-      "max_reward": 930,
+      "max_reward": 929,
       "reward_risk": 0.17,
       "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,100",
       "target": "Buy back at \u20b96.4 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b9930 per lot)",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b9929 per lot)",
       "breakeven": [
        25086
       ],
@@ -212,7 +212,7 @@
     "lot_size": 30,
     "expiry": "2026-12-29",
     "days_to_expiry": 1.75,
-    "iv_used_pct": 15.96,
+    "iv_used_pct": 15.97,
     "expected_move": 696,
     "levels": {
      "prev_close": 62977.1,
@@ -236,13 +236,13 @@
         "action": "SELL",
         "strike": 62400,
         "type": "PE",
-        "est_premium": 74.6
+        "est_premium": 74.7
        },
        {
         "action": "BUY",
         "strike": 62100,
         "type": "PE",
-        "est_premium": 31.6
+        "est_premium": 31.7
        }
       ],
       "net_premium": 43.0,
@@ -250,7 +250,7 @@
       "max_reward": 1290,
       "reward_risk": 0.17,
       "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 62,400",
-      "target": "Buy back at \u20b919.3 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "target": "Buy back at \u20b919.4 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
       "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,290 per lot)",
       "breakeven": [
        62357
@@ -278,13 +278,13 @@
         "action": "BUY",
         "strike": 63000,
         "type": "CE",
-        "est_premium": 276.0
+        "est_premium": 276.1
        },
        {
         "action": "SELL",
         "strike": 63300,
         "type": "CE",
-        "est_premium": 152.6
+        "est_premium": 152.7
        }
       ],
       "net_premium": -123.4,
@@ -320,16 +320,16 @@
         "action": "BUY",
         "strike": 63000,
         "type": "CE",
-        "est_premium": 276.0
+        "est_premium": 276.1
        }
       ],
-      "net_premium": -276.0,
-      "max_loss": 8280,
+      "net_premium": -276.1,
+      "max_loss": 8283,
       "max_reward": 4142,
       "reward_risk": 0.5,
       "entry": "Enter on dips that hold above 62,684 (EMA20 / S1 support zone)",
-      "target": "Premium \u2248 \u20b9414.1 (BANKNIFTY near 63,253)",
-      "stop_loss": "Premium \u20b9193.2 (-30%), or BANKNIFTY closes below 62,390",
+      "target": "Premium \u2248 \u20b9414.2 (BANKNIFTY near 63,253)",
+      "stop_loss": "Premium \u20b9193.3 (-30%), or BANKNIFTY closes below 62,390",
       "breakeven": [
        63276
       ],
@@ -363,70 +363,70 @@
    "oos_days": 300,
    "directional_calls": 39,
    "directional_accuracy": 79.5,
-   "sign_accuracy_all_days": 52.0,
-   "gap_corr": 0.23,
-   "gap_sign_pct": 55.0,
+   "sign_accuracy_all_days": 53.3,
+   "gap_corr": 0.24,
+   "gap_sign_pct": 56.3,
    "trained_rows": 750,
    "version": 78,
    "bias_threshold": 0.3
   }
  },
  "plan": {
-  "generated_at": "2026-12-24T22:58:10.108690+05:30",
+  "generated_at": "2026-12-25T00:07:42.048845+05:30",
   "session": "2026-12-28",
   "stage": "preview",
   "expected_open": {
-   "gap_pct": 0.18,
+   "gap_pct": 0.42,
    "error_pct": 0.39,
-   "day_pct": 0.12,
-   "snapshot": "Thu 24 Dec 22:57 IST",
+   "day_pct": 0.84,
+   "snapshot": "Fri 25 Dec 00:07 IST",
    "stage": "preview",
-   "tip": "Flat open expected. Normal entry windows apply.",
+   "tip": "Moderate gap up expected. Use limit orders only, and wait for 09:30.",
    "markets": [
     {
      "key": "es",
      "name": "S&P 500 futures",
-     "move_pct": 0.54
+     "move_pct": 1.38
     },
     {
      "key": "nq",
      "name": "Nasdaq futures",
-     "move_pct": 0.61
+     "move_pct": 1.57
     },
     {
      "key": "ym",
      "name": "Dow futures",
-     "move_pct": 0.48
+     "move_pct": 1.09
     },
     {
      "key": "dax",
      "name": "DAX (Germany)",
-     "move_pct": 0.0
+     "move_pct": 0.15
     },
     {
      "key": "ftse",
      "name": "FTSE 100 (UK)",
-     "move_pct": 0.0
+     "move_pct": 0.63
     },
     {
      "key": "stoxx",
      "name": "Euro Stoxx 50",
-     "move_pct": 0.25
+     "move_pct": 0.36
     },
     {
      "key": "n225",
      "name": "Nikkei 225",
-     "move_pct": 0.0
+     "move_pct": 0.78
     },
     {
      "key": "cl",
      "name": "Crude oil",
-     "move_pct": 0.33
+     "move_pct": -1.31
     },
     {
      "key": "gold",
      "name": "Gold",
-     "move_pct": -0.24
+     "move_pct": 0.64
     },
     {
      "key": "dxy",
@@ -436,58 +436,58 @@
     {
      "key": "inr",
      "name": "USD/INR",
-     "move_pct": -0.1
+     "move_pct": -0.02
     }
    ],
    "drivers": [
     {
      "feature": "es",
      "label": "S&P 500 futures",
-     "value": 0.54,
-     "contribution_pct": 0.496
+     "value": 1.38,
+     "contribution_pct": 1.187
     },
     {
      "feature": "ym",
      "label": "Dow futures",
-     "value": 0.48,
-     "contribution_pct": -0.225
+     "value": 1.09,
+     "contribution_pct": -0.502
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
-     "value": 0.61,
-     "contribution_pct": -0.142
+     "value": 1.57,
+     "contribution_pct": -0.305
     },
     {
-     "feature": "inr",
-     "label": "USD/INR",
-     "value": -0.1,
-     "contribution_pct": 0.065
+     "feature": "ftse",
+     "label": "FTSE 100 (UK)",
+     "value": 0.63,
+     "contribution_pct": 0.235
     },
     {
-     "feature": "stoxx",
-     "label": "Euro Stoxx 50",
-     "value": 0.25,
-     "contribution_pct": -0.062
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": -1.31,
+     "contribution_pct": 0.131
     },
     {
-     "feature": "dxy",
-     "label": "Dollar index",
-     "value": -0.19,
-     "contribution_pct": 0.037
+     "feature": "n225",
+     "label": "Nikkei 225",
+     "value": 0.78,
+     "contribution_pct": 0.095
     }
    ],
    "wf": {
     "oos_days": 300,
-    "gap_corr": 0.23,
-    "gap_sign_pct": 55.0,
+    "gap_corr": 0.24,
+    "gap_sign_pct": 56.3,
     "directional_calls": 44,
     "directional_accuracy": 81.8
    }
   },
   "headline": "Market bias UP \u2014 favour buying dips",
   "bias": "BULLISH",
-  "score": 34,
+  "score": 86,
   "bias_track_record_pct": 79.5,
   "options": [
    {
@@ -498,9 +498,9 @@
     "lot_size": 65,
     "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,100",
     "target": "Buy back at \u20b96.4 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b9930 per lot)",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b9929 per lot)",
     "max_loss": 5570,
-    "max_reward": 930,
+    "max_reward": 929,
     "reward_risk": 0.17,
     "decision": "SKIP",
     "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (56.7% wins, avg \u20b9-299 per lot over 104 trades). A good-looking slice is not trusted on its own.",
@@ -526,7 +526,7 @@
     "expiry": "2026-12-29",
     "lot_size": 30,
     "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 62,400",
-    "target": "Buy back at \u20b919.3 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "target": "Buy back at \u20b919.4 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
     "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,290 per lot)",
     "max_loss": 7710,
     "max_reward": 1290,
@@ -552,7 +552,7 @@
   "stocks": [],
   "stock_options": [],
   "capital": 15000,
-  "momentum_money": 5751,
+  "momentum_money": 5756,
   "put_gate_open": false,
   "market_gate_open": false,
   "events": [],
