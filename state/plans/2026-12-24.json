@@ -1,53 +1,53 @@
 {
  "bias": {
-  "generated_at": "2026-12-24T04:58:23.763949+05:30",
+  "generated_at": "2026-12-24T07:13:36.354531+05:30",
   "target_session": "2026-12-24",
   "reference_date": "2026-12-23",
   "bias": {
-   "label": "BEARISH",
-   "score": -34,
-   "z": -0.351,
-   "model_z": -0.553,
-   "predicted_nifty_move_pct": -0.4,
-   "typical_daily_move_pct": 0.716,
+   "label": "BULLISH",
+   "score": 38,
+   "z": 0.398,
+   "model_z": 0.172,
+   "predicted_nifty_move_pct": 0.12,
+   "typical_daily_move_pct": 0.701,
    "source": "pre-open global snapshot",
    "india_vix": 13.07,
    "components": [
     {
-     "feature": "n225",
-     "label": "Nikkei 225",
-     "value": -1.88,
-     "contribution_pct": -0.416
-    },
-    {
-     "feature": "inr",
-     "label": "USD/INR",
-     "value": 0.51,
-     "contribution_pct": -0.29
-    },
-    {
      "feature": "es",
      "label": "S&P 500 futures",
-     "value": 0.8,
-     "contribution_pct": 0.231
+     "value": 0.71,
+     "contribution_pct": 0.169
+    },
+    {
+     "feature": "nq",
+     "label": "Nasdaq futures",
+     "value": 0.86,
+     "contribution_pct": -0.118
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": -1.56,
+     "contribution_pct": 0.109
     },
     {
      "feature": "dax",
      "label": "DAX (Germany)",
-     "value": 2.37,
-     "contribution_pct": 0.171
-    },
-    {
-     "feature": "stoxx",
-     "label": "Euro Stoxx 50",
-     "value": 1.27,
-     "contribution_pct": -0.096
+     "value": 1.19,
+     "contribution_pct": 0.077
     },
     {
      "feature": "dxy",
      "label": "Dollar index",
-     "value": 0.21,
-     "contribution_pct": -0.051
+     "value": 0.18,
+     "contribution_pct": -0.055
+    },
+    {
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.05,
+     "contribution_pct": -0.049
     }
    ]
   },
@@ -63,10 +63,10 @@
     "expected_move": 419,
     "levels": {
      "prev_close": 25526.0,
-     "ema20": 25600.22,
+     "ema20": 25587.92,
      "support": 25383.6,
-     "resistance": 25597.2,
-     "atr": 301.17,
+     "resistance": 25587.92,
+     "atr": 302.31,
      "pivots": {
       "P": 25454.8,
       "R1": 25597.2,
@@ -77,114 +77,114 @@
     },
     "strategies": [
      {
-      "name": "Bear Put Spread",
-      "legs": [
-       {
-        "action": "BUY",
-        "strike": 25550,
-        "type": "PE",
-        "est_premium": 166.0
-       },
-       {
-        "action": "SELL",
-        "strike": 25350,
-        "type": "PE",
-        "est_premium": 84.5
-       }
-      ],
-      "net_premium": -81.5,
-      "max_loss": 5298,
-      "max_reward": 7702,
-      "reward_risk": 1.45,
-      "entry": "Enter on pullbacks that fail below 25,597 (EMA20 / R1 resistance zone)",
-      "target": "Exit spread near \u20b9152.6 or NIFTY at 25,350",
-      "stop_loss": "Spread falls to \u20b940.8, or NIFTY closes above 25,668",
-      "breakeven": [
-       25468
-      ],
-      "notes": "Defined risk. Preferred structure.",
-      "verdict": {
-       "decision": "SKIP",
-       "dte": 5,
-       "stats": {
-        "trades": 90,
-        "win_pct": 41.1,
-        "avg_pnl": 73,
-        "worst": -5937,
-        "best": 12182,
-        "total": 6587,
-        "sample": "days the model called BEARISH"
-       },
-       "reason": "On days the model called BEARISH, this spread lost on average: 41.1% wins, avg \u20b973 per lot over 90 trades."
-      }
-     },
-     {
-      "name": "Bear Call Spread",
+      "name": "Bull Put Spread",
       "legs": [
        {
         "action": "SELL",
-        "strike": 25900,
-        "type": "CE",
-        "est_premium": 48.5
+        "strike": 25150,
+        "type": "PE",
+        "est_premium": 36.8
        },
        {
         "action": "BUY",
-        "strike": 26100,
-        "type": "CE",
-        "est_premium": 19.5
+        "strike": 24950,
+        "type": "PE",
+        "est_premium": 13.5
        }
       ],
-      "net_premium": 29.0,
-      "max_loss": 11115,
-      "max_reward": 1885,
-      "reward_risk": 0.17,
-      "entry": "Enter at 10:15 (after the first hour) only if NIFTY is below 25,900",
-      "target": "Buy back at \u20b913.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,885 per lot)",
+      "net_premium": 23.3,
+      "max_loss": 11486,
+      "max_reward": 1514,
+      "reward_risk": 0.13,
+      "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,150",
+      "target": "Buy back at \u20b910.5 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,514 per lot)",
       "breakeven": [
-       25929
+       25127
       ],
       "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
       "verdict": {
        "decision": "SKIP",
        "dte": 5,
        "stats": {
-        "trades": 86,
-        "win_pct": 66.3,
-        "avg_pnl": -241,
-        "worst": -8804,
-        "best": 2630,
-        "total": -20765,
-        "sample": "days the model called BEARISH"
+        "trades": 104,
+        "win_pct": 54.8,
+        "avg_pnl": -216,
+        "worst": -9210,
+        "best": 3650,
+        "total": -22472,
+        "sample": "days the model called BULLISH"
        },
-       "reason": "On days the model called BEARISH, this spread lost on average: 66.3% wins, avg \u20b9-241 per lot over 86 trades."
+       "reason": "On days the model called BULLISH, this spread lost on average: 54.8% wins, avg \u20b9-216 per lot over 104 trades."
       }
      },
      {
-      "name": "ATM Put Buy",
+      "name": "Bull Call Spread",
       "legs": [
        {
         "action": "BUY",
         "strike": 25550,
-        "type": "PE",
-        "est_premium": 166.0
+        "type": "CE",
+        "est_premium": 168.1
+       },
+       {
+        "action": "SELL",
+        "strike": 25750,
+        "type": "CE",
+        "est_premium": 87.1
        }
       ],
-      "net_premium": -166.0,
-      "max_loss": 10790,
-      "max_reward": 4579,
-      "reward_risk": 0.42,
-      "entry": "Enter on pullbacks that fail below 25,597 (EMA20 / R1 resistance zone)",
-      "target": "Premium \u2248 \u20b9236.4 (NIFTY near 25,384)",
-      "stop_loss": "Premium \u20b9116.2 (-30%), or NIFTY closes above 25,668",
+      "net_premium": -81.0,
+      "max_loss": 5265,
+      "max_reward": 7735,
+      "reward_risk": 1.47,
+      "entry": "Enter on dips that hold above 25,384 (EMA20 / S1 support zone)",
+      "target": "Exit spread near \u20b9152.4 or NIFTY at 25,750",
+      "stop_loss": "Spread falls to \u20b940.5, or NIFTY closes below 25,241",
       "breakeven": [
-       25384
+       25631
+      ],
+      "notes": "Defined risk. Preferred structure.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 5,
+       "stats": {
+        "trades": 106,
+        "win_pct": 40.6,
+        "avg_pnl": -379,
+        "worst": -8128,
+        "best": 10202,
+        "total": -40277,
+        "sample": "days the model called BULLISH"
+       },
+       "reason": "On days the model called BULLISH, this spread lost on average: 40.6% wins, avg \u20b9-379 per lot over 106 trades."
+      }
+     },
+     {
+      "name": "ATM Call Buy",
+      "legs": [
+       {
+        "action": "BUY",
+        "strike": 25550,
+        "type": "CE",
+        "est_premium": 168.1
+       }
+      ],
+      "net_premium": -168.1,
+      "max_loss": 10926,
+      "max_reward": 2339,
+      "reward_risk": 0.21,
+      "entry": "Enter on dips that hold above 25,384 (EMA20 / S1 support zone)",
+      "target": "Premium \u2248 \u20b9204.1 (NIFTY near 25,597)",
+      "stop_loss": "Premium \u20b9117.7 (-30%), or NIFTY closes below 25,241",
+      "breakeven": [
+       25718
       ],
       "notes": "Max loss = full premium. Theta decay hurts if move is late.",
       "verdict": {
        "decision": "CAUTION",
        "dte": 5,
-       "reason": "ATM Put Buy is not tested by the options lab.",
+       "reason": "ATM Call Buy is not tested by the options lab.",
        "stats": null
       }
      }
@@ -194,15 +194,15 @@
      "decision": "SKIP",
      "dte": 5,
      "stats": {
-      "trades": 90,
-      "win_pct": 41.1,
-      "avg_pnl": 73,
-      "worst": -5937,
-      "best": 12182,
-      "total": 6587,
-      "sample": "days the model called BEARISH"
+      "trades": 104,
+      "win_pct": 54.8,
+      "avg_pnl": -216,
+      "worst": -9210,
+      "best": 3650,
+      "total": -22472,
+      "sample": "days the model called BULLISH"
      },
-     "reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost on average: 41.1% wins, avg \u20b973 per lot over 90 trades."
+     "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost on average: 54.8% wins, avg \u20b9-216 per lot over 104 trades."
     }
    },
    "BANKNIFTY": {
@@ -212,14 +212,14 @@
     "lot_size": 30,
     "expiry": "2026-12-29",
     "days_to_expiry": 5.75,
-    "iv_used_pct": 16.08,
-    "expected_move": 1271,
+    "iv_used_pct": 16.98,
+    "expected_move": 1342,
     "levels": {
      "prev_close": 62990.5,
-     "ema20": 63204.26,
+     "ema20": 63162.23,
      "support": 62485.13,
-     "resistance": 63204.26,
-     "atr": 965.68,
+     "resistance": 63162.23,
+     "atr": 982.29,
      "pivots": {
       "P": 62756.57,
       "R1": 63261.93,
@@ -230,114 +230,114 @@
     },
     "strategies": [
      {
-      "name": "Bear Put Spread",
-      "legs": [
-       {
-        "action": "BUY",
-        "strike": 63000,
-        "type": "PE",
-        "est_premium": 479.8
-       },
-       {
-        "action": "SELL",
-        "strike": 62400,
-        "type": "PE",
-        "est_premium": 243.3
-       }
-      ],
-      "net_premium": -236.5,
-      "max_loss": 7095,
-      "max_reward": 10905,
-      "reward_risk": 1.54,
-      "entry": "Enter on pullbacks that fail below 63,204 (EMA20 / R1 resistance zone)",
-      "target": "Exit spread near \u20b9454.6 or BANKNIFTY at 62,400",
-      "stop_loss": "Spread falls to \u20b9118.2, or BANKNIFTY closes above 63,262",
-      "breakeven": [
-       62764
-      ],
-      "notes": "Defined risk. Preferred structure.",
-      "verdict": {
-       "decision": "SKIP",
-       "dte": 5,
-       "stats": {
-        "trades": 102,
-        "win_pct": 43.1,
-        "avg_pnl": 34,
-        "worst": -9826,
-        "best": 14810,
-        "total": 3494,
-        "sample": "days the model called BEARISH"
-       },
-       "reason": "On days the model called BEARISH, this spread lost overall (43.1% wins, avg \u20b934 per lot over 102 trades). A good-looking slice is not trusted on its own."
-      }
-     },
-     {
-      "name": "Bear Call Spread",
+      "name": "Bull Put Spread",
       "legs": [
        {
         "action": "SELL",
-        "strike": 64100,
-        "type": "CE",
-        "est_premium": 150.1
+        "strike": 61800,
+        "type": "PE",
+        "est_premium": 123.2
        },
        {
         "action": "BUY",
-        "strike": 64700,
-        "type": "CE",
-        "est_premium": 61.6
+        "strike": 61100,
+        "type": "PE",
+        "est_premium": 40.7
        }
       ],
-      "net_premium": 88.5,
-      "max_loss": 15345,
-      "max_reward": 2655,
-      "reward_risk": 0.17,
-      "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is below 64,100",
-      "target": "Buy back at \u20b939.8 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
-      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,655 per lot)",
+      "net_premium": 82.5,
+      "max_loss": 18525,
+      "max_reward": 2475,
+      "reward_risk": 0.13,
+      "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,800",
+      "target": "Buy back at \u20b937.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,475 per lot)",
       "breakeven": [
-       64188
+       61718
       ],
       "notes": "Earns time decay; wins if the index does not fall (bull put) / rise (bear call) past the short strike.",
       "verdict": {
        "decision": "SKIP",
        "dte": 5,
        "stats": {
-        "trades": 96,
-        "win_pct": 61.5,
-        "avg_pnl": -1289,
-        "worst": -16208,
-        "best": 3874,
-        "total": -123788,
-        "sample": "days the model called BEARISH"
+        "trades": 117,
+        "win_pct": 69.2,
+        "avg_pnl": -39,
+        "worst": -14563,
+        "best": 4611,
+        "total": -4643,
+        "sample": "days the model called BULLISH"
        },
-       "reason": "On days the model called BEARISH, this spread lost on average: 61.5% wins, avg \u20b9-1,289 per lot over 96 trades."
+       "reason": "On days the model called BULLISH, this spread lost on average: 69.2% wins, avg \u20b9-39 per lot over 117 trades."
       }
      },
      {
-      "name": "ATM Put Buy",
+      "name": "Bull Call Spread",
       "legs": [
        {
         "action": "BUY",
         "strike": 63000,
-        "type": "PE",
-        "est_premium": 479.8
+        "type": "CE",
+        "est_premium": 563.3
+       },
+       {
+        "action": "SELL",
+        "strike": 63700,
+        "type": "CE",
+        "est_premium": 276.4
        }
       ],
-      "net_premium": -479.8,
-      "max_loss": 14394,
-      "max_reward": 7258,
-      "reward_risk": 0.5,
-      "entry": "Enter on pullbacks that fail below 63,204 (EMA20 / R1 resistance zone)",
-      "target": "Premium \u2248 \u20b9721.7 (BANKNIFTY near 62,485)",
-      "stop_loss": "Premium \u20b9335.9 (-30%), or BANKNIFTY closes above 63,262",
+      "net_premium": -286.9,
+      "max_loss": 8607,
+      "max_reward": 12393,
+      "reward_risk": 1.44,
+      "entry": "Enter on dips that hold above 62,485 (EMA20 / S1 support zone)",
+      "target": "Exit spread near \u20b9534.8 or BANKNIFTY at 63,700",
+      "stop_loss": "Spread falls to \u20b9143.4, or BANKNIFTY closes below 61,980",
       "breakeven": [
-       62520
+       63287
+      ],
+      "notes": "Defined risk. Preferred structure.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 5,
+       "stats": {
+        "trades": 125,
+        "win_pct": 44.0,
+        "avg_pnl": -520,
+        "worst": -11245,
+        "best": 11404,
+        "total": -65028,
+        "sample": "days the model called BULLISH"
+       },
+       "reason": "On days the model called BULLISH, this spread lost on average: 44.0% wins, avg \u20b9-520 per lot over 125 trades."
+      }
+     },
+     {
+      "name": "ATM Call Buy",
+      "legs": [
+       {
+        "action": "BUY",
+        "strike": 63000,
+        "type": "CE",
+        "est_premium": 563.3
+       }
+      ],
+      "net_premium": -563.3,
+      "max_loss": 16899,
+      "max_reward": 4239,
+      "reward_risk": 0.25,
+      "entry": "Enter on dips that hold above 62,485 (EMA20 / S1 support zone)",
+      "target": "Premium \u2248 \u20b9704.6 (BANKNIFTY near 63,262)",
+      "stop_loss": "Premium \u20b9394.3 (-30%), or BANKNIFTY closes below 61,980",
+      "breakeven": [
+       63563
       ],
       "notes": "Max loss = full premium. Theta decay hurts if move is late.",
       "verdict": {
        "decision": "CAUTION",
        "dte": 5,
-       "reason": "ATM Put Buy is not tested by the options lab.",
+       "reason": "ATM Call Buy is not tested by the options lab.",
        "stats": null
       }
      }
@@ -347,205 +347,205 @@
      "decision": "SKIP",
      "dte": 5,
      "stats": {
-      "trades": 102,
-      "win_pct": 43.1,
-      "avg_pnl": 34,
-      "worst": -9826,
-      "best": 14810,
-      "total": 3494,
-      "sample": "days the model called BEARISH"
+      "trades": 117,
+      "win_pct": 69.2,
+      "avg_pnl": -39,
+      "worst": -14563,
+      "best": 4611,
+      "total": -4643,
+      "sample": "days the model called BULLISH"
      },
-     "reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost overall (43.1% wins, avg \u20b934 per lot over 102 trades). A good-looking slice is not trusted on its own."
+     "reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost on average: 69.2% wins, avg \u20b9-39 per lot over 117 trades."
     }
    }
   },
   "model": {
    "oos_days": 300,
-   "directional_calls": 124,
-   "directional_accuracy": 74.2,
-   "sign_accuracy_all_days": 64.3,
-   "gap_corr": 0.65,
-   "gap_sign_pct": 70.3,
+   "directional_calls": 139,
+   "directional_accuracy": 73.4,
+   "sign_accuracy_all_days": 65.7,
+   "gap_corr": 0.68,
+   "gap_sign_pct": 68.0,
    "trained_rows": 750,
    "version": 76,
    "bias_threshold": 0.3
   }
  },
  "plan": {
-  "generated_at": "2026-12-24T04:58:43.682666+05:30",
+  "generated_at": "2026-12-24T07:13:53.120043+05:30",
   "session": "2026-12-24",
-  "stage": "preview",
+  "stage": "final",
   "expected_open": {
-   "gap_pct": -0.49,
-   "error_pct": 0.31,
-   "day_pct": -0.4,
-   "snapshot": "Thu 24 Dec 04:58 IST",
-   "stage": "preview",
-   "tip": "Moderate gap down expected. Use limit orders only, and wait for 09:30.",
+   "gap_pct": 0.06,
+   "error_pct": 0.32,
+   "day_pct": 0.12,
+   "snapshot": "Thu 24 Dec 07:13 IST",
+   "stage": "final",
+   "tip": "Flat open expected. Normal entry windows apply.",
    "markets": [
     {
      "key": "es",
      "name": "S&P 500 futures",
-     "move_pct": 0.8
+     "move_pct": 0.71
     },
     {
      "key": "nq",
      "name": "Nasdaq futures",
-     "move_pct": -0.1
+     "move_pct": 0.86
     },
     {
      "key": "ym",
      "name": "Dow futures",
-     "move_pct": 1.02
+     "move_pct": 0.54
     },
     {
      "key": "dax",
      "name": "DAX (Germany)",
-     "move_pct": 2.37
+     "move_pct": 1.19
     },
     {
      "key": "ftse",
      "name": "FTSE 100 (UK)",
-     "move_pct": 1.91
+     "move_pct": 1.07
     },
     {
      "key": "stoxx",
      "name": "Euro Stoxx 50",
-     "move_pct": 1.27
+     "move_pct": 0.9
     },
     {
      "key": "n225",
      "name": "Nikkei 225",
-     "move_pct": -1.88
+     "move_pct": -0.86
     },
     {
      "key": "cl",
      "name": "Crude oil",
-     "move_pct": 0.43
+     "move_pct": -1.56
     },
     {
      "key": "gold",
      "name": "Gold",
-     "move_pct": -0.51
+     "move_pct": 0.65
     },
     {
      "key": "dxy",
      "name": "Dollar index",
-     "move_pct": 0.21
+     "move_pct": 0.18
     },
     {
      "key": "inr",
      "name": "USD/INR",
-     "move_pct": 0.51
+     "move_pct": 0.05
     }
    ],
    "drivers": [
     {
-     "feature": "n225",
-     "label": "Nikkei 225",
-     "value": -1.88,
-     "contribution_pct": -0.416
-    },
-    {
-     "feature": "inr",
-     "label": "USD/INR",
-     "value": 0.51,
-     "contribution_pct": -0.29
-    },
-    {
      "feature": "es",
      "label": "S&P 500 futures",
-     "value": 0.8,
-     "contribution_pct": 0.231
+     "value": 0.71,
+     "contribution_pct": 0.169
+    },
+    {
+     "feature": "nq",
+     "label": "Nasdaq futures",
+     "value": 0.86,
+     "contribution_pct": -0.118
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": -1.56,
+     "contribution_pct": 0.109
     },
     {
      "feature": "dax",
      "label": "DAX (Germany)",
-     "value": 2.37,
-     "contribution_pct": 0.171
-    },
-    {
-     "feature": "stoxx",
-     "label": "Euro Stoxx 50",
-     "value": 1.27,
-     "contribution_pct": -0.096
+     "value": 1.19,
+     "contribution_pct": 0.077
     },
     {
      "feature": "dxy",
      "label": "Dollar index",
-     "value": 0.21,
-     "contribution_pct": -0.051
+     "value": 0.18,
+     "contribution_pct": -0.055
+    },
+    {
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.05,
+     "contribution_pct": -0.049
     }
    ],
    "wf": {
     "oos_days": 300,
-    "gap_corr": 0.65,
-    "gap_sign_pct": 70.3,
-    "directional_calls": 136,
-    "directional_accuracy": 74.3
+    "gap_corr": 0.68,
+    "gap_sign_pct": 68.0,
+    "directional_calls": 152,
+    "directional_accuracy": 73.0
    }
   },
-  "headline": "Market bias DOWN \u2014 favour selling rallies / puts",
-  "bias": "BEARISH",
-  "score": -34,
-  "bias_track_record_pct": 74.2,
+  "headline": "Market bias UP \u2014 favour buying dips",
+  "bias": "BULLISH",
+  "score": 38,
+  "bias_track_record_pct": 73.4,
   "options": [
    {
     "index": "NIFTY",
-    "strategy": "Bear Put Spread",
-    "legs": "BUY 25550 PE + SELL 25350 PE",
+    "strategy": "Bull Put Spread",
+    "legs": "SELL 25150 PE + BUY 24950 PE",
     "expiry": "2026-12-29",
     "lot_size": 65,
-    "entry": "Enter on pullbacks that fail below 25,597 (EMA20 / R1 resistance zone)",
-    "target": "Exit spread near \u20b9152.6 or NIFTY at 25,350",
-    "stop_loss": "Spread falls to \u20b940.8, or NIFTY closes above 25,668",
-    "max_loss": 5298,
-    "max_reward": 7702,
-    "reward_risk": 1.45,
+    "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,150",
+    "target": "Buy back at \u20b910.5 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,514 per lot)",
+    "max_loss": 11486,
+    "max_reward": 1514,
+    "reward_risk": 0.13,
     "decision": "SKIP",
-    "decision_reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost on average: 41.1% wins, avg \u20b973 per lot over 90 trades.",
-    "enter_at": "09:45\u201311:00 IST",
-    "exit_by": "15:00 IST same day if no target",
+    "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost on average: 54.8% wins, avg \u20b9-216 per lot over 104 trades.",
+    "enter_at": "10:15 IST, after the first hour",
+    "exit_by": "target / stop, else expiry 2026-12-29",
     "setup_stats": {
-     "trades": 90,
-     "win_pct": 41.1,
-     "avg_pnl": 73,
-     "worst": -5937,
-     "best": 12182,
-     "total": 6587,
-     "sample": "days the model called BEARISH"
+     "trades": 104,
+     "win_pct": 54.8,
+     "avg_pnl": -216,
+     "worst": -9210,
+     "best": 3650,
+     "total": -22472,
+     "sample": "days the model called BULLISH"
     },
     "test": null,
-    "money_needed": 56682,
+    "money_needed": 51384,
     "money_basis": "margin for the sold options (estimate)"
    },
    {
     "index": "BANKNIFTY",
-    "strategy": "Bear Put Spread",
-    "legs": "BUY 63000 PE + SELL 62400 PE",
+    "strategy": "Bull Put Spread",
+    "legs": "SELL 61800 PE + BUY 61100 PE",
     "expiry": "2026-12-29",
     "lot_size": 30,
-    "entry": "Enter on pullbacks that fail below 63,204 (EMA20 / R1 resistance zone)",
-    "target": "Exit spread near \u20b9454.6 or BANKNIFTY at 62,400",
-    "stop_loss": "Spread falls to \u20b9118.2, or BANKNIFTY closes above 63,262",
-    "max_loss": 7095,
-    "max_reward": 10905,
-    "reward_risk": 1.54,
+    "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 61,800",
+    "target": "Buy back at \u20b937.1 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,475 per lot)",
+    "max_loss": 18525,
+    "max_reward": 2475,
+    "reward_risk": 0.13,
     "decision": "SKIP",
-    "decision_reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost overall (43.1% wins, avg \u20b934 per lot over 102 trades). A good-looking slice is not trusted on its own.",
-    "enter_at": "09:45\u201311:00 IST",
-    "exit_by": "15:00 IST same day if no target",
+    "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost on average: 69.2% wins, avg \u20b9-39 per lot over 117 trades.",
+    "enter_at": "10:15 IST, after the first hour",
+    "exit_by": "target / stop, else expiry 2026-12-29",
     "setup_stats": {
-     "trades": 102,
-     "win_pct": 43.1,
-     "avg_pnl": 34,
-     "worst": -9826,
-     "best": 14810,
-     "total": 3494,
-     "sample": "days the model called BEARISH"
+     "trades": 117,
+     "win_pct": 69.2,
+     "avg_pnl": -39,
+     "worst": -14563,
+     "best": 4611,
+     "total": -4643,
+     "sample": "days the model called BULLISH"
     },
     "test": null,
-    "money_needed": 70089,
+    "money_needed": 67194,
     "money_basis": "margin for the sold options (estimate)"
    }
   ],
