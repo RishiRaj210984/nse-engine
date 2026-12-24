@@ -1,0 +1,881 @@
+{
+ "bias": {
+  "generated_at": "2026-12-24T16:18:10.122628+05:30",
+  "target_session": "2026-12-28",
+  "reference_date": "2026-12-24",
+  "bias": {
+   "label": "RANGEBOUND",
+   "score": 17,
+   "z": 0.169,
+   "model_z": 0.0,
+   "predicted_nifty_move_pct": 0.0,
+   "typical_daily_move_pct": 0.755,
+   "source": "pre-open global snapshot",
+   "india_vix": 12.65,
+   "components": [
+    {
+     "feature": "vix",
+     "label": "India VIX level",
+     "value": 12.65,
+     "contribution_pct": -0.033
+    },
+    {
+     "feature": "nprev",
+     "label": "Nifty previous day",
+     "value": -0.96,
+     "contribution_pct": 0.02
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.0,
+     "contribution_pct": 0.009
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": 0.0,
+     "contribution_pct": 0.006
+    },
+    {
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.0,
+     "contribution_pct": -0.005
+    },
+    {
+     "feature": "nq",
+     "label": "Nasdaq futures",
+     "value": 0.0,
+     "contribution_pct": -0.003
+    }
+   ]
+  },
+  "options": {
+   "NIFTY": {
+    "index": "NIFTY",
+    "spot": 25280.4,
+    "atm": 25300,
+    "lot_size": 65,
+    "expiry": "2026-12-29",
+    "days_to_expiry": 1.75,
+    "iv_used_pct": 12.65,
+    "expected_move": 222,
+    "levels": {
+     "prev_close": 25280.4,
+     "ema20": 25558.63,
+     "support": 25190.18,
+     "resistance": 25433.43,
+     "atr": 300.22,
+     "pivots": {
+      "P": 25343.22,
+      "R1": 25433.43,
+      "S1": 25190.18,
+      "R2": 25586.47,
+      "S2": 25099.97
+     }
+    },
+    "strategies": [
+     {
+      "name": "Iron Condor",
+      "legs": [
+       {
+        "action": "SELL",
+        "strike": 25500,
+        "type": "CE",
+        "est_premium": 20.3
+       },
+       {
+        "action": "BUY",
+        "strike": 25600,
+        "type": "CE",
+        "est_premium": 8.2
+       },
+       {
+        "action": "SELL",
+        "strike": 25100,
+        "type": "PE",
+        "est_premium": 24.1
+       },
+       {
+        "action": "BUY",
+        "strike": 25000,
+        "type": "PE",
+        "est_premium": 9.8
+       }
+      ],
+      "net_premium": 26.4,
+      "max_loss": 4784,
+      "max_reward": 1716,
+      "reward_risk": 0.36,
+      "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,100 and 25,500",
+      "target": "Buy back at \u20b911.9 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,716 per lot)",
+      "breakeven": [
+       25074,
+       25526
+      ],
+      "notes": "Hedged premium selling. Check SPAN margin with your broker.",
+      "test": {
+       "wing": 150,
+       "legs": [
+        {
+         "action": "SELL",
+         "strike": 25500,
+         "type": "CE",
+         "est_premium": 20.3
+        },
+        {
+         "action": "BUY",
+         "strike": 25650,
+         "type": "CE",
+         "est_premium": 4.9
+        },
+        {
+         "action": "SELL",
+         "strike": 25100,
+         "type": "PE",
+         "est_premium": 24.1
+        },
+        {
+         "action": "BUY",
+         "strike": 24950,
+         "type": "PE",
+         "est_premium": 5.9
+        }
+       ],
+       "net_premium": 33.6,
+       "max_loss": 7566,
+       "max_reward": 2184
+      },
+      "verdict": {
+       "decision": "TRADE",
+       "dte": 1,
+       "stats": {
+        "trades": 29,
+        "win_pct": 79.3,
+        "avg_pnl": 290,
+        "worst": -5372,
+        "best": 2350,
+        "total": 8425,
+        "sample": "days the model called SIDEWAYS, current expiry schedule",
+        "allowed": true,
+        "halves": [
+         411,
+         177
+        ],
+        "unsteady": false,
+        "marginal": false,
+        "quiet_first_hour": {
+         "trades": 17,
+         "win_pct": 88.2,
+         "avg_pnl": 607,
+         "worst": -4547,
+         "best": 2301,
+         "total": 10335
+        },
+        "trending_first_hour": {
+         "trades": 12,
+         "win_pct": 66.7,
+         "avg_pnl": -159,
+         "worst": -5372,
+         "best": 2350,
+         "total": -1910
+        }
+       },
+       "reason": "1 day before: this setup won 79.3% of 29 trades, avg \u20b9290 per lot after costs (worst \u20b9-5,372). If the first hour moves more than 0.25%, the win rate drops to 66.7% (from 88.2% on quiet mornings): consider skipping."
+      }
+     },
+     {
+      "name": "Iron Fly (hedged short straddle)",
+      "legs": [
+       {
+        "action": "SELL",
+        "strike": 25300,
+        "type": "CE",
+        "est_premium": 82.7
+       },
+       {
+        "action": "SELL",
+        "strike": 25300,
+        "type": "PE",
+        "est_premium": 94.4
+       },
+       {
+        "action": "BUY",
+        "strike": 25500,
+        "type": "CE",
+        "est_premium": 20.3
+       },
+       {
+        "action": "BUY",
+        "strike": 25100,
+        "type": "PE",
+        "est_premium": 24.1
+       }
+      ],
+      "net_premium": 132.7,
+      "max_loss": 4374,
+      "max_reward": 8626,
+      "reward_risk": 1.97,
+      "entry": "Enter only if NIFTY opens within \u00b150 of 25,300",
+      "target": "Buy back at \u20b992.9 (keep ~30% of credit)",
+      "stop_loss": "NIFTY moves beyond 25,200 / 25,400",
+      "breakeven": [
+       25167,
+       25433
+      ],
+      "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+      "verdict": {
+       "decision": "CAUTION",
+       "dte": 1,
+       "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+       "stats": null
+      }
+     }
+    ],
+    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
+    "setup": {
+     "decision": "TRADE",
+     "dte": 1,
+     "stats": {
+      "trades": 29,
+      "win_pct": 79.3,
+      "avg_pnl": 290,
+      "worst": -5372,
+      "best": 2350,
+      "total": 8425,
+      "sample": "days the model called SIDEWAYS, current expiry schedule",
+      "allowed": true,
+      "halves": [
+       411,
+       177
+      ],
+      "unsteady": false,
+      "marginal": false,
+      "quiet_first_hour": {
+       "trades": 17,
+       "win_pct": 88.2,
+       "avg_pnl": 607,
+       "worst": -4547,
+       "best": 2301,
+       "total": 10335
+      },
+      "trending_first_hour": {
+       "trades": 12,
+       "win_pct": 66.7,
+       "avg_pnl": -159,
+       "worst": -5372,
+       "best": 2350,
+       "total": -1910
+      }
+     },
+     "reason": "1 day before: this setup won 79.3% of 29 trades, avg \u20b9290 per lot after costs (worst \u20b9-5,372). If the first hour moves more than 0.25%, the win rate drops to 66.7% (from 88.2% on quiet mornings): consider skipping."
+    }
+   },
+   "BANKNIFTY": {
+    "index": "BANKNIFTY",
+    "spot": 62977.1,
+    "atm": 63000,
+    "lot_size": 30,
+    "expiry": "2026-12-29",
+    "days_to_expiry": 1.75,
+    "iv_used_pct": 15.96,
+    "expected_move": 696,
+    "levels": {
+     "prev_close": 62977.1,
+     "ema20": 63144.6,
+     "support": 62683.58,
+     "resistance": 63144.6,
+     "atr": 952.81,
+     "pivots": {
+      "P": 62959.52,
+      "R1": 63253.03,
+      "S1": 62683.58,
+      "R2": 63528.97,
+      "S2": 62390.07
+     }
+    },
+    "strategies": [
+     {
+      "name": "Iron Condor",
+      "legs": [
+       {
+        "action": "SELL",
+        "strike": 63600,
+        "type": "CE",
+        "est_premium": 75.2
+       },
+       {
+        "action": "BUY",
+        "strike": 63900,
+        "type": "CE",
+        "est_premium": 32.7
+       },
+       {
+        "action": "SELL",
+        "strike": 62400,
+        "type": "PE",
+        "est_premium": 74.6
+       },
+       {
+        "action": "BUY",
+        "strike": 62100,
+        "type": "PE",
+        "est_premium": 31.6
+       }
+      ],
+      "net_premium": 85.5,
+      "max_loss": 6435,
+      "max_reward": 2565,
+      "reward_risk": 0.4,
+      "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 62,400 and 63,600",
+      "target": "Buy back at \u20b938.5 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+      "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,565 per lot)",
+      "breakeven": [
+       62314,
+       63686
+      ],
+      "notes": "Hedged premium selling. Check SPAN margin with your broker.",
+      "verdict": {
+       "decision": "SKIP",
+       "dte": 1,
+       "stats": {
+        "trades": 25,
+        "win_pct": 84.0,
+        "avg_pnl": -74,
+        "worst": -9900,
+        "best": 2903,
+        "total": -1868,
+        "sample": "days the model called SIDEWAYS, full 2 years, all days",
+        "allowed": false,
+        "halves": [
+         -790,
+         586
+        ],
+        "unsteady": false,
+        "marginal": false,
+        "quiet_first_hour": {
+         "trades": 16,
+         "win_pct": 81.2,
+         "avg_pnl": -193,
+         "worst": -9080,
+         "best": 2680,
+         "total": -3093
+        },
+        "trending_first_hour": {
+         "trades": 9,
+         "win_pct": 88.9,
+         "avg_pnl": 136,
+         "worst": -9900,
+         "best": 2903,
+         "total": 1225
+        }
+       },
+       "reason": "1-2 days before: this setup lost money historically (84.0% wins, avg \u20b9-74 per lot over 25 trades)."
+      }
+     },
+     {
+      "name": "Iron Fly (hedged short straddle)",
+      "legs": [
+       {
+        "action": "SELL",
+        "strike": 63000,
+        "type": "CE",
+        "est_premium": 276.0
+       },
+       {
+        "action": "SELL",
+        "strike": 63000,
+        "type": "PE",
+        "est_premium": 279.3
+       },
+       {
+        "action": "BUY",
+        "strike": 63600,
+        "type": "CE",
+        "est_premium": 75.2
+       },
+       {
+        "action": "BUY",
+        "strike": 62400,
+        "type": "PE",
+        "est_premium": 74.6
+       }
+      ],
+      "net_premium": 405.5,
+      "max_loss": 5835,
+      "max_reward": 12165,
+      "reward_risk": 2.08,
+      "entry": "Enter only if BANKNIFTY opens within \u00b1100 of 63,000",
+      "target": "Buy back at \u20b9283.8 (keep ~30% of credit)",
+      "stop_loss": "BANKNIFTY moves beyond 62,700 / 63,300",
+      "breakeven": [
+       62594,
+       63406
+      ],
+      "notes": "Higher reward, tighter range. Never run an unhedged straddle.",
+      "verdict": {
+       "decision": "CAUTION",
+       "dte": 1,
+       "reason": "Iron Fly (hedged short straddle) is not tested by the options lab.",
+       "stats": null
+      }
+     }
+    ],
+    "premium_note": "Premiums are Black-Scholes estimates from India VIX, not live quotes.",
+    "setup": {
+     "decision": "SKIP",
+     "dte": 1,
+     "stats": {
+      "trades": 25,
+      "win_pct": 84.0,
+      "avg_pnl": -74,
+      "worst": -9900,
+      "best": 2903,
+      "total": -1868,
+      "sample": "days the model called SIDEWAYS, full 2 years, all days",
+      "allowed": false,
+      "halves": [
+       -790,
+       586
+      ],
+      "unsteady": false,
+      "marginal": false,
+      "quiet_first_hour": {
+       "trades": 16,
+       "win_pct": 81.2,
+       "avg_pnl": -193,
+       "worst": -9080,
+       "best": 2680,
+       "total": -3093
+      },
+      "trending_first_hour": {
+       "trades": 9,
+       "win_pct": 88.9,
+       "avg_pnl": 136,
+       "worst": -9900,
+       "best": 2903,
+       "total": 1225
+      }
+     },
+     "reason": "No tested structure qualifies for today. 1-2 days before: this setup lost money historically (84.0% wins, avg \u20b9-74 per lot over 25 trades)."
+    }
+   }
+  },
+  "model": {
+   "oos_days": 300,
+   "directional_calls": 42,
+   "directional_accuracy": 78.6,
+   "sign_accuracy_all_days": 52.3,
+   "gap_corr": 0.22,
+   "gap_sign_pct": 55.0,
+   "trained_rows": 750,
+   "version": 77,
+   "bias_threshold": 0.3
+  }
+ },
+ "plan": {
+  "generated_at": "2026-12-24T16:18:28.148608+05:30",
+  "session": "2026-12-28",
+  "stage": "preview",
+  "expected_open": {
+   "gap_pct": 0.02,
+   "error_pct": 0.4,
+   "day_pct": 0.0,
+   "snapshot": "Thu 24 Dec 16:18 IST",
+   "stage": "preview",
+   "tip": "Flat open expected. Normal entry windows apply.",
+   "markets": [
+    {
+     "key": "es",
+     "name": "S&P 500 futures",
+     "move_pct": 0.0
+    },
+    {
+     "key": "nq",
+     "name": "Nasdaq futures",
+     "move_pct": 0.0
+    },
+    {
+     "key": "ym",
+     "name": "Dow futures",
+     "move_pct": 0.0
+    },
+    {
+     "key": "dax",
+     "name": "DAX (Germany)",
+     "move_pct": 0.0
+    },
+    {
+     "key": "ftse",
+     "name": "FTSE 100 (UK)",
+     "move_pct": 0.0
+    },
+    {
+     "key": "stoxx",
+     "name": "Euro Stoxx 50",
+     "move_pct": 0.0
+    },
+    {
+     "key": "n225",
+     "name": "Nikkei 225",
+     "move_pct": 0.0
+    },
+    {
+     "key": "cl",
+     "name": "Crude oil",
+     "move_pct": 0.0
+    },
+    {
+     "key": "gold",
+     "name": "Gold",
+     "move_pct": 0.0
+    },
+    {
+     "key": "dxy",
+     "name": "Dollar index",
+     "move_pct": 0.0
+    },
+    {
+     "key": "inr",
+     "name": "USD/INR",
+     "move_pct": 0.0
+    }
+   ],
+   "drivers": [
+    {
+     "feature": "vix",
+     "label": "India VIX level",
+     "value": 12.65,
+     "contribution_pct": -0.033
+    },
+    {
+     "feature": "nprev",
+     "label": "Nifty previous day",
+     "value": -0.96,
+     "contribution_pct": 0.02
+    },
+    {
+     "feature": "ym",
+     "label": "Dow futures",
+     "value": 0.0,
+     "contribution_pct": 0.009
+    },
+    {
+     "feature": "cl",
+     "label": "Crude oil",
+     "value": 0.0,
+     "contribution_pct": 0.006
+    },
+    {
+     "feature": "inr",
+     "label": "USD/INR",
+     "value": 0.0,
+     "contribution_pct": -0.005
+    },
+    {
+     "feature": "nq",
+     "label": "Nasdaq futures",
+     "value": 0.0,
+     "contribution_pct": -0.003
+    }
+   ],
+   "wf": {
+    "oos_days": 300,
+    "gap_corr": 0.22,
+    "gap_sign_pct": 55.0,
+    "directional_calls": 47,
+    "directional_accuracy": 80.9
+   }
+  },
+  "headline": "Market bias SIDEWAYS \u2014 favour hedged premium selling",
+  "bias": "RANGEBOUND",
+  "score": 17,
+  "bias_track_record_pct": 78.6,
+  "options": [
+   {
+    "index": "NIFTY",
+    "strategy": "Iron Condor",
+    "legs": "SELL 25500 CE + BUY 25600 CE + SELL 25100 PE + BUY 25000 PE",
+    "expiry": "2026-12-29",
+    "lot_size": 65,
+    "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,100 and 25,500",
+    "target": "Buy back at \u20b911.9 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,716 per lot)",
+    "max_loss": 4784,
+    "max_reward": 1716,
+    "reward_risk": 0.36,
+    "decision": "TRADE",
+    "decision_reason": "1 day before: this setup won 79.3% of 29 trades, avg \u20b9290 per lot after costs (worst \u20b9-5,372). If the first hour moves more than 0.25%, the win rate drops to 66.7% (from 88.2% on quiet mornings): consider skipping.",
+    "enter_at": "10:15 IST, after the first hour",
+    "exit_by": "target / stop, else expiry 2026-12-29",
+    "setup_stats": {
+     "trades": 29,
+     "win_pct": 79.3,
+     "avg_pnl": 290,
+     "worst": -5372,
+     "best": 2350,
+     "total": 8425,
+     "sample": "days the model called SIDEWAYS, current expiry schedule",
+     "allowed": true,
+     "halves": [
+      411,
+      177
+     ],
+     "unsteady": false,
+     "marginal": false,
+     "quiet_first_hour": {
+      "trades": 17,
+      "win_pct": 88.2,
+      "avg_pnl": 607,
+      "worst": -4547,
+      "best": 2301,
+      "total": 10335
+     },
+     "trending_first_hour": {
+      "trades": 12,
+      "win_pct": 66.7,
+      "avg_pnl": -159,
+      "worst": -5372,
+      "best": 2350,
+      "total": -1910
+     }
+    },
+    "test": {
+     "wing": 150,
+     "legs": [
+      {
+       "action": "SELL",
+       "strike": 25500,
+       "type": "CE",
+       "est_premium": 20.3
+      },
+      {
+       "action": "BUY",
+       "strike": 25650,
+       "type": "CE",
+       "est_premium": 4.9
+      },
+      {
+       "action": "SELL",
+       "strike": 25100,
+       "type": "PE",
+       "est_premium": 24.1
+      },
+      {
+       "action": "BUY",
+       "strike": 24950,
+       "type": "PE",
+       "est_premium": 5.9
+      }
+     ],
+     "net_premium": 33.6,
+     "max_loss": 7566,
+     "max_reward": 2184
+    },
+    "money_needed": 74829,
+    "money_basis": "margin for the sold options (estimate)"
+   },
+   {
+    "index": "BANKNIFTY",
+    "strategy": "Iron Condor",
+    "legs": "SELL 63600 CE + BUY 63900 CE + SELL 62400 PE + BUY 62100 PE",
+    "expiry": "2026-12-29",
+    "lot_size": 30,
+    "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 62,400 and 63,600",
+    "target": "Buy back at \u20b938.5 (keep ~55% of credit), else hold to expiry Tue 29 Dec",
+    "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b92,565 per lot)",
+    "max_loss": 6435,
+    "max_reward": 2565,
+    "reward_risk": 0.4,
+    "decision": "SKIP",
+    "decision_reason": "No tested structure qualifies for today. 1-2 days before: this setup lost money historically (84.0% wins, avg \u20b9-74 per lot over 25 trades).",
+    "enter_at": "10:15 IST, after the first hour",
+    "exit_by": "target / stop, else expiry 2026-12-29",
+    "setup_stats": {
+     "trades": 25,
+     "win_pct": 84.0,
+     "avg_pnl": -74,
+     "worst": -9900,
+     "best": 2903,
+     "total": -1868,
+     "sample": "days the model called SIDEWAYS, full 2 years, all days",
+     "allowed": false,
+     "halves": [
+      -790,
+      586
+     ],
+     "unsteady": false,
+     "marginal": false,
+     "quiet_first_hour": {
+      "trades": 16,
+      "win_pct": 81.2,
+      "avg_pnl": -193,
+      "worst": -9080,
+      "best": 2680,
+      "total": -3093
+     },
+     "trending_first_hour": {
+      "trades": 9,
+      "win_pct": 88.9,
+      "avg_pnl": 136,
+      "worst": -9900,
+      "best": 2903,
+      "total": 1225
+     }
+    },
+    "test": null,
+    "money_needed": 88173,
+    "money_basis": "margin for the sold options (estimate)"
+   }
+  ],
+  "stocks": [],
+  "stock_options": [],
+  "capital": 15000,
+  "momentum_money": 5751,
+  "put_gate_open": false,
+  "market_gate_open": false,
+  "events": [],
+  "stock_track_record": null,
+  "no_trade_reason": "No stock passed all 4 rules with a positive expected value. Sitting out is a valid decision.",
+  "timeline": [
+   {
+    "date": "2026-12-28",
+    "start": "07:45",
+    "end": "09:00",
+    "kind": "prep",
+    "title": "Read the final plan",
+    "do": "The ~07:15 run is final (US close, Dow and US futures, Europe, Asia open). Read the expected open, bias and trades. Set price alerts at each entry and stop-loss.",
+    "when": "Mon 28 Dec \u00b7 07:45\u201309:00"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "09:00",
+    "end": "09:15",
+    "kind": "wait",
+    "title": "Pre-open",
+    "do": "Place no market orders. Note where your stocks are indicated to open.",
+    "when": "Mon 28 Dec \u00b7 09:00\u201309:15"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "09:15",
+    "end": "09:30",
+    "kind": "wait",
+    "title": "Wait",
+    "do": "Opening 15 min is the most volatile. Cancel any stock that opens above its T1 or below its SL.",
+    "when": "Mon 28 Dec \u00b7 09:15\u201309:30"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "09:30",
+    "end": "10:30",
+    "kind": "act",
+    "title": "Stock buy window",
+    "do": "Buy only if price is holding above the entry and the 15-min opening high. Place the SL order immediately.",
+    "when": "Mon 28 Dec \u00b7 09:30\u201310:30"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "09:45",
+    "end": "11:00",
+    "kind": "act",
+    "title": "Options window",
+    "do": "Spreads / ATM buys only if the index respects the support/resistance shown. Iron condor / fly only after 10:00 with the index inside the range.",
+    "when": "Mon 28 Dec \u00b7 09:45\u201311:00"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "11:30",
+    "end": "14:30",
+    "kind": "manage",
+    "title": "Manage only",
+    "do": "No new stock entries. If it did not trigger, skip it. Keep stop-loss orders in place.",
+    "when": "Mon 28 Dec \u00b7 11:30\u201314:30"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "14:30",
+    "end": "15:00",
+    "kind": "exit",
+    "title": "Option buyers exit",
+    "do": "Exit option buys by 15:00 if target not hit (time decay). Spreads/condors: hold only if still inside the plan.",
+    "when": "Mon 28 Dec \u00b7 14:30\u201315:00"
+   },
+   {
+    "date": "2026-12-28",
+    "start": "16:30",
+    "end": "17:00",
+    "kind": "review",
+    "title": "Review",
+    "do": "The engine grades today's plan. Check the Results tab: what worked, what the gap was.",
+    "when": "Mon 28 Dec \u00b7 16:30\u201317:00"
+   },
+   {
+    "date": "2026-12-29",
+    "start": "09:15",
+    "end": "15:15",
+    "kind": "exit",
+    "title": "Day 2: exit by 15:15",
+    "do": "Book half at T1, trail SL to entry. Exit everything still open by 15:15 (this is a 1\u20132 day setup).",
+    "when": "Tue 29 Dec \u00b7 09:15\u201315:15"
+   },
+   {
+    "date": "2026-12-29",
+    "start": "14:30",
+    "end": "15:30",
+    "kind": "exit",
+    "title": "Expiry day",
+    "do": "Do not hold short options into the last hour of expiry day.",
+    "when": "Expiry 2026-12-29"
+   }
+  ],
+  "golden_rules": [
+   "Only grade A/B stocks. C = watch, don't trade.",
+   "Stop-loss order goes in the moment you buy. Never move it down.",
+   "Risk max 1% of capital per trade, max 3 open trades.",
+   "No trigger in the buy window = no trade. Missing a trade costs nothing.",
+   "If the app's live hit-rate (Learning tab) drops below its backtest, cut size in half."
+  ],
+  "disclaimer": "Algorithmic research output based on technical rules and statistics. Not investment advice. Not a SEBI-registered investment adviser or research analyst. No returns are guaranteed; options can lose 100% of premium and more for sellers. Verify every level with your broker and consult a SEBI-registered adviser before trading."
+ },
+ "stocks": [
+  {
+   "symbol": "INDUSINDBK",
+   "name": "IndusInd Bank",
+   "grade": "C",
+   "passed": false,
+   "entry": 1015.2,
+   "stop": 986.04,
+   "t1": 1058.94,
+   "t2": 1102.68,
+   "atr": 29.16,
+   "skip_reason": "Market gate closed: Nifty below 50-DMA or down over 20 days"
+  },
+  {
+   "symbol": "BHEL",
+   "name": "BHEL",
+   "grade": "C",
+   "passed": false,
+   "entry": 451.6,
+   "stop": 439.45,
+   "t1": 469.83,
+   "t2": 488.05,
+   "atr": 12.15,
+   "skip_reason": "Market gate closed: Nifty below 50-DMA or down over 20 days"
+  },
+  {
+   "symbol": "ETERNAL",
+   "name": "Eternal Zomato",
+   "grade": "C",
+   "passed": false,
+   "entry": 407.15,
+   "stop": 397.35,
+   "t1": 421.85,
+   "t2": 436.56,
+   "atr": 9.8,
+   "skip_reason": "Market gate closed: Nifty below 50-DMA or down over 20 days"
+  }
+ ]
+}
