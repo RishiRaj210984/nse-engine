@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-30T00:08:04.701344+05:30",
+ "generated_at": "2026-12-30T05:24:39.246810+05:30",
  "session": "2026-12-30",
  "stage": "preview",
  "expected_open": {
-  "gap_pct": 0.12,
-  "error_pct": 0.34,
-  "day_pct": 0.2,
-  "snapshot": "Wed 30 Dec 00:07 IST",
+  "gap_pct": 0.15,
+  "error_pct": 0.31,
+  "day_pct": 0.25,
+  "snapshot": "Wed 30 Dec 05:24 IST",
   "stage": "preview",
   "tip": "Flat open expected. Normal entry windows apply.",
   "markets": [
@@ -18,12 +18,12 @@
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": 0.15
+    "move_pct": -0.03
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": 0.05
+    "move_pct": 0.16
    },
    {
     "key": "dax",
@@ -48,12 +48,12 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": -2.46
+    "move_pct": -3.04
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": -1.4
+    "move_pct": -1.7
    },
    {
     "key": "dxy",
@@ -71,64 +71,64 @@
     "feature": "n225",
     "label": "Nikkei 225",
     "value": 1.16,
-    "contribution_pct": 0.252
+    "contribution_pct": 0.265
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": -2.46,
-    "contribution_pct": 0.209
+    "value": -3.04,
+    "contribution_pct": 0.262
    },
    {
     "feature": "dxy",
     "label": "Dollar index",
     "value": 0.39,
-    "contribution_pct": -0.11
+    "contribution_pct": -0.106
    },
    {
     "feature": "inr",
     "label": "USD/INR",
     "value": 0.08,
-    "contribution_pct": -0.081
+    "contribution_pct": -0.07
    },
    {
-    "feature": "stoxx",
-    "label": "Euro Stoxx 50",
-    "value": 0.7,
-    "contribution_pct": -0.042
+    "feature": "gold",
+    "label": "Gold",
+    "value": -1.7,
+    "contribution_pct": -0.052
    },
    {
     "feature": "es",
     "label": "S&P 500 futures",
     "value": -0.11,
-    "contribution_pct": -0.038
+    "contribution_pct": -0.037
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.53,
+   "gap_corr": 0.66,
    "gap_sign_pct": 70.7,
-   "directional_calls": 158,
-   "directional_accuracy": 70.3
+   "directional_calls": 176,
+   "directional_accuracy": 72.2
   }
  },
  "headline": "Market bias UP \u2014 favour buying dips",
  "bias": "BULLISH",
- "score": 38,
- "bias_track_record_pct": 70.9,
+ "score": 41,
+ "bias_track_record_pct": 72.5,
  "options": [
   {
    "index": "NIFTY",
    "strategy": "Bull Put Spread",
-   "legs": "SELL 25000 PE + BUY 24800 PE",
+   "legs": "SELL 24850 PE + BUY 24600 PE",
    "expiry": "2027-01-05",
    "lot_size": 65,
-   "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 25,000",
-   "target": "Buy back at \u20b911.1 (keep ~55% of credit), else hold to expiry Tue 05 Jan",
-   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,606 per lot)",
-   "max_loss": 11394,
-   "max_reward": 1606,
-   "reward_risk": 0.14,
+   "entry": "Enter at 10:15 (after the first hour) only if NIFTY is above 24,850",
+   "target": "Buy back at \u20b911.3 (keep ~55% of credit), else hold to expiry Tue 05 Jan",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,638 per lot)",
+   "max_loss": 14612,
+   "max_reward": 1638,
+   "reward_risk": 0.11,
    "decision": "SKIP",
    "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (58.2% wins, avg \u20b9-166 per lot over 141 trades). A good-looking slice is not trusted on its own.",
    "enter_at": "10:15 IST, after the first hour",
@@ -143,20 +143,20 @@
     "sample": "days the model called BULLISH"
    },
    "test": null,
-   "money_needed": 51208,
+   "money_needed": 55607,
    "money_basis": "margin for the sold options (estimate)"
   },
   {
    "index": "BANKNIFTY",
    "strategy": "Bull Put Spread",
-   "legs": "SELL 60800 PE + BUY 59300 PE",
+   "legs": "SELL 60100 PE + BUY 58600 PE",
    "expiry": "2027-01-26",
    "lot_size": 30,
-   "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 60,800",
-   "target": "Buy back at \u20b972.3 (keep ~55% of credit), else hold to expiry Tue 26 Jan",
-   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,818 per lot)",
-   "max_loss": 40182,
-   "max_reward": 4818,
+   "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is above 60,100",
+   "target": "Buy back at \u20b971.3 (keep ~55% of credit), else hold to expiry Tue 26 Jan",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b94,752 per lot)",
+   "max_loss": 40248,
+   "max_reward": 4752,
    "reward_risk": 0.12,
    "decision": "SKIP",
    "decision_reason": "No tested structure qualifies for today. On days the model called BULLISH, this spread lost overall (71.2% wins, avg \u20b915 per lot over 156 trades). A good-looking slice is not trusted on its own.",
@@ -172,14 +172,14 @@
     "sample": "days the model called BULLISH"
    },
    "test": null,
-   "money_needed": 101035,
+   "money_needed": 100710,
    "money_basis": "margin for the sold options (estimate)"
   }
  ],
  "stocks": [],
  "stock_options": [],
  "capital": 15000,
- "momentum_money": 11603,
+ "momentum_money": 11751,
  "put_gate_open": false,
  "market_gate_open": false,
  "events": [],
