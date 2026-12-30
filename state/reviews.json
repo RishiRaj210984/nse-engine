@@ -8842,5 +8842,140 @@
    "No A/B stocks: watchlist shown for learning only (market gate closed)."
   ],
   "note": "Option P&L is a Black-Scholes estimate repriced with India VIX, per 1 lot, before costs. Stock results use a \u20b910,000 / 1% risk example."
+ },
+ {
+  "session": "2026-12-30",
+  "as_of": "2026-12-30T16:17:30.236537+05:30",
+  "final": true,
+  "plan_built": "2026-12-30T07:13:30.498853+05:30",
+  "bias": {
+   "label": "RANGEBOUND",
+   "predicted_pct": -0.03,
+   "actual_pct": -0.5,
+   "band_pct": 0.35,
+   "correct": false
+  },
+  "options": [
+   {
+    "index": "NIFTY",
+    "strategy": "Iron Condor",
+    "legs": "SELL 25700 CE + BUY 25950 CE + SELL 24850 PE + BUY 24600 PE",
+    "lot_size": 65,
+    "planned_max_reward": 3712,
+    "planned_max_loss": 12538,
+    "day_open": 25321.7,
+    "day_high": 25496.3,
+    "day_low": 25027.75,
+    "last": 25149.35,
+    "entry_condition": "plan said SKIP: No tested structure qualifies for today. 6 days before: this setup lost money historically (68.0% wins, avg \u20b9-739 per lot over 25 trades).",
+    "entry_spot": 25428.3,
+    "entry_time": "10:15",
+    "opening_move_pct": 0.42,
+    "status": "NO ENTRY",
+    "pnl_per_lot": 0,
+    "verdict": "Entry condition not met, so no trade. The plan's filter kept you out."
+   },
+   {
+    "index": "BANKNIFTY",
+    "strategy": "Iron Condor",
+    "legs": "SELL 65600 CE + BUY 67100 CE + SELL 60100 PE + BUY 58600 PE",
+    "lot_size": 30,
+    "planned_max_reward": 11523,
+    "planned_max_loss": 33477,
+    "day_open": 63032.8,
+    "day_high": 63365.2,
+    "day_low": 62398.15,
+    "last": 62719.8,
+    "entry_condition": "plan said SKIP: No tested structure qualifies for today. 2+ weeks before: positive on average (avg \u20b9598 per lot over 54 trades) but not steady: the older half of its history averaged \u20b9-284, the newer half \u20b91,480. Only setups that made money in both halves are traded.",
+    "entry_spot": 63264.3,
+    "entry_time": "10:15",
+    "opening_move_pct": 0.37,
+    "status": "NO ENTRY",
+    "pnl_per_lot": 0,
+    "verdict": "Entry condition not met, so no trade. The plan's filter kept you out."
+   }
+  ],
+  "stocks": [
+   {
+    "symbol": "IOC",
+    "grade": "C",
+    "entry": 147.0,
+    "stop": 144.35,
+    "t1": 150.97,
+    "open": 144.75,
+    "high": 147.09,
+    "low": 144.64,
+    "last": 145.89,
+    "tradeable": false,
+    "status": "OPEN (day 1 of 2)",
+    "entry_fill": 147.03,
+    "entry_time": "09:30",
+    "r": -0.43,
+    "pnl_10k": -42,
+    "qty_10k": 37
+   },
+   {
+    "symbol": "BHEL",
+    "grade": "C",
+    "entry": 454.0,
+    "stop": 442.08,
+    "t1": 471.89,
+    "open": 453.9,
+    "high": 455.6,
+    "low": 430.05,
+    "last": 435.0,
+    "tradeable": false,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "AUROPHARMA",
+    "grade": "C",
+    "entry": 1950.1,
+    "stop": 1909.41,
+    "t1": 2011.13,
+    "open": 1940.0,
+    "high": 1951.4,
+    "low": 1925.1,
+    "last": 1946.0,
+    "tradeable": false,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "EICHERMOT",
+    "grade": "C",
+    "entry": 8400.0,
+    "stop": 8239.37,
+    "t1": 8640.94,
+    "open": 8415.0,
+    "high": 8523.5,
+    "low": 8397.0,
+    "last": 8434.0,
+    "tradeable": false,
+    "status": "OPEN (day 1 of 2)",
+    "entry_fill": 8478.5,
+    "entry_time": "09:30",
+    "r": -0.19,
+    "pnl_10k": 0,
+    "qty_10k": 0
+   }
+  ],
+  "summary": {
+   "options_pnl_per_lot": 0,
+   "planned_max_reward": 0,
+   "gap": 0,
+   "trades": 0,
+   "stocks_pnl_10k": 0,
+   "stock_trades": 0,
+   "plan_pnl": 0
+  },
+  "lessons": [
+   "Bias RANGEBOUND: Nifty -0.50% vs prev close. Call was wrong (move bigger than the sideways band).",
+   "NIFTY: Entry condition not met, so no trade. The plan's filter kept you out.",
+   "BANKNIFTY: Entry condition not met, so no trade. The plan's filter kept you out.",
+   "No A/B stocks: watchlist shown for learning only (market gate closed)."
+  ],
+  "note": "Option P&L is a Black-Scholes estimate repriced with India VIX, per 1 lot, before costs. Stock results use a \u20b910,000 / 1% risk example."
  }
 ]
