@@ -1,15 +1,15 @@
 {
  "bias": {
-  "generated_at": "2027-01-01T05:21:52.117768+05:30",
+  "generated_at": "2027-01-01T07:13:23.235893+05:30",
   "target_session": "2027-01-01",
   "reference_date": "2026-12-31",
   "bias": {
    "label": "BEARISH",
-   "score": -59,
-   "z": -0.675,
-   "model_z": -0.992,
-   "predicted_nifty_move_pct": -0.68,
-   "typical_daily_move_pct": 0.685,
+   "score": -42,
+   "z": -0.445,
+   "model_z": -0.739,
+   "predicted_nifty_move_pct": -0.51,
+   "typical_daily_move_pct": 0.692,
    "source": "pre-open global snapshot",
    "india_vix": 13.37,
    "components": [
@@ -17,37 +17,37 @@
      "feature": "es",
      "label": "S&P 500 futures",
      "value": -2.03,
-     "contribution_pct": -0.578
+     "contribution_pct": -0.558
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
      "value": -2.27,
-     "contribution_pct": 0.363
+     "contribution_pct": 0.394
     },
     {
      "feature": "cl",
      "label": "Crude oil",
      "value": 4.65,
-     "contribution_pct": -0.36
+     "contribution_pct": -0.273
     },
     {
      "feature": "dxy",
      "label": "Dollar index",
      "value": 0.52,
-     "contribution_pct": -0.143
+     "contribution_pct": -0.175
     },
     {
      "feature": "inr",
      "label": "USD/INR",
      "value": -0.1,
-     "contribution_pct": 0.049
+     "contribution_pct": 0.06
     },
     {
-     "feature": "ym",
-     "label": "Dow futures",
-     "value": -2.1,
-     "contribution_pct": -0.037
+     "feature": "gold",
+     "label": "Gold",
+     "value": 0.93,
+     "contribution_pct": 0.038
     }
    ]
   },
@@ -361,27 +361,27 @@
   },
   "model": {
    "oos_days": 300,
-   "directional_calls": 172,
-   "directional_accuracy": 73.8,
-   "sign_accuracy_all_days": 65.7,
-   "gap_corr": 0.66,
-   "gap_sign_pct": 71.3,
+   "directional_calls": 185,
+   "directional_accuracy": 71.9,
+   "sign_accuracy_all_days": 64.7,
+   "gap_corr": 0.7,
+   "gap_sign_pct": 69.0,
    "trained_rows": 750,
    "version": 87,
    "bias_threshold": 0.2
   }
  },
  "plan": {
-  "generated_at": "2027-01-01T05:22:12.008453+05:30",
+  "generated_at": "2027-01-01T07:13:41.444940+05:30",
   "session": "2027-01-01",
-  "stage": "preview",
+  "stage": "final",
   "expected_open": {
-   "gap_pct": -0.67,
+   "gap_pct": -0.38,
    "error_pct": 0.31,
-   "day_pct": -0.68,
-   "snapshot": "Fri 01 Jan 05:21 IST",
-   "stage": "preview",
-   "tip": "Big gap down expected. Place no market orders at 09:15. Stocks that open above their T1 are skipped. Let the first hour settle before any option entry.",
+   "day_pct": -0.51,
+   "snapshot": "Fri 01 Jan 07:13 IST",
+   "stage": "final",
+   "tip": "Moderate gap down expected. Use limit orders only, and wait for 09:30.",
    "markets": [
     {
      "key": "es",
@@ -444,51 +444,51 @@
      "feature": "es",
      "label": "S&P 500 futures",
      "value": -2.03,
-     "contribution_pct": -0.578
+     "contribution_pct": -0.558
     },
     {
      "feature": "nq",
      "label": "Nasdaq futures",
      "value": -2.27,
-     "contribution_pct": 0.363
+     "contribution_pct": 0.394
     },
     {
      "feature": "cl",
      "label": "Crude oil",
      "value": 4.65,
-     "contribution_pct": -0.36
+     "contribution_pct": -0.273
     },
     {
      "feature": "dxy",
      "label": "Dollar index",
      "value": 0.52,
-     "contribution_pct": -0.143
+     "contribution_pct": -0.175
     },
     {
      "feature": "inr",
      "label": "USD/INR",
      "value": -0.1,
-     "contribution_pct": 0.049
+     "contribution_pct": 0.06
     },
     {
-     "feature": "ym",
-     "label": "Dow futures",
-     "value": -2.1,
-     "contribution_pct": -0.037
+     "feature": "gold",
+     "label": "Gold",
+     "value": 0.93,
+     "contribution_pct": 0.038
     }
    ],
    "wf": {
     "oos_days": 300,
-    "gap_corr": 0.66,
-    "gap_sign_pct": 71.3,
-    "directional_calls": 177,
-    "directional_accuracy": 72.9
+    "gap_corr": 0.7,
+    "gap_sign_pct": 69.0,
+    "directional_calls": 191,
+    "directional_accuracy": 71.7
    }
   },
   "headline": "Market bias DOWN \u2014 favour selling rallies / puts",
   "bias": "BEARISH",
-  "score": -59,
-  "bias_track_record_pct": 73.8,
+  "score": -42,
+  "bias_track_record_pct": 71.9,
   "options": [
    {
     "index": "NIFTY",
