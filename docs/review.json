@@ -1,158 +1,79 @@
 {
  "latest": {
-  "session": "2026-12-31",
-  "as_of": "2026-12-31T23:43:23.881444+05:30",
+  "session": "2027-01-01",
+  "as_of": "2027-01-01T16:17:25.049028+05:30",
   "final": true,
-  "plan_built": "2026-12-31T07:13:35.816545+05:30",
+  "plan_built": "2027-01-01T07:13:23.235893+05:30",
   "bias": {
-   "label": "RANGEBOUND",
-   "predicted_pct": -0.25,
-   "actual_pct": 0.72,
+   "label": "BEARISH",
+   "predicted_pct": -0.51,
+   "actual_pct": -0.07,
    "band_pct": 0.35,
-   "correct": false
+   "correct": true
   },
   "options": [
    {
     "index": "NIFTY",
-    "strategy": "Iron Condor",
-    "legs": "SELL 25450 CE + BUY 25650 CE + SELL 24700 PE + BUY 24500 PE",
+    "strategy": "Bear Put Spread",
+    "legs": "BUY 25300 PE + SELL 25100 PE",
     "lot_size": 65,
-    "planned_max_reward": 3438,
-    "planned_max_loss": 9562,
-    "day_open": 25111.85,
-    "day_high": 25275.45,
-    "day_low": 25046.0,
-    "last": 25258.85,
-    "entry_condition": "NIFTY between 24,700 and 25,450 at 10:15",
-    "entry_spot": 25124.1,
-    "entry_time": "10:15",
-    "opening_move_pct": 0.05,
+    "planned_max_reward": 8183,
+    "planned_max_loss": 4817,
+    "day_open": 25206.3,
+    "day_high": 25339.85,
+    "day_low": 25139.2,
+    "last": 25293.15,
+    "entry_condition": "NIFTY below resistance 25,398 at 09:45",
+    "entry_spot": 25224.55,
+    "entry_time": "09:45",
+    "opening_move_pct": 0.07,
     "status": "TIME",
     "exit_reason": "TIME: marked at 15:15",
     "exit_time": "15:15",
-    "exit_spot": 25251.9,
-    "entry_value": -49.7,
-    "exit_value": -56.8,
-    "pnl_per_lot": -460,
-    "capture_pct": -13.4,
-    "range_held": true,
-    "verdict": "Short strike 24,700 / 25,450 held (day 25,046\u201325,275). TIME: marked at 15:15."
+    "exit_spot": 25310.1,
+    "entry_value": 90.9,
+    "exit_value": 71.8,
+    "pnl_per_lot": -1241,
+    "capture_pct": -15.2,
+    "verdict": "TIME: marked at 15:15. Est. \u20b9-1,241 per lot."
    },
    {
     "index": "BANKNIFTY",
-    "strategy": "Iron Condor",
-    "legs": "SELL 65400 CE + BUY 66900 CE + SELL 59900 PE + BUY 58400 PE",
+    "strategy": "Bear Put Spread",
+    "legs": "BUY 63000 PE + SELL 61600 PE",
     "lot_size": 30,
-    "planned_max_reward": 11424,
-    "planned_max_loss": 33576,
-    "day_open": 62569.85,
-    "day_high": 62894.15,
-    "day_low": 62261.15,
-    "last": 62836.6,
-    "entry_condition": "plan said SKIP: No tested structure qualifies for today. 2+ weeks before: positive on average (avg \u20b9171 per lot over 53 trades) but not steady: the older half of its history averaged \u20b9637, the newer half \u20b9-276. Only setups that made money in both halves are traded.",
-    "entry_spot": 62510.3,
-    "entry_time": "10:15",
-    "opening_move_pct": -0.1,
-    "status": "NO ENTRY",
-    "pnl_per_lot": 0,
-    "verdict": "Entry condition not met, so no trade. The plan's filter kept you out."
+    "planned_max_reward": 26163,
+    "planned_max_loss": 15837,
+    "day_open": 62603.45,
+    "day_high": 63005.0,
+    "day_low": 62407.65,
+    "last": 62864.5,
+    "entry_condition": "BANKNIFTY below resistance 63,079 at 09:45",
+    "entry_spot": 62746.15,
+    "entry_time": "09:45",
+    "opening_move_pct": 0.23,
+    "status": "TIME",
+    "exit_reason": "TIME: marked at 15:15",
+    "exit_time": "15:15",
+    "exit_spot": 62910.7,
+    "entry_value": 565.5,
+    "exit_value": 531.2,
+    "pnl_per_lot": -1030,
+    "capture_pct": -3.9,
+    "verdict": "TIME: marked at 15:15. Est. \u20b9-1,030 per lot."
    }
   ],
   "stocks": [
    {
-    "symbol": "AUROPHARMA",
+    "symbol": "BAJAJ-AUTO",
     "grade": "C",
-    "entry": 1948.0,
-    "stop": 1908.29,
-    "t1": 2007.56,
-    "open": 1940.0,
-    "high": 1941.0,
-    "low": 1900.1,
-    "last": 1928.9,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "GRASIM",
-    "grade": "C",
-    "entry": 3176.0,
-    "stop": 3106.05,
-    "t1": 3280.92,
-    "open": 3138.0,
-    "high": 3145.0,
-    "low": 3092.7,
-    "last": 3130.6,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "BAJFINANCE",
-    "grade": "C",
-    "entry": 1115.4,
-    "stop": 1087.76,
-    "t1": 1156.87,
-    "open": 1092.3,
-    "high": 1100.1,
-    "low": 1076.8,
-    "last": 1097.3,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "DIVISLAB",
-    "grade": "C",
-    "entry": 13290.0,
-    "stop": 12987.53,
-    "t1": 13743.7,
-    "open": 13225.0,
-    "high": 13225.0,
-    "low": 12794.0,
-    "last": 13058.0,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "POWERGRID",
-    "grade": "C",
-    "entry": 273.7,
-    "stop": 268.02,
-    "t1": 282.22,
-    "open": 270.0,
-    "high": 272.65,
-    "low": 267.65,
-    "last": 271.5,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "IOC",
-    "grade": "C",
-    "entry": 146.57,
-    "stop": 143.93,
-    "t1": 150.52,
-    "open": 144.86,
-    "high": 146.95,
-    "low": 144.86,
-    "last": 146.63,
-    "tradeable": false,
-    "status": "NOT TRIGGERED",
-    "r": 0.0
-   },
-   {
-    "symbol": "INDUSINDBK",
-    "grade": "C",
-    "entry": 1020.0,
-    "stop": 991.36,
-    "t1": 1062.96,
-    "open": 1002.0,
-    "high": 1007.35,
-    "low": 988.5,
-    "last": 1005.5,
+    "entry": 10840.0,
+    "stop": 10597.08,
+    "t1": 11204.38,
+    "open": 10800.0,
+    "high": 11032.0,
+    "low": 10685.0,
+    "last": 10833.0,
     "tradeable": false,
     "status": "NOT TRIGGERED",
     "r": 0.0
@@ -160,40 +81,129 @@
    {
     "symbol": "EICHERMOT",
     "grade": "C",
-    "entry": 8362.5,
-    "stop": 8201.81,
-    "t1": 8603.53,
-    "open": 8352.5,
-    "high": 8520.0,
-    "low": 8271.0,
-    "last": 8505.5,
+    "entry": 8485.5,
+    "stop": 8316.72,
+    "t1": 8738.67,
+    "open": 8481.0,
+    "high": 8912.0,
+    "low": 8471.5,
+    "last": 8885.0,
     "tradeable": false,
-    "status": "OPEN (day 1 of 2)",
-    "entry_fill": 8416.0,
+    "status": "T1 HIT (half booked)",
+    "entry_fill": 8526.0,
     "entry_time": "09:30",
-    "r": 0.42,
+    "r": 1.37,
     "pnl_10k": 0,
     "qty_10k": 0
+   },
+   {
+    "symbol": "POWERGRID",
+    "grade": "C",
+    "entry": 272.9,
+    "stop": 267.08,
+    "t1": 281.63,
+    "open": 270.85,
+    "high": 273.1,
+    "low": 269.1,
+    "last": 272.5,
+    "tradeable": false,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "M&M",
+    "grade": "C",
+    "entry": 3480.3,
+    "stop": 3399.77,
+    "t1": 3601.1,
+    "open": 3460.0,
+    "high": 3530.0,
+    "low": 3443.2,
+    "last": 3461.0,
+    "tradeable": false,
+    "status": "OPEN (day 1 of 2)",
+    "entry_fill": 3483.3,
+    "entry_time": "10:20",
+    "r": -0.27,
+    "pnl_10k": -22,
+    "qty_10k": 1
+   },
+   {
+    "symbol": "BAJFINANCE",
+    "grade": "C",
+    "entry": 1104.1,
+    "stop": 1075.65,
+    "t1": 1146.77,
+    "open": 1094.8,
+    "high": 1107.1,
+    "low": 1087.5,
+    "last": 1105.0,
+    "tradeable": false,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "IOC",
+    "grade": "C",
+    "entry": 147.3,
+    "stop": 144.62,
+    "t1": 151.31,
+    "open": 145.78,
+    "high": 145.78,
+    "low": 143.32,
+    "last": 144.76,
+    "tradeable": false,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
+   },
+   {
+    "symbol": "APOLLOHOSP",
+    "grade": "C",
+    "entry": 9618.0,
+    "stop": 9435.96,
+    "t1": 9891.06,
+    "open": 9555.0,
+    "high": 9628.0,
+    "low": 9505.0,
+    "last": 9619.5,
+    "tradeable": false,
+    "status": "NOT TRIGGERED",
+    "r": 0.0
    }
   ],
   "summary": {
-   "options_pnl_per_lot": -460,
-   "planned_max_reward": 3438,
-   "gap": -3898,
-   "trades": 1,
+   "options_pnl_per_lot": -2271,
+   "planned_max_reward": 34346,
+   "gap": -36617,
+   "trades": 2,
    "stocks_pnl_10k": 0,
    "stock_trades": 0,
-   "plan_pnl": -460
+   "plan_pnl": -2271
   },
   "lessons": [
-   "Bias RANGEBOUND: Nifty +0.72% vs prev close. Call was wrong (move bigger than the sideways band).",
-   "NIFTY: Short strike 24,700 / 25,450 held (day 25,046\u201325,275). TIME: marked at 15:15.",
-   "BANKNIFTY: Entry condition not met, so no trade. The plan's filter kept you out.",
+   "Bias BEARISH: Nifty -0.07% vs prev close. Call was right.",
+   "NIFTY: TIME: marked at 15:15. Est. \u20b9-1,241 per lot.",
+   "BANKNIFTY: TIME: marked at 15:15. Est. \u20b9-1,030 per lot.",
    "No A/B stocks: watchlist shown for learning only (market gate closed)."
   ],
   "note": "Option P&L is a Black-Scholes estimate repriced with India VIX, per 1 lot, before costs. Stock results use a \u20b910,000 / 1% risk example."
  },
  "history": [
+  {
+   "session": "2027-01-01",
+   "final": true,
+   "bias": "BEARISH",
+   "bias_correct": true,
+   "actual_pct": -0.07,
+   "options_pnl": -2271,
+   "trades": 2,
+   "stocks_pnl": 0,
+   "plan_pnl": -2271,
+   "detail": [
+    "NIFTY Bear Put Spread: TIME -1,241",
+    "BANKNIFTY Bear Put Spread: TIME -1,030"
+   ]
+  },
   {
    "session": "2026-12-31",
    "final": true,
@@ -948,6 +958,12 @@
  "paper": {
   "days": [
    {
+    "session": "2027-01-01",
+    "pnl": 0,
+    "detail": [],
+    "total": -16209
+   },
+   {
     "session": "2026-12-31",
     "pnl": 0,
     "detail": [],
@@ -1353,6 +1369,12 @@
   "with_adjustment": {
    "days": [
     {
+     "session": "2027-01-01",
+     "pnl": 0,
+     "detail": [],
+     "total": -18473
+    },
+    {
      "session": "2026-12-31",
      "pnl": 0,
      "detail": [],
@@ -1755,6 +1777,12 @@
   },
   "with_protect": {
    "days": [
+    {
+     "session": "2027-01-01",
+     "pnl": 0,
+     "detail": [],
+     "total": -18357
+    },
     {
      "session": "2026-12-31",
      "pnl": 0,
@@ -2161,10 +2189,10 @@
   },
   "momentum": {
    "today": {
-    "date": "2026-12-31",
-    "first_hour_pct": 0.13,
+    "date": "2027-01-01",
+    "first_hour_pct": 0.14,
     "status": "NO SIGNAL",
-    "note": "first hour +0.13%, needs \u00b10.5%"
+    "note": "first hour +0.14%, needs \u00b10.5%"
    },
    "trades": 6,
    "wins": 2,
@@ -2251,7 +2279,7 @@
    "rule": "Paper only. If NIFTY moves \u00b10.5% from 09:15 to 10:15, buy 1 lot of the ATM call/put that way at the real NSE price (not on expiry day, premium up to Rs 15,000). Stop -30%, cost after +20%, trail from +40%, book +60%, else close 15:15. Costs Rs 150 per trade."
   },
   "stock_options": {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "today": [],
    "trades": 53,
    "wins": 11,
@@ -2379,13 +2407,13 @@
   }
  },
  "totals": {
-  "days": 50,
-  "bias_hit_pct": 46.0,
-  "options_pnl_sum": -14486,
-  "plan_pnl_sum": -13539,
+  "days": 51,
+  "bias_hit_pct": 47.1,
+  "options_pnl_sum": -16757,
+  "plan_pnl_sum": -15810,
   "plan_win_days": 19,
-  "plan_loss_days": 22,
+  "plan_loss_days": 23,
   "options_win_days": 11,
-  "options_trade_days": 25
+  "options_trade_days": 26
  }
 }

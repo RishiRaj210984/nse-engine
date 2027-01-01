@@ -1,44 +1,44 @@
 {
- "generated_at": "2027-01-01T07:13:41.444940+05:30",
- "session": "2027-01-01",
- "stage": "final",
+ "generated_at": "2027-01-01T16:18:28.201225+05:30",
+ "session": "2027-01-04",
+ "stage": "preview",
  "expected_open": {
-  "gap_pct": -0.38,
-  "error_pct": 0.31,
-  "day_pct": -0.51,
-  "snapshot": "Fri 01 Jan 07:13 IST",
-  "stage": "final",
-  "tip": "Moderate gap down expected. Use limit orders only, and wait for 09:30.",
+  "gap_pct": 0.0,
+  "error_pct": 0.39,
+  "day_pct": 0.0,
+  "snapshot": "Fri 01 Jan 16:18 IST",
+  "stage": "preview",
+  "tip": "Flat open expected. Normal entry windows apply.",
   "markets": [
    {
     "key": "es",
     "name": "S&P 500 futures",
-    "move_pct": -2.03
+    "move_pct": 0.0
    },
    {
     "key": "nq",
     "name": "Nasdaq futures",
-    "move_pct": -2.27
+    "move_pct": 0.0
    },
    {
     "key": "ym",
     "name": "Dow futures",
-    "move_pct": -2.1
+    "move_pct": 0.0
    },
    {
     "key": "dax",
     "name": "DAX (Germany)",
-    "move_pct": 0.01
+    "move_pct": 0.0
    },
    {
     "key": "ftse",
     "name": "FTSE 100 (UK)",
-    "move_pct": -0.05
+    "move_pct": 0.0
    },
    {
     "key": "stoxx",
     "name": "Euro Stoxx 50",
-    "move_pct": -0.06
+    "move_pct": 0.0
    },
    {
     "key": "n225",
@@ -48,138 +48,215 @@
    {
     "key": "cl",
     "name": "Crude oil",
-    "move_pct": 4.65
+    "move_pct": 0.0
    },
    {
     "key": "gold",
     "name": "Gold",
-    "move_pct": 0.93
+    "move_pct": 0.0
    },
    {
     "key": "dxy",
     "name": "Dollar index",
-    "move_pct": 0.52
+    "move_pct": 0.0
    },
    {
     "key": "inr",
     "name": "USD/INR",
-    "move_pct": -0.1
+    "move_pct": 0.0
    }
   ],
   "drivers": [
    {
-    "feature": "es",
-    "label": "S&P 500 futures",
-    "value": -2.03,
-    "contribution_pct": -0.558
+    "feature": "vix",
+    "label": "India VIX level",
+    "value": 13.36,
+    "contribution_pct": -0.013
    },
    {
-    "feature": "nq",
-    "label": "Nasdaq futures",
-    "value": -2.27,
-    "contribution_pct": 0.394
+    "feature": "ym",
+    "label": "Dow futures",
+    "value": 0.0,
+    "contribution_pct": 0.01
    },
    {
     "feature": "cl",
     "label": "Crude oil",
-    "value": 4.65,
-    "contribution_pct": -0.273
-   },
-   {
-    "feature": "dxy",
-    "label": "Dollar index",
-    "value": 0.52,
-    "contribution_pct": -0.175
+    "value": 0.0,
+    "contribution_pct": 0.006
    },
    {
     "feature": "inr",
     "label": "USD/INR",
-    "value": -0.1,
-    "contribution_pct": 0.06
+    "value": 0.0,
+    "contribution_pct": -0.005
    },
    {
-    "feature": "gold",
-    "label": "Gold",
-    "value": 0.93,
-    "contribution_pct": 0.038
+    "feature": "nprev",
+    "label": "Nifty previous day",
+    "value": -0.14,
+    "contribution_pct": 0.004
+   },
+   {
+    "feature": "es",
+    "label": "S&P 500 futures",
+    "value": 0.0,
+    "contribution_pct": -0.003
    }
   ],
   "wf": {
    "oos_days": 300,
-   "gap_corr": 0.7,
-   "gap_sign_pct": 69.0,
-   "directional_calls": 191,
-   "directional_accuracy": 71.7
+   "gap_corr": 0.27,
+   "gap_sign_pct": 56.7,
+   "directional_calls": 48,
+   "directional_accuracy": 79.2
   }
  },
- "headline": "Market bias DOWN \u2014 favour selling rallies / puts",
- "bias": "BEARISH",
- "score": -42,
- "bias_track_record_pct": 71.9,
+ "headline": "Market bias SIDEWAYS \u2014 favour hedged premium selling",
+ "bias": "RANGEBOUND",
+ "score": 27,
+ "bias_track_record_pct": 78.9,
  "options": [
   {
    "index": "NIFTY",
-   "strategy": "Bear Put Spread",
-   "legs": "BUY 25300 PE + SELL 25100 PE",
+   "strategy": "Iron Condor",
+   "legs": "SELL 25500 CE + BUY 25600 CE + SELL 25050 PE + BUY 24950 PE",
    "expiry": "2027-01-05",
    "lot_size": 65,
-   "entry": "Enter on pullbacks that fail below 25,398 (EMA20 / R1 resistance zone)",
-   "target": "Exit spread near \u20b9149.6 or NIFTY at 25,100",
-   "stop_loss": "Spread falls to \u20b937.1, or NIFTY closes above 25,486",
-   "max_loss": 4817,
-   "max_reward": 8183,
-   "reward_risk": 1.7,
-   "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread averaged \u20b9105 per lot over 132 trades, but \u20b9-876 over the last 19 (120 days): the edge has faded, so it is skipped.",
-   "enter_at": "09:45\u201311:00 IST",
-   "exit_by": "15:00 IST same day if no target",
+   "entry": "Enter at 10:15 (after the first hour) only if NIFTY is between 25,050 and 25,500",
+   "target": "Buy back at \u20b911.0 (keep ~55% of credit), else hold to expiry Tue 05 Jan",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b91,586 per lot)",
+   "max_loss": 4914,
+   "max_reward": 1586,
+   "reward_risk": 0.32,
+   "decision": "TRADE",
+   "decision_reason": "1 day before: this setup won 80.0% of 30 trades, avg \u20b9346 per lot after costs (worst \u20b9-5,372). If the first hour moves more than 0.25%, the win rate drops to 71.4% (from 87.5% on quiet mornings): consider skipping.",
+   "enter_at": "10:15 IST, after the first hour",
+   "exit_by": "target / stop, else expiry 2027-01-05",
    "setup_stats": {
-    "trades": 132,
-    "win_pct": 42.4,
-    "avg_pnl": 105,
-    "worst": -5937,
-    "best": 12182,
-    "total": 13916,
-    "sample": "days the model called BEARISH"
+    "trades": 30,
+    "win_pct": 80.0,
+    "avg_pnl": 346,
+    "worst": -5372,
+    "best": 2350,
+    "total": 10392,
+    "sample": "days the model called SIDEWAYS, current expiry schedule",
+    "allowed": true,
+    "halves": [
+     530,
+     162
+    ],
+    "unsteady": false,
+    "marginal": false,
+    "quiet_first_hour": {
+     "trades": 16,
+     "win_pct": 87.5,
+     "avg_pnl": 618,
+     "worst": -4547,
+     "best": 2301,
+     "total": 9897
+    },
+    "trending_first_hour": {
+     "trades": 14,
+     "win_pct": 71.4,
+     "avg_pnl": 35,
+     "worst": -5372,
+     "best": 2350,
+     "total": 495
+    }
    },
-   "test": null,
-   "money_needed": 55920,
+   "test": {
+    "wing": 150,
+    "legs": [
+     {
+      "action": "SELL",
+      "strike": 25500,
+      "type": "CE",
+      "est_premium": 22.7
+     },
+     {
+      "action": "BUY",
+      "strike": 25650,
+      "type": "CE",
+      "est_premium": 6.1
+     },
+     {
+      "action": "SELL",
+      "strike": 25050,
+      "type": "PE",
+      "est_premium": 19.3
+     },
+     {
+      "action": "BUY",
+      "strike": 24900,
+      "type": "PE",
+      "est_premium": 4.8
+     }
+    ],
+    "net_premium": 31.1,
+    "max_loss": 7728,
+    "max_reward": 2022
+   },
+   "money_needed": 74816,
    "money_basis": "margin for the sold options (estimate)"
   },
   {
    "index": "BANKNIFTY",
-   "strategy": "Bear Put Spread",
-   "legs": "BUY 63000 PE + SELL 61600 PE",
+   "strategy": "Iron Condor",
+   "legs": "SELL 65100 CE + BUY 66400 CE + SELL 60500 PE + BUY 59200 PE",
    "expiry": "2027-01-25",
    "lot_size": 30,
-   "entry": "Enter on pullbacks that fail below 63,079 (EMA20 / R1 resistance zone)",
-   "target": "Exit spread near \u20b91051.2 or BANKNIFTY at 61,600",
-   "stop_loss": "Spread falls to \u20b9263.9, or BANKNIFTY closes above 63,193",
-   "max_loss": 15837,
-   "max_reward": 26163,
-   "reward_risk": 1.65,
-   "decision": "SKIP",
-   "decision_reason": "No tested structure qualifies for today. On days the model called BEARISH, this spread lost overall (45.2% wins, avg \u20b9-206 per lot over 155 trades). A good-looking slice is not trusted on its own.",
-   "enter_at": "09:45\u201311:00 IST",
-   "exit_by": "15:00 IST same day if no target",
+   "entry": "Enter at 10:15 (after the first hour) only if BANKNIFTY is between 60,500 and 65,100",
+   "target": "Buy back at \u20b9150.3 (keep ~55% of credit), else hold to expiry Mon 25 Jan",
+   "stop_loss": "Exit if the loss reaches 1\u00d7 credit (\u2248\u20b910,020 per lot)",
+   "max_loss": 28980,
+   "max_reward": 10020,
+   "reward_risk": 0.35,
+   "decision": "TRADE",
+   "decision_reason": "2+ weeks before: this setup won 76.6% of 77 trades, avg \u20b9690 per lot after costs (worst \u20b9-15,557).",
+   "enter_at": "10:15 IST, after the first hour",
+   "exit_by": "target / stop, else expiry 2027-01-25",
    "setup_stats": {
-    "trades": 155,
-    "win_pct": 45.2,
-    "avg_pnl": -206,
-    "worst": -15729,
-    "best": 14810,
-    "total": -32025,
-    "sample": "days the model called BEARISH"
+    "trades": 77,
+    "win_pct": 76.6,
+    "avg_pnl": 690,
+    "worst": -15557,
+    "best": 8275,
+    "total": 53182,
+    "sample": "days the model called SIDEWAYS, current expiry schedule",
+    "allowed": true,
+    "halves": [
+     704,
+     676
+    ],
+    "unsteady": false,
+    "marginal": false,
+    "quiet_first_hour": {
+     "trades": 38,
+     "win_pct": 76.3,
+     "avg_pnl": 572,
+     "worst": -15557,
+     "best": 6368,
+     "total": 21747
+    },
+    "trending_first_hour": {
+     "trades": 38,
+     "win_pct": 76.3,
+     "avg_pnl": 749,
+     "worst": -14571,
+     "best": 8275,
+     "total": 28467
+    }
    },
    "test": null,
-   "money_needed": 112413,
+   "money_needed": 130006,
    "money_basis": "margin for the sold options (estimate)"
   }
  ],
  "stocks": [],
  "stock_options": [],
  "capital": 15000,
- "momentum_money": 10037,
+ "momentum_money": 6080,
  "put_gate_open": false,
  "market_gate_open": false,
  "events": [],
@@ -187,85 +264,85 @@
  "no_trade_reason": "No stock passed all 4 rules with a positive expected value. Sitting out is a valid decision.",
  "timeline": [
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "07:45",
    "end": "09:00",
    "kind": "prep",
    "title": "Read the final plan",
    "do": "The ~07:15 run is final (US close, Dow and US futures, Europe, Asia open). Read the expected open, bias and trades. Set price alerts at each entry and stop-loss.",
-   "when": "Fri 01 Jan \u00b7 07:45\u201309:00"
+   "when": "Mon 04 Jan \u00b7 07:45\u201309:00"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "09:00",
    "end": "09:15",
    "kind": "wait",
    "title": "Pre-open",
    "do": "Place no market orders. Note where your stocks are indicated to open.",
-   "when": "Fri 01 Jan \u00b7 09:00\u201309:15"
+   "when": "Mon 04 Jan \u00b7 09:00\u201309:15"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "09:15",
    "end": "09:30",
    "kind": "wait",
    "title": "Wait",
    "do": "Opening 15 min is the most volatile. Cancel any stock that opens above its T1 or below its SL.",
-   "when": "Fri 01 Jan \u00b7 09:15\u201309:30"
+   "when": "Mon 04 Jan \u00b7 09:15\u201309:30"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "09:30",
    "end": "10:30",
    "kind": "act",
    "title": "Stock buy window",
    "do": "Buy only if price is holding above the entry and the 15-min opening high. Place the SL order immediately.",
-   "when": "Fri 01 Jan \u00b7 09:30\u201310:30"
+   "when": "Mon 04 Jan \u00b7 09:30\u201310:30"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "09:45",
    "end": "11:00",
    "kind": "act",
    "title": "Options window",
    "do": "Spreads / ATM buys only if the index respects the support/resistance shown. Iron condor / fly only after 10:00 with the index inside the range.",
-   "when": "Fri 01 Jan \u00b7 09:45\u201311:00"
+   "when": "Mon 04 Jan \u00b7 09:45\u201311:00"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "11:30",
    "end": "14:30",
    "kind": "manage",
    "title": "Manage only",
    "do": "No new stock entries. If it did not trigger, skip it. Keep stop-loss orders in place.",
-   "when": "Fri 01 Jan \u00b7 11:30\u201314:30"
+   "when": "Mon 04 Jan \u00b7 11:30\u201314:30"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "14:30",
    "end": "15:00",
    "kind": "exit",
    "title": "Option buyers exit",
    "do": "Exit option buys by 15:00 if target not hit (time decay). Spreads/condors: hold only if still inside the plan.",
-   "when": "Fri 01 Jan \u00b7 14:30\u201315:00"
+   "when": "Mon 04 Jan \u00b7 14:30\u201315:00"
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-04",
    "start": "16:30",
    "end": "17:00",
    "kind": "review",
    "title": "Review",
    "do": "The engine grades today's plan. Check the Results tab: what worked, what the gap was.",
-   "when": "Fri 01 Jan \u00b7 16:30\u201317:00"
+   "when": "Mon 04 Jan \u00b7 16:30\u201317:00"
   },
   {
-   "date": "2027-01-04",
+   "date": "2027-01-05",
    "start": "09:15",
    "end": "15:15",
    "kind": "exit",
    "title": "Day 2: exit by 15:15",
    "do": "Book half at T1, trail SL to entry. Exit everything still open by 15:15 (this is a 1\u20132 day setup).",
-   "when": "Mon 04 Jan \u00b7 09:15\u201315:15"
+   "when": "Tue 05 Jan \u00b7 09:15\u201315:15"
   },
   {
    "date": "2027-01-05",
